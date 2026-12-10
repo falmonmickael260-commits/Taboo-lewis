@@ -10198,5 +10198,1205 @@
       "doux"
     ],
     "category": "Voyage"
+  },
+  {
+    "id": 851,
+    "word": "DÉCOUSEUR",
+    "forbidden": [
+      "fil",
+      "couture",
+      "lame",
+      "point",
+      "tissu"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 852,
+    "word": "PLUMEAU",
+    "forbidden": [
+      "poussière",
+      "ménage",
+      "meuble",
+      "plumes",
+      "manche"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 853,
+    "word": "BURETTE",
+    "forbidden": [
+      "huile",
+      "récipient",
+      "bec",
+      "verser",
+      "mécanique"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 854,
+    "word": "TRÉPIED",
+    "forbidden": [
+      "trois",
+      "photo",
+      "support",
+      "caméra",
+      "stabilité"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 855,
+    "word": "CHIGNOLE",
+    "forbidden": [
+      "percer",
+      "foret",
+      "manivelle",
+      "outil",
+      "manuel"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 856,
+    "word": "VERROU",
+    "forbidden": [
+      "porte",
+      "fermer",
+      "clé",
+      "sécurité",
+      "loquet"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 857,
+    "word": "RONDELLE",
+    "forbidden": [
+      "vis",
+      "écrou",
+      "disque",
+      "trou",
+      "métal"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 858,
+    "word": "PAILLASSON",
+    "forbidden": [
+      "porte",
+      "entrée",
+      "essuyer",
+      "chaussures",
+      "tapis"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 859,
+    "word": "MOUFLE",
+    "forbidden": [
+      "main",
+      "gants",
+      "pouce",
+      "hiver",
+      "laine"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 860,
+    "word": "CARAFE",
+    "forbidden": [
+      "eau",
+      "verre",
+      "vin",
+      "servir",
+      "cruche"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 861,
+    "word": "SPATULE",
+    "forbidden": [
+      "oiseau",
+      "bec",
+      "marais",
+      "blanc",
+      "échassier"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 862,
+    "word": "QUOKKA",
+    "forbidden": [
+      "Australie",
+      "marsupial",
+      "sourire",
+      "île",
+      "kangourou"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 863,
+    "word": "DUGONG",
+    "forbidden": [
+      "herbier",
+      "mer",
+      "mammifère",
+      "lamantin",
+      "nageoires"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 864,
+    "word": "GRÈBE",
+    "forbidden": [
+      "oiseau",
+      "lac",
+      "plonger",
+      "huppé",
+      "flottant"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 865,
+    "word": "GAVIAL",
+    "forbidden": [
+      "crocodile",
+      "museau",
+      "Inde",
+      "poisson",
+      "reptile"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 866,
+    "word": "MYGALE",
+    "forbidden": [
+      "araignée",
+      "poils",
+      "venin",
+      "huit",
+      "pattes"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 867,
+    "word": "MURÈNE",
+    "forbidden": [
+      "anguille",
+      "mer",
+      "rocher",
+      "morsure",
+      "poisson"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 868,
+    "word": "ORVET",
+    "forbidden": [
+      "lézard",
+      "serpent",
+      "jardin",
+      "reptile",
+      "sans pattes"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 869,
+    "word": "CRIQUET",
+    "forbidden": [
+      "sauterelle",
+      "insecte",
+      "bondir",
+      "essaim",
+      "ravageur"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 870,
+    "word": "CHARDONNERET",
+    "forbidden": [
+      "oiseau",
+      "rouge",
+      "chant",
+      "ailes",
+      "graines"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 871,
+    "word": "MACAREUX",
+    "forbidden": [
+      "Atlantique",
+      "bec",
+      "falaise",
+      "oiseau",
+      "plongée"
+    ],
+    "category": "Animaux"
+  },
+  {
+    "id": 872,
+    "word": "FOUGASSE",
+    "forbidden": [
+      "Provence",
+      "pain",
+      "olives",
+      "four",
+      "entailles"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 873,
+    "word": "FLAMICHE",
+    "forbidden": [
+      "tarte",
+      "poireaux",
+      "nord",
+      "Maroilles",
+      "pâte"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 874,
+    "word": "TAPENADE",
+    "forbidden": [
+      "olives",
+      "câpres",
+      "apéritif",
+      "Provence",
+      "tartiner"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 875,
+    "word": "QUENELLE",
+    "forbidden": [
+      "Lyon",
+      "brochet",
+      "sauce",
+      "gratin",
+      "ovale"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 876,
+    "word": "TARAMA",
+    "forbidden": [
+      "œufs",
+      "poisson",
+      "rose",
+      "tartiner",
+      "Grèce"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 877,
+    "word": "GNOCCHI",
+    "forbidden": [
+      "Italie",
+      "patate",
+      "pâtes",
+      "farine",
+      "boulettes"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 878,
+    "word": "CALISSON",
+    "forbidden": [
+      "Aix",
+      "amandes",
+      "melon",
+      "confiserie",
+      "losange"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 879,
+    "word": "DRAGÉE",
+    "forbidden": [
+      "baptême",
+      "mariage",
+      "amande",
+      "sucre",
+      "confiserie"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 880,
+    "word": "GASPACHO",
+    "forbidden": [
+      "tomates",
+      "soupe",
+      "froid",
+      "Espagne",
+      "concombre"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 881,
+    "word": "KÉFIR",
+    "forbidden": [
+      "fermenté",
+      "boisson",
+      "grains",
+      "lait",
+      "levures"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 882,
+    "word": "POLENTA",
+    "forbidden": [
+      "maïs",
+      "semoule",
+      "Italie",
+      "bouillie",
+      "grillée"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 883,
+    "word": "GRIBOUILLIS",
+    "forbidden": [
+      "dessin",
+      "brouillon",
+      "crayon",
+      "illisible",
+      "tracer"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 884,
+    "word": "MARMONNER",
+    "forbidden": [
+      "murmurer",
+      "bas",
+      "voix",
+      "parler",
+      "dents"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 885,
+    "word": "BROUHAHA",
+    "forbidden": [
+      "foule",
+      "bruit",
+      "voix",
+      "agitation",
+      "vacarme"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 886,
+    "word": "GIBOULÉE",
+    "forbidden": [
+      "mars",
+      "pluie",
+      "averse",
+      "grêle",
+      "soudaine"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 887,
+    "word": "ÉCUME",
+    "forbidden": [
+      "mousse",
+      "mer",
+      "vagues",
+      "blanche",
+      "surface"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 888,
+    "word": "BRUINE",
+    "forbidden": [
+      "pluie",
+      "fine",
+      "humide",
+      "gouttes",
+      "crachin"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 889,
+    "word": "RAMDAM",
+    "forbidden": [
+      "bruit",
+      "vacarme",
+      "tapage",
+      "querelle",
+      "agitation"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 890,
+    "word": "LAÏUS",
+    "forbidden": [
+      "discours",
+      "diatribe",
+      "long",
+      "orateur",
+      "parler"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 891,
+    "word": "FARIBOLE",
+    "forbidden": [
+      "mensonge",
+      "sornette",
+      "bêtise",
+      "baliverne",
+      "histoire"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 892,
+    "word": "ENTOURLOUPE",
+    "forbidden": [
+      "ruse",
+      "arnaque",
+      "piège",
+      "tromper",
+      "escroquerie"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 893,
+    "word": "PÉPIN",
+    "forbidden": [
+      "fruit",
+      "graine",
+      "ennui",
+      "parapluie",
+      "pomme"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 894,
+    "word": "POTAGER",
+    "forbidden": [
+      "légumes",
+      "jardin",
+      "tomates",
+      "cultiver",
+      "terre"
+    ],
+    "category": "Lieux"
+  },
+  {
+    "id": 895,
+    "word": "FALAISE",
+    "forbidden": [
+      "à pic",
+      "roche",
+      "mer",
+      "hauteur",
+      "chute"
+    ],
+    "category": "Lieux"
+  },
+  {
+    "id": 896,
+    "word": "CAPHARNAÜM",
+    "forbidden": [
+      "désordre",
+      "bazar",
+      "pièce",
+      "fouillis",
+      "entassement"
+    ],
+    "category": "Lieux"
+  },
+  {
+    "id": 897,
+    "word": "ÉCOVILLAGE",
+    "forbidden": [
+      "communauté",
+      "écologie",
+      "habitat",
+      "autonomie",
+      "collectif"
+    ],
+    "category": "Lieux"
+  },
+  {
+    "id": 898,
+    "word": "CALANQUE",
+    "forbidden": [
+      "Marseille",
+      "crique",
+      "mer",
+      "falaise",
+      "Cassis"
+    ],
+    "category": "Lieux"
+  },
+  {
+    "id": 899,
+    "word": "CHAUMIÈRE",
+    "forbidden": [
+      "maison",
+      "toiture",
+      "paille",
+      "campagne",
+      "rustique"
+    ],
+    "category": "Lieux"
+  },
+  {
+    "id": 900,
+    "word": "ROTONDE",
+    "forbidden": [
+      "circulaire",
+      "bâtiment",
+      "dôme",
+      "colonnes",
+      "salle"
+    ],
+    "category": "Lieux"
+  },
+  {
+    "id": 901,
+    "word": "TAPISSIER",
+    "forbidden": [
+      "fauteuil",
+      "tissu",
+      "garnir",
+      "canapé",
+      "artisan"
+    ],
+    "category": "Métiers"
+  },
+  {
+    "id": 902,
+    "word": "HÉRALDISTE",
+    "forbidden": [
+      "blason",
+      "armoiries",
+      "écu",
+      "famille",
+      "noblesse"
+    ],
+    "category": "Métiers"
+  },
+  {
+    "id": 903,
+    "word": "MAROQUINIER",
+    "forbidden": [
+      "cuir",
+      "sac",
+      "portefeuille",
+      "artisan",
+      "atelier"
+    ],
+    "category": "Métiers"
+  },
+  {
+    "id": 904,
+    "word": "ÉMAILLEUR",
+    "forbidden": [
+      "four",
+      "verre",
+      "métal",
+      "couleur",
+      "revêtement"
+    ],
+    "category": "Métiers"
+  },
+  {
+    "id": 905,
+    "word": "STÉNOTYPISTE",
+    "forbidden": [
+      "transcrire",
+      "clavier",
+      "rapide",
+      "tribunal",
+      "paroles"
+    ],
+    "category": "Métiers"
+  },
+  {
+    "id": 906,
+    "word": "MACHINISTE",
+    "forbidden": [
+      "théâtre",
+      "décors",
+      "coulisses",
+      "levier",
+      "manœuvre"
+    ],
+    "category": "Métiers"
+  },
+  {
+    "id": 907,
+    "word": "RUDOLOGUE",
+    "forbidden": [
+      "déchets",
+      "recyclage",
+      "ordures",
+      "étude",
+      "tri"
+    ],
+    "category": "Métiers"
+  },
+  {
+    "id": 908,
+    "word": "CARRELEUR",
+    "forbidden": [
+      "sol",
+      "douche",
+      "faïence",
+      "joint",
+      "poser"
+    ],
+    "category": "Métiers"
+  },
+  {
+    "id": 909,
+    "word": "CRESCENDO",
+    "forbidden": [
+      "fort",
+      "progressif",
+      "montée",
+      "intensité",
+      "partition"
+    ],
+    "category": "Musique"
+  },
+  {
+    "id": 910,
+    "word": "CADENCE",
+    "forbidden": [
+      "rythme",
+      "mesure",
+      "tempo",
+      "répétition",
+      "régulier"
+    ],
+    "category": "Musique"
+  },
+  {
+    "id": 911,
+    "word": "CITHARE",
+    "forbidden": [
+      "cordes",
+      "instrument",
+      "pincer",
+      "harpe",
+      "table"
+    ],
+    "category": "Musique"
+  },
+  {
+    "id": 912,
+    "word": "TAMBOURIN",
+    "forbidden": [
+      "percussion",
+      "cymbalettes",
+      "main",
+      "peau",
+      "rythme"
+    ],
+    "category": "Musique"
+  },
+  {
+    "id": 913,
+    "word": "GÜIRO",
+    "forbidden": [
+      "percussion",
+      "gratter",
+      "rainures",
+      "bâton",
+      "Cuba"
+    ],
+    "category": "Musique"
+  },
+  {
+    "id": 914,
+    "word": "RICERCAR",
+    "forbidden": [
+      "baroque",
+      "fugue",
+      "imitation",
+      "contrepoint",
+      "orgue"
+    ],
+    "category": "Musique"
+  },
+  {
+    "id": 915,
+    "word": "BARYTON",
+    "forbidden": [
+      "chant",
+      "voix",
+      "ténor",
+      "basse",
+      "opéra"
+    ],
+    "category": "Musique"
+  },
+  {
+    "id": 916,
+    "word": "MICROFICHE",
+    "forbidden": [
+      "archives",
+      "film",
+      "lecture",
+      "réduction",
+      "document"
+    ],
+    "category": "Technologie"
+  },
+  {
+    "id": 917,
+    "word": "PHOTODIODE",
+    "forbidden": [
+      "lumière",
+      "capteur",
+      "courant",
+      "signal",
+      "semi-conducteur"
+    ],
+    "category": "Technologie"
+  },
+  {
+    "id": 918,
+    "word": "SPECTROMÈTRE",
+    "forbidden": [
+      "lumière",
+      "fréquences",
+      "mesure",
+      "analyse",
+      "laboratoire"
+    ],
+    "category": "Technologie"
+  },
+  {
+    "id": 919,
+    "word": "POTENTIOMÈTRE",
+    "forbidden": [
+      "résistance",
+      "variable",
+      "bouton",
+      "volume",
+      "électronique"
+    ],
+    "category": "Technologie"
+  },
+  {
+    "id": 920,
+    "word": "FILIGRANE",
+    "forbidden": [
+      "papier",
+      "en transparence",
+      "image",
+      "billet",
+      "protection"
+    ],
+    "category": "Technologie"
+  },
+  {
+    "id": 921,
+    "word": "TRANSPONDEUR",
+    "forbidden": [
+      "signal",
+      "avion",
+      "identification",
+      "radio",
+      "réponse"
+    ],
+    "category": "Technologie"
+  },
+  {
+    "id": 922,
+    "word": "HYGROMÈTRE",
+    "forbidden": [
+      "humidité",
+      "mesurer",
+      "air",
+      "météo",
+      "pourcentage"
+    ],
+    "category": "Technologie"
+  },
+  {
+    "id": 923,
+    "word": "ANÉMOMÈTRE",
+    "forbidden": [
+      "vent",
+      "vitesse",
+      "météo",
+      "coupelles",
+      "mesurer"
+    ],
+    "category": "Technologie"
+  },
+  {
+    "id": 924,
+    "word": "YATZY",
+    "forbidden": [
+      "dés",
+      "combinaison",
+      "cinq",
+      "score",
+      "lancer"
+    ],
+    "category": "Jeux"
+  },
+  {
+    "id": 925,
+    "word": "BILBOQUET",
+    "forbidden": [
+      "boule",
+      "ficelle",
+      "manche",
+      "attraper",
+      "trou"
+    ],
+    "category": "Jeux"
+  },
+  {
+    "id": 926,
+    "word": "SCOUBIDOU",
+    "forbidden": [
+      "fils",
+      "plastique",
+      "tresser",
+      "bracelet",
+      "nœud"
+    ],
+    "category": "Jeux"
+  },
+  {
+    "id": 927,
+    "word": "RÉBUS",
+    "forbidden": [
+      "images",
+      "syllabes",
+      "deviner",
+      "sons",
+      "énigme"
+    ],
+    "category": "Jeux"
+  },
+  {
+    "id": 928,
+    "word": "TAQUIN",
+    "forbidden": [
+      "cases",
+      "coulisser",
+      "pièces",
+      "vide",
+      "puzzle"
+    ],
+    "category": "Jeux"
+  },
+  {
+    "id": 929,
+    "word": "NONOGRAMME",
+    "forbidden": [
+      "grille",
+      "chiffres",
+      "noircir",
+      "cases",
+      "dessin"
+    ],
+    "category": "Jeux"
+  },
+  {
+    "id": 930,
+    "word": "MANCALA",
+    "forbidden": [
+      "graines",
+      "trous",
+      "plateau",
+      "semer",
+      "africain"
+    ],
+    "category": "Jeux"
+  },
+  {
+    "id": 931,
+    "word": "TCHOUKBALL",
+    "forbidden": [
+      "ballon",
+      "cadre",
+      "rebond",
+      "équipe",
+      "tirer"
+    ],
+    "category": "Sport"
+  },
+  {
+    "id": 932,
+    "word": "PARKOUR",
+    "forbidden": [
+      "obstacles",
+      "urbain",
+      "saut",
+      "franchir",
+      "muret"
+    ],
+    "category": "Sport"
+  },
+  {
+    "id": 933,
+    "word": "BOBSLEIGH",
+    "forbidden": [
+      "glace",
+      "luge",
+      "piste",
+      "équipage",
+      "virages"
+    ],
+    "category": "Sport"
+  },
+  {
+    "id": 934,
+    "word": "SKELETON",
+    "forbidden": [
+      "glace",
+      "luge",
+      "tête",
+      "descente",
+      "ventre"
+    ],
+    "category": "Sport"
+  },
+  {
+    "id": 935,
+    "word": "CATCH",
+    "forbidden": [
+      "ring",
+      "combat",
+      "prises",
+      "spectacle",
+      "masque"
+    ],
+    "category": "Sport"
+  },
+  {
+    "id": 936,
+    "word": "SPÉLÉOLOGIE",
+    "forbidden": [
+      "grotte",
+      "gouffre",
+      "corde",
+      "casque",
+      "souterrain"
+    ],
+    "category": "Sport"
+  },
+  {
+    "id": 937,
+    "word": "DESCENDEUR",
+    "forbidden": [
+      "corde",
+      "rappel",
+      "escalade",
+      "frein",
+      "mousqueton"
+    ],
+    "category": "Sport"
+  },
+  {
+    "id": 938,
+    "word": "DÉBARCADÈRE",
+    "forbidden": [
+      "quai",
+      "bateau",
+      "arrivée",
+      "passagers",
+      "pont"
+    ],
+    "category": "Voyage"
+  },
+  {
+    "id": 939,
+    "word": "TRAVERSÉE",
+    "forbidden": [
+      "bateau",
+      "passage",
+      "mer",
+      "trajet",
+      "rive"
+    ],
+    "category": "Voyage"
+  },
+  {
+    "id": 940,
+    "word": "HAMEAU",
+    "forbidden": [
+      "village",
+      "maisons",
+      "campagne",
+      "isolé",
+      "lieu-dit"
+    ],
+    "category": "Voyage"
+  },
+  {
+    "id": 941,
+    "word": "AÉROGARE",
+    "forbidden": [
+      "avion",
+      "terminal",
+      "bagages",
+      "embarquement",
+      "départ"
+    ],
+    "category": "Voyage"
+  },
+  {
+    "id": 942,
+    "word": "TYROLIENNE",
+    "forbidden": [
+      "câble",
+      "harnais",
+      "glisser",
+      "hauteur",
+      "accrobranche"
+    ],
+    "category": "Voyage"
+  },
+  {
+    "id": 943,
+    "word": "HAUBAN",
+    "forbidden": [
+      "câble",
+      "mât",
+      "pont",
+      "soutenir",
+      "tendre"
+    ],
+    "category": "Voyage"
+  },
+  {
+    "id": 944,
+    "word": "CARNET",
+    "forbidden": [
+      "notes",
+      "voyage",
+      "souvenirs",
+      "écrire",
+      "pages"
+    ],
+    "category": "Voyage"
+  },
+  {
+    "id": 945,
+    "word": "SILHOUETTE",
+    "forbidden": [
+      "ombre",
+      "contour",
+      "personne",
+      "contre-jour",
+      "forme"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 946,
+    "word": "MÉLODRAME",
+    "forbidden": [
+      "émotion",
+      "larmes",
+      "tragique",
+      "film",
+      "sentiments"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 947,
+    "word": "PÉPLUM",
+    "forbidden": [
+      "Antiquité",
+      "Rome",
+      "toge",
+      "gladiateurs",
+      "cinéma"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 948,
+    "word": "CLOWN",
+    "forbidden": [
+      "cirque",
+      "nez rouge",
+      "maquillage",
+      "rire",
+      "farce"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 949,
+    "word": "TRAVELLING",
+    "forbidden": [
+      "caméra",
+      "déplacement",
+      "rails",
+      "plan",
+      "cinéma"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 950,
+    "word": "MONTEUR",
+    "forbidden": [
+      "film",
+      "couper",
+      "séquences",
+      "assembler",
+      "images"
+    ],
+    "category": "Films"
   }
 ]
