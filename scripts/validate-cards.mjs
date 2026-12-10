@@ -2,7 +2,7 @@
  * Valide data/cards.json AVANT chaque build (npm run build).
  *
  * Regles :
- *  - "word" : 1 ou 2 mots maximum, jamais une phrase
+ *  - "word" : un seul mot, compose uniquement de lettres
  *  - "forbidden" : exactement 5 entrees, chacune de 2 mots max
  *  - aucun champ vide
  *  - aucun doublon (mot principal, ni mot interdit repete dans la meme carte)
@@ -21,7 +21,6 @@ const CATEGORIES = new Set([
   "Objets", "Métiers", "Lieux", "Technologie", "Jeux", "Voyage",
 ]);
 
-const MAX_WORDS_MAIN = 2;
 const MAX_WORDS_FORBIDDEN = 2;
 const MIN_CARDS = 100;
 
@@ -61,11 +60,8 @@ if (!Array.isArray(cards)) {
     if (card.word !== card.word.toUpperCase()) {
       errors.push(`${label} : "word" doit etre en MAJUSCULES`);
     }
-    if (wordCount(card.word) > MAX_WORDS_MAIN) {
-      errors.push(`${label} : "word" fait plus de ${MAX_WORDS_MAIN} mots -> c'est une phrase`);
-    }
-    if (/[.!?;:]/.test(card.word)) {
-      errors.push(`${label} : "word" contient une ponctuation de phrase`);
+    if (!/^\p{L}+$/u.test(card.word)) {
+      errors.push(`${label} : "word" doit etre un seul mot compose de lettres`);
     }
 
     const wKey = norm(card.word);

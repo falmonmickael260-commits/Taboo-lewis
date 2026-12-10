@@ -1,25 +1,25 @@
 [
   {
     "id": 1,
-    "word": "PIZZA",
+    "word": "KIMCHI",
     "forbidden": [
-      "Italie",
-      "pâte",
-      "fromage",
-      "tomate",
-      "four"
+      "Corée",
+      "chou",
+      "fermentation",
+      "piment",
+      "condiment"
     ],
     "category": "Nourriture"
   },
   {
     "id": 2,
-    "word": "CHOCOLAT",
+    "word": "TEMPEH",
     "forbidden": [
-      "cacao",
-      "noir",
-      "tablette",
-      "sucré",
-      "Pâques"
+      "soja",
+      "Indonésie",
+      "fermentation",
+      "végétarien",
+      "bloc"
     ],
     "category": "Nourriture"
   },
@@ -61,13 +61,13 @@
   },
   {
     "id": 6,
-    "word": "HAMBURGER",
+    "word": "GYOZA",
     "forbidden": [
-      "steak",
-      "pain",
-      "fast-food",
-      "frites",
-      "McDo"
+      "japonais",
+      "ravioli",
+      "farce",
+      "poêle",
+      "ravioles"
     ],
     "category": "Nourriture"
   },
@@ -85,13 +85,13 @@
   },
   {
     "id": 8,
-    "word": "GLACE",
+    "word": "CHUTNEY",
     "forbidden": [
-      "vanille",
-      "cornet",
-      "froid",
-      "dessert",
-      "été"
+      "condiment",
+      "mangue",
+      "vinaigre",
+      "Inde",
+      "sucré"
     ],
     "category": "Nourriture"
   },
@@ -169,25 +169,25 @@
   },
   {
     "id": 15,
-    "word": "FOOTBALL",
+    "word": "AÏKIDO",
     "forbidden": [
-      "ballon",
-      "but",
-      "équipe",
-      "stade",
-      "Mbappé"
+      "Japon",
+      "kimono",
+      "tatami",
+      "projection",
+      "défense"
     ],
     "category": "Sport"
   },
   {
     "id": 16,
-    "word": "TENNIS",
+    "word": "SLALOM",
     "forbidden": [
-      "raquette",
-      "balle",
-      "filet",
-      "Roland-Garros",
-      "service"
+      "piquets",
+      "ski",
+      "enchaîner",
+      "virages",
+      "portes"
     ],
     "category": "Sport"
   },
@@ -337,25 +337,25 @@
   },
   {
     "id": 29,
-    "word": "LION",
+    "word": "AXOLOTL",
     "forbidden": [
-      "savane",
-      "crinière",
-      "roi",
-      "rugir",
-      "Afrique"
+      "salamandre",
+      "Mexique",
+      "branchies",
+      "aquatique",
+      "régénération"
     ],
     "category": "Animaux"
   },
   {
     "id": 30,
-    "word": "ÉLÉPHANT",
+    "word": "NARVAL",
     "forbidden": [
-      "trompe",
-      "défenses",
-      "gros",
-      "oreilles",
-      "Inde"
+      "corne",
+      "Arctique",
+      "licorne",
+      "baleine",
+      "défense"
     ],
     "category": "Animaux"
   },
@@ -397,25 +397,25 @@
   },
   {
     "id": 34,
-    "word": "GIRAFE",
+    "word": "TAMANOIR",
     "forbidden": [
-      "cou",
-      "taches",
-      "grande",
-      "Afrique",
-      "feuilles"
+      "fourmis",
+      "langue",
+      "museau",
+      "fourmilier",
+      "termites"
     ],
     "category": "Animaux"
   },
   {
     "id": 35,
-    "word": "DAUPHIN",
+    "word": "CAPYBARA",
     "forbidden": [
-      "mer",
-      "intelligent",
-      "sauter",
-      "nager",
-      "mammifère"
+      "rongeur",
+      "eau",
+      "Amazonie",
+      "herbe",
+      "gros"
     ],
     "category": "Animaux"
   },
@@ -505,49 +505,49 @@
   },
   {
     "id": 43,
-    "word": "TÉLÉPHONE",
+    "word": "PASSOIRE",
     "forbidden": [
-      "appeler",
-      "écran",
-      "poche",
-      "portable",
-      "sonner"
+      "égoutter",
+      "pâtes",
+      "trous",
+      "cuisine",
+      "eau"
     ],
     "category": "Objets"
   },
   {
     "id": 44,
-    "word": "PARAPLUIE",
+    "word": "ÉCUMOIRE",
     "forbidden": [
-      "averse",
-      "ouvrir",
-      "manche",
-      "mouillé",
-      "protéger"
+      "mousse",
+      "cuillère",
+      "perforée",
+      "bouillon",
+      "retirer"
     ],
     "category": "Objets"
   },
   {
     "id": 45,
-    "word": "LUNETTES",
+    "word": "MOUSTIQUAIRE",
     "forbidden": [
-      "vue",
-      "verres",
-      "nez",
-      "myope",
-      "monture"
+      "insectes",
+      "filet",
+      "fenêtre",
+      "lit",
+      "piqûre"
     ],
     "category": "Objets"
   },
   {
     "id": 46,
-    "word": "MIROIR",
+    "word": "MÉDAILLON",
     "forbidden": [
-      "reflet",
-      "verre",
-      "image",
-      "se voir",
-      "accroché"
+      "bijou",
+      "pendentif",
+      "portrait",
+      "collier",
+      "ovale"
     ],
     "category": "Objets"
   },
@@ -625,13 +625,13 @@
   },
   {
     "id": 53,
-    "word": "PARFUM",
+    "word": "MANIVELLE",
     "forbidden": [
-      "odeur",
-      "flacon",
-      "sentir",
-      "vaporiser",
-      "luxe"
+      "tourner",
+      "poignée",
+      "mécanisme",
+      "rotation",
+      "cric"
     ],
     "category": "Objets"
   },
@@ -673,25 +673,25 @@
   },
   {
     "id": 57,
-    "word": "POMPIER",
+    "word": "LUTHIER",
     "forbidden": [
-      "feu",
-      "camion",
-      "échelle",
-      "sauver",
-      "casque"
+      "violon",
+      "guitare",
+      "instruments",
+      "cordes",
+      "atelier"
     ],
     "category": "Métiers"
   },
   {
     "id": 58,
-    "word": "DENTISTE",
+    "word": "RELIEUR",
     "forbidden": [
-      "dents",
-      "carie",
-      "fauteuil",
-      "roulette",
-      "douleur"
+      "livre",
+      "couverture",
+      "pages",
+      "artisan",
+      "cuir"
     ],
     "category": "Métiers"
   },
@@ -745,13 +745,13 @@
   },
   {
     "id": 63,
-    "word": "ASTRONAUTE",
+    "word": "SOUFFLEUR",
     "forbidden": [
-      "espace",
-      "fusée",
-      "combinaison",
-      "NASA",
-      "apesanteur"
+      "verre",
+      "théâtre",
+      "réplique",
+      "tube",
+      "feu"
     ],
     "category": "Métiers"
   },
@@ -805,37 +805,37 @@
   },
   {
     "id": 68,
-    "word": "PLAGE",
+    "word": "CLOÎTRE",
     "forbidden": [
-      "sable",
-      "mer",
-      "soleil",
-      "serviette",
-      "vagues"
+      "galerie",
+      "monastère",
+      "moines",
+      "cour",
+      "arcades"
     ],
     "category": "Lieux"
   },
   {
     "id": 69,
-    "word": "ÉCOLE",
+    "word": "VERRIÈRE",
     "forbidden": [
-      "élèves",
-      "classe",
-      "professeur",
-      "cartable",
-      "récréation"
+      "vitres",
+      "toit",
+      "lumière",
+      "serre",
+      "atelier"
     ],
     "category": "Lieux"
   },
   {
     "id": 70,
-    "word": "HÔPITAL",
+    "word": "ESTUAIRE",
     "forbidden": [
-      "médecin",
-      "malade",
-      "urgences",
-      "lit",
-      "infirmière"
+      "fleuve",
+      "mer",
+      "embouchure",
+      "marées",
+      "eau"
     ],
     "category": "Lieux"
   },
@@ -853,13 +853,13 @@
   },
   {
     "id": 72,
-    "word": "MONTAGNE",
+    "word": "LAGUNE",
     "forbidden": [
-      "sommet",
-      "altitude",
-      "randonnée",
-      "neige",
-      "alpiniste"
+      "eau",
+      "mer",
+      "sable",
+      "côte",
+      "Venise"
     ],
     "category": "Lieux"
   },
@@ -901,13 +901,13 @@
   },
   {
     "id": 76,
-    "word": "PISCINE",
+    "word": "ABATTOIR",
     "forbidden": [
-      "nager",
-      "eau",
-      "plongeoir",
-      "chlore",
-      "bassin"
+      "viande",
+      "animaux",
+      "bétail",
+      "tuer",
+      "boucher"
     ],
     "category": "Lieux"
   },
@@ -1069,13 +1069,13 @@
   },
   {
     "id": 90,
-    "word": "CASQUE AUDIO",
+    "word": "BOBINE",
     "forbidden": [
-      "oreilles",
-      "musique",
-      "écouter",
-      "sans fil",
-      "bluetooth"
+      "fil",
+      "rouleau",
+      "cuivre",
+      "cinéma",
+      "enrouler"
     ],
     "category": "Technologie"
   },
@@ -1141,13 +1141,13 @@
   },
   {
     "id": 96,
-    "word": "DESSIN ANIMÉ",
+    "word": "SYNOPSIS",
     "forbidden": [
-      "enfants",
-      "Disney",
-      "Pixar",
-      "personnages",
-      "télé"
+      "résumé",
+      "intrigue",
+      "scénario",
+      "histoire",
+      "présentation"
     ],
     "category": "Films"
   },
@@ -1177,73 +1177,73 @@
   },
   {
     "id": 99,
-    "word": "BANDE-ANNONCE",
+    "word": "NOSFERATU",
     "forbidden": [
-      "extrait",
-      "film",
-      "court",
-      "avant",
-      "promotion"
+      "vampire",
+      "Murnau",
+      "muet",
+      "Dracula",
+      "ombre"
     ],
     "category": "Films"
   },
   {
     "id": 100,
-    "word": "STAR WARS",
+    "word": "MATILDA",
     "forbidden": [
-      "sabre",
-      "Dark Vador",
-      "galaxie",
-      "force",
-      "Jedi"
+      "école",
+      "Dahl",
+      "télékinésie",
+      "livres",
+      "directrice"
     ],
     "category": "Films"
   },
   {
     "id": 101,
-    "word": "HARRY POTTER",
+    "word": "CHAPLIN",
     "forbidden": [
-      "magie",
-      "baguette",
-      "Poudlard",
-      "sorcier",
-      "lunettes"
+      "Charlot",
+      "muet",
+      "chapeau",
+      "canne",
+      "moustache"
     ],
     "category": "Films"
   },
   {
     "id": 102,
-    "word": "JAMES BOND",
+    "word": "GREMLINS",
     "forbidden": [
-      "espion",
-      "agent",
-      "007",
-      "Anglais",
-      "smoking"
+      "Gizmo",
+      "monstres",
+      "minuit",
+      "eau",
+      "Noël"
     ],
     "category": "Films"
   },
   {
     "id": 103,
-    "word": "GUITARE",
+    "word": "OSTINATO",
     "forbidden": [
-      "cordes",
-      "jouer",
-      "rock",
-      "manche",
-      "accords"
+      "motif",
+      "répéter",
+      "musique",
+      "rythme",
+      "boucle"
     ],
     "category": "Musique"
   },
   {
     "id": 104,
-    "word": "PIANO",
+    "word": "CONTRETEMPS",
     "forbidden": [
-      "touches",
-      "noires",
-      "blanches",
-      "queue",
-      "concerto"
+      "rythme",
+      "syncope",
+      "temps faible",
+      "inattendu",
+      "musique"
     ],
     "category": "Musique"
   },
@@ -1285,13 +1285,13 @@
   },
   {
     "id": 108,
-    "word": "CONCERT",
+    "word": "GLISSANDO",
     "forbidden": [
-      "scène",
-      "public",
-      "live",
-      "billets",
-      "salle"
+      "notes",
+      "glisser",
+      "harpe",
+      "piano",
+      "montée"
     ],
     "category": "Musique"
   },
@@ -1405,13 +1405,13 @@
   },
   {
     "id": 118,
-    "word": "CACHE-CACHE",
+    "word": "ANAGRAMME",
     "forbidden": [
-      "compter",
-      "trouver",
-      "enfants",
-      "dissimuler",
-      "chercher"
+      "lettres",
+      "mélanger",
+      "mot",
+      "ordre",
+      "permutation"
     ],
     "category": "Jeux"
   },
@@ -1621,25 +1621,25 @@
   },
   {
     "id": 136,
-    "word": "MARIAGE",
+    "word": "MIRAGE",
     "forbidden": [
-      "robe",
-      "église",
-      "alliance",
-      "mariés",
-      "témoin"
+      "illusion",
+      "désert",
+      "chaleur",
+      "oasis",
+      "optique"
     ],
     "category": "Général"
   },
   {
     "id": 137,
-    "word": "VOITURE",
+    "word": "LUCIOLE",
     "forbidden": [
-      "volant",
-      "roues",
-      "conduire",
-      "moteur",
-      "permis"
+      "lumière",
+      "insecte",
+      "nuit",
+      "briller",
+      "été"
     ],
     "category": "Général"
   },
@@ -1669,13 +1669,13 @@
   },
   {
     "id": 140,
-    "word": "ANNIVERSAIRE",
+    "word": "FRISSON",
     "forbidden": [
-      "gâteau",
-      "bougies",
-      "cadeaux",
-      "âge",
-      "fête"
+      "froid",
+      "peur",
+      "picotement",
+      "trembler",
+      "émotion"
     ],
     "category": "Général"
   },
@@ -1729,13 +1729,13 @@
   },
   {
     "id": 145,
-    "word": "ARC-EN-CIEL",
+    "word": "IRIS",
     "forbidden": [
-      "couleurs",
-      "pluie",
-      "soleil",
-      "sept",
-      "prisme"
+      "œil",
+      "pupille",
+      "fleur",
+      "couleur",
+      "cornée"
     ],
     "category": "Général"
   },
@@ -1789,37 +1789,37 @@
   },
   {
     "id": 150,
-    "word": "NEIGE",
+    "word": "BOUSCULADE",
     "forbidden": [
-      "blanc",
-      "froid",
-      "hiver",
-      "flocons",
-      "bonhomme"
+      "foule",
+      "pousser",
+      "panique",
+      "chute",
+      "mouvement"
     ],
     "category": "Général"
   },
   {
     "id": 151,
-    "word": "CHAT",
+    "word": "PANGOLIN",
     "forbidden": [
-      "moustaches",
-      "ronronner",
-      "griffes",
-      "félin",
-      "panier"
+      "écailles",
+      "fourmis",
+      "rouler",
+      "mammifère",
+      "carapace"
     ],
     "category": "Animaux"
   },
   {
     "id": 152,
-    "word": "CHIEN",
+    "word": "CARACAL",
     "forbidden": [
-      "aboyer",
-      "fidèle",
-      "os",
-      "laisse",
-      "truffe"
+      "félin",
+      "oreilles",
+      "lynx",
+      "désert",
+      "touffes"
     ],
     "category": "Animaux"
   },
@@ -2185,13 +2185,13 @@
   },
   {
     "id": 183,
-    "word": "CHAUVE-SOURIS",
+    "word": "FENNEC",
     "forbidden": [
-      "nuit",
-      "grotte",
-      "ailes",
-      "suspendre",
-      "Dracula"
+      "renard",
+      "désert",
+      "oreilles",
+      "Sahara",
+      "sable"
     ],
     "category": "Animaux"
   },
@@ -2641,49 +2641,49 @@
   },
   {
     "id": 221,
-    "word": "CHAISE",
+    "word": "GODET",
     "forbidden": [
-      "assise",
-      "dossier",
-      "pieds",
-      "table",
-      "bois"
+      "récipient",
+      "peinture",
+      "petit pot",
+      "pelleteuse",
+      "aquarelle"
     ],
     "category": "Objets"
   },
   {
     "id": 222,
-    "word": "TABLE",
+    "word": "MOULINET",
     "forbidden": [
-      "repas",
-      "pieds",
-      "nappe",
-      "manger",
-      "bois"
+      "pêche",
+      "bobine",
+      "fil",
+      "canne",
+      "enrouler"
     ],
     "category": "Objets"
   },
   {
     "id": 223,
-    "word": "LIT",
+    "word": "LORGNETTE",
     "forbidden": [
-      "dormir",
-      "matelas",
-      "draps",
-      "chambre",
-      "sommier"
+      "lunette",
+      "théâtre",
+      "œil",
+      "observer",
+      "grossir"
     ],
     "category": "Objets"
   },
   {
     "id": 224,
-    "word": "CANAPÉ",
+    "word": "FLACON",
     "forbidden": [
-      "salon",
-      "coussins",
-      "télé",
-      "confortable",
-      "assis"
+      "bouteille",
+      "parfum",
+      "verre",
+      "liquide",
+      "bouchon"
     ],
     "category": "Objets"
   },
@@ -3109,13 +3109,13 @@
   },
   {
     "id": 260,
-    "word": "TIRE-BOUCHON",
+    "word": "SOUFFLET",
     "forbidden": [
-      "vin",
-      "liège",
-      "spirale",
-      "ouvrir",
-      "apéritif"
+      "air",
+      "cheminée",
+      "feu",
+      "accordéon",
+      "gonfler"
     ],
     "category": "Objets"
   },
@@ -3157,13 +3157,13 @@
   },
   {
     "id": 264,
-    "word": "PING-PONG",
+    "word": "ESCRIMEUR",
     "forbidden": [
-      "table",
-      "balle",
-      "raquette",
-      "rebond",
-      "chinois"
+      "fleuret",
+      "épée",
+      "masque",
+      "duel",
+      "sabreur"
     ],
     "category": "Sport"
   },
@@ -3541,13 +3541,13 @@
   },
   {
     "id": 296,
-    "word": "MÉDECIN",
+    "word": "ÉBÉNISTE",
     "forbidden": [
-      "cabinet",
-      "ordonnance",
-      "stéthoscope",
-      "patient",
-      "blouse"
+      "bois",
+      "meuble",
+      "atelier",
+      "menuisier",
+      "artisan"
     ],
     "category": "Métiers"
   },
@@ -3601,13 +3601,13 @@
   },
   {
     "id": 301,
-    "word": "AVOCAT",
+    "word": "GÉOMÈTRE",
     "forbidden": [
-      "robe",
-      "tribunal",
-      "défendre",
-      "plaidoirie",
-      "client"
+      "terrain",
+      "mesure",
+      "bornage",
+      "plan",
+      "cadastre"
     ],
     "category": "Métiers"
   },
@@ -4165,13 +4165,13 @@
   },
   {
     "id": 348,
-    "word": "RESTAURANT",
+    "word": "AMPHITHÉÂTRE",
     "forbidden": [
-      "menu",
-      "table",
-      "addition",
-      "chef",
-      "réserver"
+      "gradins",
+      "cours",
+      "arène",
+      "étudiants",
+      "Rome"
     ],
     "category": "Lieux"
   },
@@ -4333,13 +4333,13 @@
   },
   {
     "id": 362,
-    "word": "STATION-SERVICE",
+    "word": "BELVÉDÈRE",
     "forbidden": [
-      "essence",
-      "pompe",
-      "plein",
-      "route",
-      "boutique"
+      "panorama",
+      "en hauteur",
+      "observer",
+      "balcon",
+      "paysage"
     ],
     "category": "Lieux"
   },
@@ -4369,49 +4369,49 @@
   },
   {
     "id": 365,
-    "word": "GRATTE-CIEL",
+    "word": "PÉPINIÈRE",
     "forbidden": [
-      "étages",
-      "verre",
-      "ville",
-      "ascenseur",
-      "hauteur"
+      "plantes",
+      "arbres",
+      "jardinage",
+      "jeunes pousses",
+      "cultiver"
     ],
     "category": "Lieux"
   },
   {
     "id": 366,
-    "word": "SOLEIL",
+    "word": "ÉCLAIRCIE",
     "forbidden": [
-      "chaud",
-      "jaune",
-      "lever",
-      "rayons",
-      "été"
+      "nuages",
+      "soleil",
+      "pluie",
+      "ciel",
+      "météo"
     ],
     "category": "Général"
   },
   {
     "id": 367,
-    "word": "LUNE",
+    "word": "QUIPROQUO",
     "forbidden": [
-      "nuit",
-      "croissant",
-      "cratères",
-      "marée",
-      "astronaute"
+      "malentendu",
+      "confusion",
+      "méprise",
+      "comédie",
+      "erreur"
     ],
     "category": "Général"
   },
   {
     "id": 368,
-    "word": "ÉTOILE",
+    "word": "MÉTAPHORE",
     "forbidden": [
-      "briller",
-      "nuit",
-      "filante",
-      "constellation",
-      "vœu"
+      "image",
+      "comparaison",
+      "formule",
+      "sens figuré",
+      "analogie"
     ],
     "category": "Général"
   },
@@ -4429,13 +4429,13 @@
   },
   {
     "id": 370,
-    "word": "ORAGE",
+    "word": "CLAPOTIS",
     "forbidden": [
-      "tonnerre",
-      "éclair",
-      "gronder",
-      "peur",
-      "ciel"
+      "bruit",
+      "eau",
+      "vagues",
+      "lac",
+      "remous"
     ],
     "category": "Général"
   },
@@ -4885,13 +4885,13 @@
   },
   {
     "id": 408,
-    "word": "SPIDER-MAN",
+    "word": "PRÉQUELLE",
     "forbidden": [
-      "toile",
-      "araignée",
-      "masque",
-      "grimper",
-      "Peter"
+      "avant",
+      "saga",
+      "origine",
+      "suite",
+      "chronologie"
     ],
     "category": "Films"
   },
@@ -5041,13 +5041,13 @@
   },
   {
     "id": 421,
-    "word": "SCIENCE-FICTION",
+    "word": "DOUBLURE",
     "forbidden": [
-      "futur",
-      "vaisseau",
-      "robots",
-      "espace",
-      "galaxie"
+      "cascade",
+      "acteur",
+      "remplaçant",
+      "scène",
+      "voix"
     ],
     "category": "Films"
   },
@@ -5125,13 +5125,13 @@
   },
   {
     "id": 428,
-    "word": "SOUS-TITRES",
+    "word": "FIGURATION",
     "forbidden": [
-      "lire",
-      "traduction",
-      "bas",
-      "langue",
-      "version"
+      "arrière-plan",
+      "acteurs",
+      "foule",
+      "scène",
+      "silhouette"
     ],
     "category": "Films"
   },
@@ -5161,13 +5161,13 @@
   },
   {
     "id": 431,
-    "word": "TAPIS ROUGE",
+    "word": "AMÉLIE",
     "forbidden": [
-      "célébrités",
-      "photographes",
-      "robes",
-      "marcher",
-      "festival"
+      "Poulain",
+      "Montmartre",
+      "Audrey Tautou",
+      "fabuleux destin",
+      "café"
     ],
     "category": "Films"
   },
@@ -5737,13 +5737,13 @@
   },
   {
     "id": 479,
-    "word": "APPAREIL PHOTO",
+    "word": "CAPTEUR",
     "forbidden": [
-      "objectif",
-      "déclencheur",
-      "souvenirs",
-      "flash",
-      "zoom"
+      "mesure",
+      "signal",
+      "détection",
+      "température",
+      "mouvement"
     ],
     "category": "Technologie"
   },
@@ -5797,13 +5797,13 @@
   },
   {
     "id": 484,
-    "word": "CASQUE VR",
+    "word": "PROJECTION",
     "forbidden": [
-      "virtuel",
-      "immersion",
-      "yeux",
-      "bouger",
-      "monde"
+      "écran",
+      "image",
+      "cinéma",
+      "lumière",
+      "diapositive"
     ],
     "category": "Technologie"
   },
@@ -5857,13 +5857,13 @@
   },
   {
     "id": 489,
-    "word": "RÉSEAU SOCIAL",
+    "word": "ALIMENTATION",
     "forbidden": [
-      "likes",
-      "amis",
-      "publier",
-      "profil",
-      "scroller"
+      "électricité",
+      "bloc",
+      "prise",
+      "courant",
+      "énergie"
     ],
     "category": "Technologie"
   },
@@ -6061,13 +6061,13 @@
   },
   {
     "id": 506,
-    "word": "CERF-VOLANT",
+    "word": "CARCASSONNE",
     "forbidden": [
-      "vent",
-      "ficelle",
-      "ciel",
-      "plage",
-      "planer"
+      "tuiles",
+      "ville",
+      "route",
+      "médiéval",
+      "pions"
     ],
     "category": "Jeux"
   },
@@ -6169,13 +6169,13 @@
   },
   {
     "id": 515,
-    "word": "MOTS CROISÉS",
+    "word": "MINIGOLF",
     "forbidden": [
-      "grille",
-      "définitions",
-      "cases",
-      "horizontal",
-      "stylo"
+      "putter",
+      "balle",
+      "obstacle",
+      "trou",
+      "parcours"
     ],
     "category": "Jeux"
   },
@@ -6361,13 +6361,13 @@
   },
   {
     "id": 531,
-    "word": "DÉCALAGE HORAIRE",
+    "word": "PÉRIPLE",
     "forbidden": [
-      "fatigue",
-      "heures",
-      "dormir",
-      "avion",
-      "arrivée"
+      "voyage",
+      "aventure",
+      "parcours",
+      "étapes",
+      "long"
     ],
     "category": "Voyage"
   },
@@ -6481,25 +6481,25 @@
   },
   {
     "id": 541,
-    "word": "CARTE POSTALE",
+    "word": "BIVOUAC",
     "forbidden": [
-      "timbre",
-      "écrire",
-      "plage",
-      "envoyer",
-      "boîte"
+      "tente",
+      "nuit",
+      "randonnée",
+      "campement",
+      "montagne"
     ],
     "category": "Voyage"
   },
   {
     "id": 542,
-    "word": "ROAD TRIP",
+    "word": "CONSULAT",
     "forbidden": [
-      "voiture",
-      "kilomètres",
-      "étapes",
-      "liberté",
-      "playlist"
+      "visa",
+      "ambassade",
+      "étranger",
+      "administration",
+      "ressortissant"
     ],
     "category": "Voyage"
   },
@@ -6601,37 +6601,37 @@
   },
   {
     "id": 551,
-    "word": "TIGRE",
+    "word": "PARESSEUX",
     "forbidden": [
-      "rayures",
-      "félin",
-      "Inde",
-      "rugir",
+      "lent",
+      "arbre",
+      "suspendu",
+      "griffes",
       "jungle"
     ],
     "category": "Animaux"
   },
   {
     "id": 552,
-    "word": "PANDA",
+    "word": "LAMANTIN",
     "forbidden": [
-      "bambou",
-      "Chine",
-      "noir",
-      "rare",
-      "rond"
+      "mer",
+      "herbivore",
+      "Floride",
+      "mammifère",
+      "vache marine"
     ],
     "category": "Animaux"
   },
   {
     "id": 553,
-    "word": "KOALA",
+    "word": "TAPIR",
     "forbidden": [
-      "eucalyptus",
-      "Australie",
-      "dormir",
-      "arbre",
-      "gris"
+      "trompe",
+      "forêt",
+      "mammifère",
+      "Asie",
+      "rayures"
     ],
     "category": "Animaux"
   },
@@ -6745,13 +6745,13 @@
   },
   {
     "id": 563,
-    "word": "FLAMANT ROSE",
+    "word": "OKAPI",
     "forbidden": [
-      "patte",
-      "lagune",
-      "courbé",
-      "crevettes",
-      "Camargue"
+      "girafe",
+      "rayures",
+      "Congo",
+      "forêt",
+      "zèbre"
     ],
     "category": "Animaux"
   },
@@ -7585,13 +7585,13 @@
   },
   {
     "id": 633,
-    "word": "SKI NAUTIQUE",
+    "word": "DÉCATHLON",
     "forbidden": [
-      "bateau",
-      "corde",
-      "eau",
-      "tracté",
-      "planche"
+      "athlétisme",
+      "dix",
+      "épreuves",
+      "points",
+      "combiné"
     ],
     "category": "Sport"
   },
@@ -7693,13 +7693,13 @@
   },
   {
     "id": 642,
-    "word": "TRIPLE SAUT",
+    "word": "TACLE",
     "forbidden": [
-      "bond",
-      "sable",
-      "élan",
-      "trois",
-      "athlétisme"
+      "football",
+      "glissade",
+      "ballon",
+      "défense",
+      "faute"
     ],
     "category": "Sport"
   },
@@ -7741,25 +7741,25 @@
   },
   {
     "id": 646,
-    "word": "HORS-JEU",
+    "word": "PIROGUE",
     "forbidden": [
-      "position",
-      "drapeau",
-      "annulé",
-      "attaquant",
-      "ligne"
+      "embarcation",
+      "pagaie",
+      "eau",
+      "canoë",
+      "rame"
     ],
     "category": "Sport"
   },
   {
     "id": 647,
-    "word": "MI-TEMPS",
+    "word": "ALPINISME",
     "forbidden": [
-      "pause",
-      "vestiaire",
-      "quinze",
-      "orange",
-      "consignes"
+      "montagne",
+      "sommet",
+      "corde",
+      "escalade",
+      "crampons"
     ],
     "category": "Sport"
   },
@@ -7801,37 +7801,37 @@
   },
   {
     "id": 651,
-    "word": "BARMAN",
+    "word": "SCAPHANDRIER",
     "forbidden": [
-      "cocktail",
-      "comptoir",
-      "shaker",
-      "soir",
-      "verres"
+      "plongée",
+      "casque",
+      "fonds marins",
+      "combinaison",
+      "pression"
     ],
     "category": "Métiers"
   },
   {
     "id": 652,
-    "word": "SOMMELIER",
+    "word": "HORTICULTEUR",
     "forbidden": [
-      "vin",
-      "cave",
-      "dégustation",
-      "conseiller",
-      "carafe"
+      "plantes",
+      "fleurs",
+      "serre",
+      "culture",
+      "jardin"
     ],
     "category": "Métiers"
   },
   {
     "id": 653,
-    "word": "FLEURISTE",
+    "word": "AFFÛTEUR",
     "forbidden": [
-      "bouquet",
-      "roses",
-      "boutique",
-      "ruban",
-      "tiges"
+      "lame",
+      "tranchant",
+      "aiguiser",
+      "meule",
+      "couteau"
     ],
     "category": "Métiers"
   },
@@ -7885,13 +7885,13 @@
   },
   {
     "id": 658,
-    "word": "SAGE-FEMME",
+    "word": "VANNIER",
     "forbidden": [
-      "accouchement",
-      "naissance",
-      "maternité",
-      "bébé",
-      "contractions"
+      "osier",
+      "panier",
+      "tresser",
+      "artisan",
+      "rotin"
     ],
     "category": "Métiers"
   },
@@ -8101,49 +8101,49 @@
   },
   {
     "id": 676,
-    "word": "APPARTEMENT",
+    "word": "BEFFROI",
     "forbidden": [
-      "étage",
-      "loyer",
-      "voisins",
-      "pièces",
-      "immeuble"
+      "cloche",
+      "tour",
+      "ville",
+      "horloge",
+      "Nord"
     ],
     "category": "Lieux"
   },
   {
     "id": 677,
-    "word": "MAISON",
+    "word": "LAVOIR",
     "forbidden": [
-      "toit",
-      "jardin",
-      "murs",
-      "famille",
-      "clés"
+      "linge",
+      "laver",
+      "eau",
+      "bassin",
+      "village"
     ],
     "category": "Lieux"
   },
   {
     "id": 678,
-    "word": "IMMEUBLE",
+    "word": "PARVIS",
     "forbidden": [
-      "étages",
-      "ascenseur",
-      "voisins",
-      "syndic",
-      "façade"
+      "place",
+      "église",
+      "devant",
+      "cathédrale",
+      "entrée"
     ],
     "category": "Lieux"
   },
   {
     "id": 679,
-    "word": "ASCENSEUR",
+    "word": "VASIÈRE",
     "forbidden": [
-      "boutons",
-      "monter",
-      "cabine",
-      "panne",
-      "étages"
+      "boue",
+      "marée",
+      "oiseaux",
+      "sédiments",
+      "rivage"
     ],
     "category": "Lieux"
   },
@@ -8401,25 +8401,25 @@
   },
   {
     "id": 701,
-    "word": "SANTÉ",
+    "word": "SILLAGE",
     "forbidden": [
-      "forme",
-      "médecin",
-      "bonne",
-      "précieuse",
-      "prendre soin"
+      "trace",
+      "bateau",
+      "arrière",
+      "mousse",
+      "eau"
     ],
     "category": "Général"
   },
   {
     "id": 702,
-    "word": "MALADIE",
+    "word": "VIRGULE",
     "forbidden": [
-      "fièvre",
-      "lit",
-      "virus",
-      "guérir",
-      "contagieuse"
+      "ponctuation",
+      "pause",
+      "phrase",
+      "décimale",
+      "écriture"
     ],
     "category": "Général"
   },
@@ -8737,25 +8737,25 @@
   },
   {
     "id": 729,
-    "word": "JURASSIC PARK",
+    "word": "HITCHCOCK",
     "forbidden": [
-      "dinosaures",
-      "île",
-      "ADN",
-      "clôture",
-      "Spielberg"
+      "Psychose",
+      "suspense",
+      "oiseaux",
+      "douche",
+      "réalisateur"
     ],
     "category": "Films"
   },
   {
     "id": 730,
-    "word": "INDIANA JONES",
+    "word": "CORALINE",
     "forbidden": [
-      "fouet",
-      "chapeau",
-      "archéologue",
-      "temple",
-      "serpents"
+      "boutons",
+      "mère",
+      "porte",
+      "animation",
+      "Gaiman"
     ],
     "category": "Films"
   },
@@ -8821,25 +8821,25 @@
   },
   {
     "id": 736,
-    "word": "TOY STORY",
+    "word": "BAMBI",
     "forbidden": [
-      "jouets",
-      "Woody",
-      "cowboy",
-      "chambre",
-      "vivants"
+      "faon",
+      "Disney",
+      "maman",
+      "forêt",
+      "chasseur"
     ],
     "category": "Films"
   },
   {
     "id": 737,
-    "word": "KING KONG",
+    "word": "ANDROÏDE",
     "forbidden": [
-      "gorille",
-      "gratte-ciel",
-      "île",
-      "géant",
-      "avions"
+      "robot",
+      "humain",
+      "machine",
+      "science-fiction",
+      "imitation"
     ],
     "category": "Films"
   },
@@ -8893,13 +8893,13 @@
   },
   {
     "id": 742,
-    "word": "SOUCOUPE VOLANTE",
+    "word": "DÉNOUEMENT",
     "forbidden": [
-      "ovni",
-      "ciel",
-      "lumière",
-      "atterrir",
-      "ronde"
+      "fin",
+      "histoire",
+      "résolution",
+      "intrigue",
+      "conclusion"
     ],
     "category": "Films"
   },
@@ -8965,15 +8965,15 @@
   },
   {
     "id": 748,
-    "word": "HAPPY END",
+    "word": "TRÉMOLO",
     "forbidden": [
-      "fin",
-      "heureuse",
-      "baiser",
-      "larmes",
-      "cliché"
+      "répétition",
+      "rapide",
+      "note",
+      "vibration",
+      "cordes"
     ],
-    "category": "Films"
+    "category": "Musique"
   },
   {
     "id": 749,
@@ -9253,13 +9253,13 @@
   },
   {
     "id": 772,
-    "word": "FAUSSE NOTE",
+    "word": "SOURDINE",
     "forbidden": [
-      "grincer",
-      "oreille",
-      "rater",
-      "gêne",
-      "corriger"
+      "instrument",
+      "atténuer",
+      "son",
+      "trompette",
+      "discret"
     ],
     "category": "Musique"
   },
@@ -9301,13 +9301,13 @@
   },
   {
     "id": 776,
-    "word": "IMPRIMANTE 3D",
+    "word": "PIXELLISATION",
     "forbidden": [
-      "couches",
-      "plastique",
-      "fabriquer",
-      "objet",
-      "buse"
+      "image",
+      "carrés",
+      "résolution",
+      "agrandir",
+      "flou"
     ],
     "category": "Technologie"
   },
@@ -9325,15 +9325,15 @@
   },
   {
     "id": 778,
-    "word": "DISQUE DUR",
+    "word": "KAPLA",
     "forbidden": [
-      "stocker",
-      "interne",
-      "données",
-      "tourner",
-      "panne"
+      "planchettes",
+      "bois",
+      "construction",
+      "empiler",
+      "tour"
     ],
-    "category": "Technologie"
+    "category": "Jeux"
   },
   {
     "id": 779,
@@ -9493,15 +9493,15 @@
   },
   {
     "id": 792,
-    "word": "CAPTURE D'ÉCRAN",
+    "word": "GOUGÈRE",
     "forbidden": [
-      "bouton",
-      "image",
-      "partager",
-      "sauvegarder",
-      "montrer"
+      "Bourgogne",
+      "fromage",
+      "pâte",
+      "choux",
+      "apéritif"
     ],
-    "category": "Technologie"
+    "category": "Nourriture"
   },
   {
     "id": 793,
@@ -9565,27 +9565,27 @@
   },
   {
     "id": 798,
-    "word": "VOITURE ÉLECTRIQUE",
+    "word": "SOCCA",
     "forbidden": [
-      "borne",
-      "recharger",
-      "silencieuse",
-      "autonomie",
-      "prise"
+      "Nice",
+      "pois chiches",
+      "galette",
+      "four",
+      "farine"
     ],
-    "category": "Technologie"
+    "category": "Nourriture"
   },
   {
     "id": 799,
-    "word": "INTELLIGENCE ARTIFICIELLE",
+    "word": "ALIGOT",
     "forbidden": [
-      "apprendre",
-      "modèle",
-      "générer",
-      "données",
-      "ChatGPT"
+      "purée",
+      "tomme",
+      "Aubrac",
+      "filant",
+      "patates"
     ],
-    "category": "Technologie"
+    "category": "Nourriture"
   },
   {
     "id": 800,
@@ -9625,13 +9625,13 @@
   },
   {
     "id": 803,
-    "word": "TRIVIAL PURSUIT",
+    "word": "SOKOBAN",
     "forbidden": [
-      "camemberts",
-      "culture",
-      "questions",
-      "parts",
-      "plateau"
+      "caisses",
+      "pousser",
+      "entrepôt",
+      "grille",
+      "réflexion"
     ],
     "category": "Jeux"
   },
@@ -9661,15 +9661,15 @@
   },
   {
     "id": 806,
-    "word": "PUISSANCE 4",
+    "word": "CANELÉ",
     "forbidden": [
-      "jetons",
-      "grille",
-      "aligner",
-      "quatre",
-      "tomber"
+      "Bordeaux",
+      "rhum",
+      "vanille",
+      "cannelures",
+      "caramel"
     ],
-    "category": "Jeux"
+    "category": "Nourriture"
   },
   {
     "id": 807,
@@ -9685,15 +9685,15 @@
   },
   {
     "id": 808,
-    "word": "BATAILLE NAVALE",
+    "word": "PISSALADIÈRE",
     "forbidden": [
-      "grille",
-      "touché",
-      "coulé",
-      "bateaux",
-      "coordonnées"
+      "oignons",
+      "anchois",
+      "olives",
+      "Nice",
+      "tarte"
     ],
-    "category": "Jeux"
+    "category": "Nourriture"
   },
   {
     "id": 809,
@@ -9721,15 +9721,15 @@
   },
   {
     "id": 811,
-    "word": "LOUP-GAROU",
+    "word": "RÖSTI",
     "forbidden": [
-      "village",
-      "nuit",
-      "éliminer",
-      "rôles",
-      "maire"
+      "Suisse",
+      "galette",
+      "râpé",
+      "poêle",
+      "patates"
     ],
-    "category": "Jeux"
+    "category": "Nourriture"
   },
   {
     "id": 812,
@@ -10009,13 +10009,13 @@
   },
   {
     "id": 835,
-    "word": "CAMPING-CAR",
+    "word": "TRANSBORDEUR",
     "forbidden": [
-      "rouler",
-      "dormir",
-      "aire",
-      "autonome",
-      "famille"
+      "bac",
+      "traversée",
+      "véhicules",
+      "port",
+      "bateau"
     ],
     "category": "Voyage"
   },
@@ -10057,13 +10057,13 @@
   },
   {
     "id": 839,
-    "word": "LAMPE TORCHE",
+    "word": "DÉTROIT",
     "forbidden": [
-      "piles",
-      "faisceau",
-      "nuit",
-      "allumer",
-      "tenir"
+      "passage",
+      "mer",
+      "Gibraltar",
+      "chenal",
+      "terres"
     ],
     "category": "Voyage"
   },
@@ -10081,15 +10081,15 @@
   },
   {
     "id": 841,
-    "word": "CRÈME SOLAIRE",
+    "word": "MISO",
     "forbidden": [
-      "indice",
-      "étaler",
-      "plage",
-      "protéger",
-      "coup"
+      "soja",
+      "soupe",
+      "Japon",
+      "fermenté",
+      "pâte"
     ],
-    "category": "Voyage"
+    "category": "Nourriture"
   },
   {
     "id": 842,
