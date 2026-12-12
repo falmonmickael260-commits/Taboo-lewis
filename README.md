@@ -17,7 +17,7 @@ Jeu de type Taboo multijoueur en temps réel : 2 équipes, 4 joueurs maximum par
 3. **SQL Editor → New query**.
 4. Copie-colle tout le contenu de `supabase/schema.sql` et exécute-le.
 
-Le SQL crée les 500 cartes, les rooms, les joueurs, les fonctions sécurisées de création/join/start/action/fin de tour et la configuration Realtime.
+Le SQL crée les 600 cartes, les rooms, les joueurs, les fonctions sécurisées de création/join/start/action/fin de tour et la configuration Realtime.
 
 ### 2. Variables d'environnement
 Copie `.env.example` en `.env.local` :
