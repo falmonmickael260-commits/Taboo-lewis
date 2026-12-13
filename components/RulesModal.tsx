@@ -109,7 +109,7 @@ export default function RulesModal({ open, onClose }: Props) {
           <Action
             label="Passer"
             className="bg-white/10 text-slate-200"
-            text="Aucun point, nouvelle carte, le chrono continue."
+            text="Deux passes maximum par tour. Aucun point, le chrono continue."
           />
           <Action
             label="Buzz"

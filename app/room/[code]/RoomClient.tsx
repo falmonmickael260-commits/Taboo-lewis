@@ -426,6 +426,7 @@ export default function RoomClient({code}:{code:string}) {
           currentTeam={room.current_team}
           busy={busy}
           onFound={() => run(() => gameAction(code, "found"))}
+          passesLeft={Math.max(0, 2 - (room.passes_used ?? 0))}
           onPass={() => run(() => gameAction(code, "pass"))}
           onBuzz={() => run(() => gameAction(code, "buzz"))}
         />

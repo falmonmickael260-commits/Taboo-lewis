@@ -8,6 +8,7 @@ interface Props {
   currentTeam: Team | null;
   busy: boolean;
   onFound: () => void;
+  passesLeft: number;
   onPass: () => void;
   onBuzz: () => void;
 }
@@ -22,6 +23,7 @@ export default function GameControls({
   currentTeam,
   busy,
   onFound,
+  passesLeft,
   onPass,
   onBuzz,
 }: Props) {
@@ -31,10 +33,10 @@ export default function GameControls({
         <button
           type="button"
           onClick={onPass}
-          disabled={busy}
-          className="btn-ghost col-span-2 py-5 text-sm"
+          disabled={busy || passesLeft === 0}
+          className="btn-ghost col-span-2 py-5 text-sm disabled:opacity-40"
         >
-          Passer
+          Passer {passesLeft}/2
         </button>
         <button
           type="button"

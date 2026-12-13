@@ -5,6 +5,7 @@ export type GameActionName = "found" | "pass" | "buzz";
 
 export interface Room {
   pack_id: number;
+  passes_used: number;
   id: string;
   code: string;
   status: RoomStatus;
