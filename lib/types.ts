@@ -4,6 +4,7 @@ export type RoomStatus = "lobby" | "playing" | "finished";
 export type GameActionName = "found" | "pass" | "buzz";
 
 export interface Room {
+  pack_id: number;
   id: string;
   code: string;
   status: RoomStatus;

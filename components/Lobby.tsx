@@ -10,6 +10,7 @@ interface Props {
   myId: string | null;
   onlineIds: Set<string>;
   busy: boolean;
+  onPack: (pack: number) => void;
   onStart: () => void;
   onSwitchTeam: (team: Team) => void;
   onRules: () => void;
@@ -22,6 +23,7 @@ export default function Lobby({
   myId,
   onlineIds,
   busy,
+  onPack,
   onStart,
   onSwitchTeam,
   onRules,
@@ -58,6 +60,36 @@ export default function Lobby({
           ❓ Comment jouer ?
         </button>
       </div>
+
+      <section className="panel p-4" aria-label="Choix du pack">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="font-black text-white">{isHost ? "Choisis ton pack" : "Pack de la partie"}</h2>
+          <span className="text-sm font-bold text-emerald-300" aria-live="polite">
+            Pack {room.pack_id ?? 1} · 300 mots
+          </span>
+        </div>
+        {isHost && (
+          <div className="mt-3 grid grid-cols-5 gap-2">
+            {Array.from({ length: 10 }, (_, i) => i + 1).map(pack => {
+              const selected = (room.pack_id ?? 1) === pack;
+              return (
+                <button key={pack} type="button" aria-label={`Pack ${pack}`}
+                  aria-pressed={selected} disabled={busy}
+                  onClick={() => !selected && onPack(pack)}
+                  className={`min-h-12 rounded-xl border text-lg font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-white ${selected
+                    ? "border-emerald-300 bg-emerald-300 text-slate-950"
+                    : "border-white/15 bg-white/5 text-white hover:bg-white/10"}`}>
+                  {pack}
+                </button>
+              );
+            })}
+          </div>
+        )}
+        <p className="mt-3 text-xs leading-5 text-slate-300">
+          Disney et vie quotidienne dans chaque pack. Aucun mot en commun entre les packs.
+          {isHost && " Après une partie, le pack suivant est proposé."}
+        </p>
+      </section>
 
       <div className="grid gap-3.5 sm:grid-cols-2">
         <PlayerList

@@ -10,7 +10,7 @@ import RulesModal, { RULES_SEEN_KEY } from "@/components/RulesModal";
 import ScoreBoard from "@/components/ScoreBoard";
 import TabooCard from "@/components/TabooCard";
 import Timer from "@/components/Timer";
-import { cleanError, endTurn, getRoomState, findPlayer, gameAction, joinRoom, leaveRoom, restartGame, startGame, teamPlayers } from "@/lib/game";
+import { cleanError, endTurn, getRoomState, findPlayer, gameAction, joinRoom, leaveRoom, restartGame, selectPack, startGame, teamPlayers } from "@/lib/game";
 import { sendRoomToPlatform } from "@/components/PlatformBridge";
 import { MAX_PER_TEAM, type Card, type GameActionName, type Player, type Role, type Room, type Team } from "@/lib/types";
 import type { ViewerState } from "@/lib/game";
@@ -334,6 +334,7 @@ export default function RoomClient({code}:{code:string}) {
             myId={myId}
             onlineIds={onlineIds}
             busy={busy}
+            onPack={(pack) => run(() => selectPack(code, pack))}
             onStart={() => run(() => startGame(code))}
             onSwitchTeam={(t) => run(() => joinRoom(code, me.name, t))}
             onRules={() => setRulesOpen(true)}

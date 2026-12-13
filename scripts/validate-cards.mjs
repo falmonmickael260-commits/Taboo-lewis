@@ -106,6 +106,11 @@ if (!Array.isArray(cards)) {
   }
 }
 
+for (let pack = 1; pack <= 10; pack++) {
+  const count = cards.filter(card => card.pack_id === pack).length;
+  if (count !== 300) errors.push(`Pack ${pack} : ${count} cartes au lieu de 300`);
+}
+if (cards.length !== 3000) errors.push("10 packs de 300 cartes requis");
 if (errors.length > 0) {
   console.error(`\n[cards] ${errors.length} erreur(s) :\n`);
   for (const e of errors) console.error("  - " + e);
@@ -113,4 +118,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`[cards] OK : ${cards.length} cartes valides, ${new Set(cards.map((c) => c.category)).size} categories.`);
+console.error(`[cards] OK : ${cards.length} cartes valides, ${new Set(cards.map((c) => c.category)).size} categories.`);
