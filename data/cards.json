@@ -1,7201 +1,4801 @@
 [
   {
     "id": 1,
-    "word": "MICKEY",
+    "word": "TIANA",
     "forbidden": [
-      "noir",
-      "oreilles",
-      "Minnie",
-      "gants",
-      "rouge"
+      "restaurant",
+      "grenouille",
+      "robe",
+      "verte",
+      "cuisine"
     ],
     "category": "Films"
   },
   {
     "id": 2,
-    "word": "MINNIE",
+    "word": "MERLIN",
     "forbidden": [
-      "nœud",
-      "Mickey",
-      "pois",
-      "robe",
-      "rose"
+      "magicien",
+      "barbe",
+      "épée",
+      "chapeau",
+      "roi"
     ],
     "category": "Films"
   },
   {
     "id": 3,
-    "word": "DONALD",
+    "word": "URSULA",
     "forbidden": [
-      "canard",
-      "marin",
-      "bleu",
-      "bec",
-      "colère"
+      "tentacules",
+      "voix",
+      "méchante",
+      "mer",
+      "violette"
     ],
     "category": "Films"
   },
   {
     "id": 4,
-    "word": "DAISY",
+    "word": "JAFAR",
     "forbidden": [
-      "canard",
-      "Donald",
-      "violet",
-      "nœud",
-      "amie"
+      "serpent",
+      "palais",
+      "perroquet",
+      "sorcier",
+      "lampe"
     ],
     "category": "Films"
   },
   {
     "id": 5,
-    "word": "DINGO",
+    "word": "KRISTOFF",
     "forbidden": [
-      "chien",
-      "maladroit",
-      "chapeau",
-      "vert",
-      "grand"
+      "glace",
+      "traîneau",
+      "renne",
+      "blond",
+      "montagne"
     ],
     "category": "Films"
   },
   {
     "id": 6,
-    "word": "PLUTO",
+    "word": "MAUI",
     "forbidden": [
-      "chien",
-      "jaune",
-      "collier",
-      "os",
-      "aboyer"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 7,
-    "word": "PICSOU",
-    "forbidden": [
-      "argent",
-      "coffre",
-      "riche",
-      "pièces",
-      "canard"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 8,
-    "word": "SIMBA",
-    "forbidden": [
-      "petit",
-      "roi",
-      "savane",
-      "père",
-      "bébé"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 9,
-    "word": "NALA",
-    "forbidden": [
-      "lionne",
-      "Simba",
-      "amie",
-      "reine",
-      "chasse"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 10,
-    "word": "MUFASA",
-    "forbidden": [
-      "père",
-      "lion",
-      "roi",
-      "ciel",
-      "savane"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 11,
-    "word": "SCAR",
-    "forbidden": [
-      "méchant",
-      "oncle",
-      "cicatrice",
-      "lion",
-      "trône"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 12,
-    "word": "TIMON",
-    "forbidden": [
-      "Pumbaa",
-      "insectes",
-      "petit",
-      "Hakuna",
-      "désert"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 13,
-    "word": "PUMBAA",
-    "forbidden": [
-      "Timon",
-      "cochon",
-      "gaz",
-      "savane",
-      "insectes"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 14,
-    "word": "BAMBI",
-    "forbidden": [
-      "faon",
-      "forêt",
-      "mère",
-      "cerf",
-      "Panpan"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 15,
-    "word": "PANPAN",
-    "forbidden": [
-      "lapin",
-      "pied",
-      "Bambi",
-      "gris",
-      "forêt"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 16,
-    "word": "DUMBO",
-    "forbidden": [
-      "gris",
-      "oreilles",
-      "voler",
-      "cirque",
-      "bébé"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 17,
-    "word": "PINOCCHIO",
-    "forbidden": [
-      "nez",
-      "bois",
-      "vérité",
-      "garçon",
-      "pantin"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 18,
-    "word": "CENDRILLON",
-    "forbidden": [
-      "robe",
-      "bal",
-      "minuit",
-      "citrouille",
-      "prince"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 19,
-    "word": "ARIEL",
-    "forbidden": [
-      "sirène",
-      "mer",
-      "cheveux",
-      "poisson",
-      "prince"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 20,
-    "word": "BELLE",
-    "forbidden": [
-      "bête",
-      "rose",
-      "livres",
-      "château",
-      "jaune"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 21,
-    "word": "JASMINE",
-    "forbidden": [
-      "princesse",
-      "tapis",
-      "tigre",
-      "palais",
-      "bleu"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 22,
-    "word": "ALADDIN",
-    "forbidden": [
-      "lampe",
-      "tapis",
-      "Jasmine",
-      "voleur",
-      "singe"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 23,
-    "word": "GÉNIE",
-    "forbidden": [
-      "lampe",
-      "vœux",
-      "bleu",
-      "magie",
-      "libérer"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 24,
-    "word": "MULAN",
-    "forbidden": [
-      "Chine",
-      "guerrière",
-      "dragon",
-      "père",
-      "armée"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 25,
-    "word": "POCAHONTAS",
-    "forbidden": [
-      "nature",
-      "vent",
-      "rivière",
-      "couleurs",
-      "forêt"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 26,
-    "word": "RAIPONCE",
-    "forbidden": [
-      "cheveux",
-      "tour",
-      "blonde",
-      "tresse",
-      "fleurs"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 27,
-    "word": "AURORE",
-    "forbidden": [
-      "princesse",
-      "dormir",
-      "forêt",
-      "rose",
-      "baiser"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 28,
-    "word": "MALÉFIQUE",
-    "forbidden": [
-      "cornes",
-      "fée",
-      "dragon",
-      "méchante",
-      "sort"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 29,
-    "word": "ELSA",
-    "forbidden": [
-      "reine",
-      "glace",
-      "blonde",
-      "pouvoirs",
-      "sœur"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 30,
-    "word": "ANNA",
-    "forbidden": [
-      "Elsa",
-      "sœur",
-      "rousse",
-      "princesse",
-      "tresses"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 31,
-    "word": "OLAF",
-    "forbidden": [
-      "blanc",
-      "carotte",
-      "été",
-      "bonhomme",
-      "câlin"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 32,
-    "word": "SVEN",
-    "forbidden": [
-      "renne",
-      "traîneau",
-      "carotte",
-      "glace",
-      "bois"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 33,
-    "word": "VAIANA",
-    "forbidden": [
-      "océan",
-      "île",
-      "bateau",
-      "poulet",
-      "cœur"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 34,
-    "word": "STITCH",
-    "forbidden": [
-      "petit",
-      "extraterrestre",
-      "oreilles",
-      "famille",
-      "Hawaï"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 35,
-    "word": "LILO",
-    "forbidden": [
-      "Stitch",
-      "fille",
-      "Hawaï",
-      "danse",
-      "sœur"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 36,
-    "word": "WINNIE",
-    "forbidden": [
-      "ours",
-      "miel",
-      "rouge",
-      "pot",
-      "forêt"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 37,
-    "word": "TIGROU",
-    "forbidden": [
-      "tigre",
-      "bondir",
-      "queue",
-      "rayures",
-      "orange"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 38,
-    "word": "PORCINET",
-    "forbidden": [
-      "cochon",
-      "rose",
-      "peur",
-      "ami",
-      "petit"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 39,
-    "word": "BOURRIQUET",
-    "forbidden": [
-      "âne",
-      "triste",
-      "queue",
-      "gris",
-      "cabane"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 40,
-    "word": "BALOO",
-    "forbidden": [
-      "ours",
-      "jungle",
-      "miel",
-      "danser",
-      "rivière"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 41,
-    "word": "MOWGLI",
-    "forbidden": [
-      "enfant",
-      "jungle",
-      "loup",
-      "ours",
-      "garçon"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 42,
-    "word": "TARZAN",
-    "forbidden": [
-      "liane",
-      "singe",
-      "jungle",
-      "crier",
-      "gorille"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 43,
-    "word": "ALICE",
-    "forbidden": [
-      "lapin",
-      "pays",
-      "merveilles",
-      "thé",
-      "robe"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 44,
-    "word": "CLOCHETTE",
-    "forbidden": [
-      "fée",
-      "ailes",
-      "verte",
-      "poudre",
-      "voler"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 45,
-    "word": "CRUELLA",
-    "forbidden": [
-      "chiens",
-      "fourrure",
-      "noir",
-      "blanc",
-      "méchante"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 46,
-    "word": "NEMO",
-    "forbidden": [
-      "blanc",
-      "orange",
-      "papa",
-      "océan",
-      "perdu"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 47,
-    "word": "DORY",
-    "forbidden": [
-      "mémoire",
-      "poisson",
-      "oublier",
-      "bleu",
-      "mer"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 48,
-    "word": "WOODY",
-    "forbidden": [
-      "jouet",
-      "cowboy",
-      "chapeau",
-      "shérif",
-      "bottes"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 49,
-    "word": "BUZZ",
-    "forbidden": [
-      "espace",
-      "jouet",
-      "éclair",
-      "voler",
-      "infini"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 50,
-    "word": "RATATOUILLE",
-    "forbidden": [
-      "souris",
-      "cuisine",
-      "Paris",
-      "chef",
-      "légumes"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 51,
-    "word": "CARS",
-    "forbidden": [
-      "voiture",
-      "course",
-      "rouge",
-      "Pixar",
-      "vitesse"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 52,
-    "word": "COCO",
-    "forbidden": [
-      "musique",
-      "squelette",
-      "guitare",
-      "famille",
-      "Mexique"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 53,
-    "word": "ENCANTO",
-    "forbidden": [
-      "famille",
-      "maison",
-      "magie",
-      "Colombie",
-      "Bruno"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 54,
-    "word": "REBELLE",
-    "forbidden": [
-      "rousse",
-      "arc",
-      "ours",
-      "princesse",
-      "cheveux"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 55,
-    "word": "DISNEY",
-    "forbidden": [
-      "château",
-      "dessins",
-      "animés",
-      "parc",
-      "souris"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 56,
-    "word": "PIXAR",
-    "forbidden": [
-      "lampe",
-      "films",
-      "animation",
-      "jouets",
-      "studio"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 57,
-    "word": "PRINCESSE",
-    "forbidden": [
-      "couronne",
-      "robe",
-      "bal",
-      "château",
-      "reine"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 58,
-    "word": "PIRATE",
-    "forbidden": [
-      "trésor",
-      "bateau",
       "crochet",
-      "œil",
-      "mer"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 59,
-    "word": "SIRÈNE",
-    "forbidden": [
-      "poisson",
-      "queue",
-      "mer",
-      "chanter",
-      "fille"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 60,
-    "word": "DRAGON",
-    "forbidden": [
-      "feu",
-      "ailes",
-      "voler",
-      "monstre",
-      "écailles"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 61,
-    "word": "FÉE",
-    "forbidden": [
-      "baguette",
-      "magie",
-      "ailes",
-      "petite",
-      "poudre"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 62,
-    "word": "SORCIÈRE",
-    "forbidden": [
-      "balai",
-      "chapeau",
-      "potion",
-      "nez",
-      "chat"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 63,
-    "word": "FANTÔME",
-    "forbidden": [
-      "blanc",
-      "peur",
-      "drap",
-      "maison",
-      "esprit"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 64,
-    "word": "VAMPIRE",
-    "forbidden": [
-      "dents",
-      "sang",
-      "nuit",
-      "cape",
-      "ail"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 65,
-    "word": "MONSTRE",
-    "forbidden": [
-      "peur",
-      "lit",
-      "vert",
-      "griffes",
-      "géant"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 66,
-    "word": "ROBOT",
-    "forbidden": [
-      "métal",
-      "machine",
-      "boutons",
-      "futur",
-      "piles"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 67,
-    "word": "LICORNE",
-    "forbidden": [
-      "cheval",
-      "blanc",
-      "rose",
-      "magie",
-      "couleurs"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 68,
-    "word": "DINOSAURE",
-    "forbidden": [
-      "géant",
-      "disparu",
-      "dents",
-      "fossile",
-      "vert"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 69,
-    "word": "SUPERMAN",
-    "forbidden": [
-      "voler",
-      "cape",
-      "rouge",
-      "héros",
-      "force"
-    ],
-    "category": "Films"
-  },
-  {
-    "id": 70,
-    "word": "BATMAN",
-    "forbidden": [
-      "nuit",
-      "chauve-souris",
-      "noir",
-      "masque",
+      "tatouages",
+      "île",
+      "océan",
       "héros"
     ],
     "category": "Films"
   },
   {
-    "id": 71,
-    "word": "CHIEN",
+    "id": 7,
+    "word": "MIRABEL",
     "forbidden": [
-      "animal",
-      "os",
-      "laisse",
-      "fidèle",
-      "niche"
+      "lunettes",
+      "famille",
+      "maison",
+      "robe",
+      "Colombie"
     ],
-    "category": "Animaux"
+    "category": "Films"
+  },
+  {
+    "id": 8,
+    "word": "HERCULE",
+    "forbidden": [
+      "force",
+      "Grèce",
+      "dieux",
+      "héros",
+      "muscles"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 9,
+    "word": "RÉMY",
+    "forbidden": [
+      "cuisine",
+      "Paris",
+      "fromage",
+      "chef",
+      "petit"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 10,
+    "word": "GARFIELD",
+    "forbidden": [
+      "chat",
+      "orange",
+      "lasagnes",
+      "paresseux",
+      "lundi"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 11,
+    "word": "SNOOPY",
+    "forbidden": [
+      "chien",
+      "blanc",
+      "niche",
+      "dessin",
+      "noir"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 12,
+    "word": "OBÉLIX",
+    "forbidden": [
+      "menhir",
+      "gros",
+      "potion",
+      "moustache",
+      "rayures"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 13,
+    "word": "IDÉFIX",
+    "forbidden": [
+      "chien",
+      "blanc",
+      "petit",
+      "Gaulois",
+      "arbre"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 14,
+    "word": "PANORAMIX",
+    "forbidden": [
+      "potion",
+      "barbe",
+      "druide",
+      "village",
+      "chaudron"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 15,
+    "word": "MILOU",
+    "forbidden": [
+      "chien",
+      "blanc",
+      "reporter",
+      "petit",
+      "aventure"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 16,
+    "word": "SCHTROUMPF",
+    "forbidden": [
+      "bleu",
+      "petit",
+      "champignon",
+      "village",
+      "bonnet"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 17,
+    "word": "GARGAMEL",
+    "forbidden": [
+      "sorcier",
+      "chat",
+      "bleu",
+      "méchant",
+      "forêt"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 18,
+    "word": "PIKACHU",
+    "forbidden": [
+      "jaune",
+      "électricité",
+      "oreilles",
+      "éclair",
+      "souris"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 19,
+    "word": "POKÉMON",
+    "forbidden": [
+      "attraper",
+      "monstre",
+      "boule",
+      "combat",
+      "dessin"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 20,
+    "word": "MARIO",
+    "forbidden": [
+      "plombier",
+      "rouge",
+      "moustache",
+      "princesse",
+      "tuyau"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 21,
+    "word": "LUIGI",
+    "forbidden": [
+      "vert",
+      "frère",
+      "plombier",
+      "moustache",
+      "casquette"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 22,
+    "word": "PEACH",
+    "forbidden": [
+      "rose",
+      "princesse",
+      "château",
+      "champignon",
+      "couronne"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 23,
+    "word": "SONIC",
+    "forbidden": [
+      "bleu",
+      "rapide",
+      "hérisson",
+      "courir",
+      "anneaux"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 24,
+    "word": "HULK",
+    "forbidden": [
+      "vert",
+      "colère",
+      "géant",
+      "muscles",
+      "fort"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 25,
+    "word": "THOR",
+    "forbidden": [
+      "marteau",
+      "éclair",
+      "dieu",
+      "cape",
+      "blond"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 26,
+    "word": "YODA",
+    "forbidden": [
+      "vert",
+      "oreilles",
+      "petit",
+      "maître",
+      "espace"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 27,
+    "word": "VADOR",
+    "forbidden": [
+      "noir",
+      "casque",
+      "respiration",
+      "père",
+      "espace"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 28,
+    "word": "HARRY",
+    "forbidden": [
+      "lunettes",
+      "sorcier",
+      "cicatrice",
+      "école",
+      "magie"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 29,
+    "word": "HERMIONE",
+    "forbidden": [
+      "livres",
+      "magie",
+      "école",
+      "amie",
+      "intelligente"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 30,
+    "word": "POUDLARD",
+    "forbidden": [
+      "école",
+      "magie",
+      "château",
+      "train",
+      "élèves"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 31,
+    "word": "DOBBY",
+    "forbidden": [
+      "chaussette",
+      "elfe",
+      "oreilles",
+      "libre",
+      "maison"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 32,
+    "word": "VOLDEMORT",
+    "forbidden": [
+      "méchant",
+      "nez",
+      "magie",
+      "serpent",
+      "nom"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 33,
+    "word": "BARBIE",
+    "forbidden": [
+      "rose",
+      "poupée",
+      "blonde",
+      "maison",
+      "voiture"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 34,
+    "word": "GRU",
+    "forbidden": [
+      "méchant",
+      "lune",
+      "nez",
+      "jaune",
+      "filles"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 35,
+    "word": "FIONA",
+    "forbidden": [
+      "princesse",
+      "verte",
+      "tour",
+      "ogre",
+      "rousse"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 36,
+    "word": "MADAGASCAR",
+    "forbidden": [
+      "zoo",
+      "île",
+      "lion",
+      "girafe",
+      "animaux"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 37,
+    "word": "PADDINGTON",
+    "forbidden": [
+      "ours",
+      "chapeau",
+      "manteau",
+      "Londres",
+      "marmelade"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 38,
+    "word": "PEPPA",
+    "forbidden": [
+      "cochon",
+      "rose",
+      "boue",
+      "George",
+      "dessin"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 39,
+    "word": "DORA",
+    "forbidden": [
+      "voyage",
+      "carte",
+      "singe",
+      "sac",
+      "explorer"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 40,
+    "word": "SCOOBY",
+    "forbidden": [
+      "chien",
+      "peur",
+      "fantômes",
+      "mystère",
+      "biscuits"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 41,
+    "word": "NINJA",
+    "forbidden": [
+      "masque",
+      "noir",
+      "Japon",
+      "discret",
+      "combat"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 42,
+    "word": "COWBOY",
+    "forbidden": [
+      "cheval",
+      "chapeau",
+      "bottes",
+      "ranch",
+      "ouest"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 43,
+    "word": "CHEVALIER",
+    "forbidden": [
+      "armure",
+      "château",
+      "épée",
+      "roi",
+      "bouclier"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 44,
+    "word": "PRINCE",
+    "forbidden": [
+      "couronne",
+      "château",
+      "roi",
+      "fils",
+      "mariage"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 45,
+    "word": "ROI",
+    "forbidden": [
+      "couronne",
+      "trône",
+      "reine",
+      "royaume",
+      "château"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 46,
+    "word": "REINE",
+    "forbidden": [
+      "couronne",
+      "château",
+      "trône",
+      "femme",
+      "royaume"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 47,
+    "word": "SOLDAT",
+    "forbidden": [
+      "armée",
+      "uniforme",
+      "guerre",
+      "marcher",
+      "casque"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 48,
+    "word": "MAGICIEN",
+    "forbidden": [
+      "chapeau",
+      "lapin",
+      "spectacle",
+      "tour",
+      "baguette"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 49,
+    "word": "LUTIN",
+    "forbidden": [
+      "Noël",
+      "petit",
+      "cadeau",
+      "bonnet",
+      "vert"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 50,
+    "word": "GÉANT",
+    "forbidden": [
+      "grand",
+      "énorme",
+      "conte",
+      "haut",
+      "petit"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 51,
+    "word": "NAIN",
+    "forbidden": [
+      "petit",
+      "barbe",
+      "mine",
+      "sept",
+      "forêt"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 52,
+    "word": "OGRE",
+    "forbidden": [
+      "monstre",
+      "manger",
+      "enfants",
+      "conte",
+      "gros"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 53,
+    "word": "ELFE",
+    "forbidden": [
+      "oreilles",
+      "forêt",
+      "magie",
+      "pointues",
+      "Noël"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 54,
+    "word": "TROLL",
+    "forbidden": [
+      "pont",
+      "monstre",
+      "grotte",
+      "laid",
+      "conte"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 55,
+    "word": "DIABLE",
+    "forbidden": [
+      "rouge",
+      "cornes",
+      "enfer",
+      "queue",
+      "feu"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 56,
+    "word": "ANGE",
+    "forbidden": [
+      "blanc",
+      "ailes",
+      "ciel",
+      "nuage",
+      "auréole"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 57,
+    "word": "SQUELETTE",
+    "forbidden": [
+      "os",
+      "blanc",
+      "mort",
+      "Halloween",
+      "corps"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 58,
+    "word": "ÉPOUVANTAIL",
+    "forbidden": [
+      "paille",
+      "oiseaux",
+      "champ",
+      "chapeau",
+      "peur"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 59,
+    "word": "ALIEN",
+    "forbidden": [
+      "espace",
+      "planète",
+      "vert",
+      "soucoupe",
+      "Terre"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 60,
+    "word": "DÉTECTIVE",
+    "forbidden": [
+      "enquête",
+      "loupe",
+      "indice",
+      "mystère",
+      "police"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 61,
+    "word": "VOLEUR",
+    "forbidden": [
+      "argent",
+      "prendre",
+      "police",
+      "banque",
+      "prison"
+    ],
+    "category": "Films"
+  },
+  {
+    "id": 62,
+    "word": "APPLAUDIR",
+    "forbidden": [
+      "mains",
+      "bravo",
+      "public",
+      "spectacle",
+      "taper"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 63,
+    "word": "SIFFLER",
+    "forbidden": [
+      "bouche",
+      "lèvres",
+      "bruit",
+      "arbitre",
+      "mélodie"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 64,
+    "word": "SOUFFLER",
+    "forbidden": [
+      "bougies",
+      "bouche",
+      "air",
+      "vent",
+      "anniversaire"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 65,
+    "word": "RESPIRER",
+    "forbidden": [
+      "air",
+      "nez",
+      "poumons",
+      "bouche",
+      "vivre"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 66,
+    "word": "TOUSSER",
+    "forbidden": [
+      "gorge",
+      "malade",
+      "bruit",
+      "rhume",
+      "bouche"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 67,
+    "word": "AVALER",
+    "forbidden": [
+      "gorge",
+      "manger",
+      "bouche",
+      "boire",
+      "descendre"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 68,
+    "word": "MÂCHER",
+    "forbidden": [
+      "dents",
+      "bouche",
+      "manger",
+      "chewing-gum",
+      "nourriture"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 69,
+    "word": "CROQUER",
+    "forbidden": [
+      "dents",
+      "pomme",
+      "mordre",
+      "dur",
+      "manger"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 70,
+    "word": "LÉCHER",
+    "forbidden": [
+      "langue",
+      "glace",
+      "bouche",
+      "chien",
+      "goûter"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 71,
+    "word": "GOÛTER",
+    "forbidden": [
+      "manger",
+      "saveur",
+      "essayer",
+      "langue",
+      "sucre"
+    ],
+    "category": "Général"
   },
   {
     "id": 72,
-    "word": "CHAT",
+    "word": "ÉCOUTER",
     "forbidden": [
-      "animal",
-      "moustaches",
-      "lait",
-      "souris",
-      "griffes"
+      "oreilles",
+      "musique",
+      "entendre",
+      "son",
+      "attention"
     ],
-    "category": "Animaux"
+    "category": "Général"
   },
   {
     "id": 73,
-    "word": "LAPIN",
-    "forbidden": [
-      "carotte",
-      "oreilles",
-      "sauter",
-      "blanc",
-      "terrier"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 74,
-    "word": "HAMSTER",
-    "forbidden": [
-      "roue",
-      "cage",
-      "graines",
-      "petit",
-      "joues"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 75,
-    "word": "SOURIS",
-    "forbidden": [
-      "fromage",
-      "grise",
-      "piège",
-      "petite",
-      "trou"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 76,
-    "word": "RAT",
-    "forbidden": [
-      "égouts",
-      "queue",
-      "gris",
-      "gros",
-      "cave"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 77,
-    "word": "CHEVAL",
-    "forbidden": [
-      "galop",
-      "selle",
-      "crinière",
-      "monter",
-      "ferme"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 78,
-    "word": "PONEY",
-    "forbidden": [
-      "petit",
-      "cheval",
-      "enfant",
-      "selle",
-      "crinière"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 79,
-    "word": "ÂNE",
-    "forbidden": [
-      "oreilles",
-      "gris",
-      "ferme",
-      "têtu",
-      "dos"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 80,
-    "word": "VACHE",
-    "forbidden": [
-      "animal",
-      "ferme",
-      "taches",
-      "herbe",
-      "cornes"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 81,
-    "word": "VEAU",
-    "forbidden": [
-      "vache",
-      "petit",
-      "lait",
-      "ferme",
-      "viande"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 82,
-    "word": "TAUREAU",
-    "forbidden": [
-      "cornes",
-      "rouge",
-      "fort",
-      "vache",
-      "courir"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 83,
-    "word": "MOUTON",
-    "forbidden": [
-      "laine",
-      "blanc",
-      "troupeau",
-      "ferme",
-      "berger"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 84,
-    "word": "AGNEAU",
-    "forbidden": [
-      "mouton",
-      "petit",
-      "blanc",
-      "ferme",
-      "laine"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 85,
-    "word": "CHÈVRE",
-    "forbidden": [
-      "fromage",
-      "cornes",
-      "lait",
-      "montagne",
-      "barbe"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 86,
-    "word": "COCHON",
-    "forbidden": [
-      "rose",
-      "boue",
-      "ferme",
-      "jambon",
-      "queue"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 87,
-    "word": "POULE",
-    "forbidden": [
-      "œuf",
-      "ferme",
-      "plumes",
-      "graines",
-      "picorer"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 88,
-    "word": "COQ",
-    "forbidden": [
-      "matin",
-      "chanter",
-      "ferme",
-      "rouge",
-      "crête"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 89,
-    "word": "POUSSIN",
-    "forbidden": [
-      "jaune",
-      "œuf",
-      "bébé",
-      "plumes",
-      "ferme"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 90,
-    "word": "CANARD",
-    "forbidden": [
-      "mare",
-      "bec",
-      "jaune",
-      "plumes",
-      "nager"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 91,
-    "word": "OIE",
-    "forbidden": [
-      "blanche",
-      "cou",
-      "ferme",
-      "plumes",
-      "bec"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 92,
-    "word": "DINDE",
-    "forbidden": [
-      "Noël",
-      "ferme",
-      "four",
-      "plumes",
-      "repas"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 93,
-    "word": "OISEAU",
-    "forbidden": [
-      "ailes",
-      "nid",
-      "ciel",
-      "plumes",
-      "bec"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 94,
-    "word": "PIGEON",
-    "forbidden": [
-      "ville",
-      "gris",
-      "pain",
-      "place",
-      "voler"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 95,
-    "word": "PERROQUET",
-    "forbidden": [
-      "parler",
-      "couleurs",
-      "répéter",
-      "pirate",
-      "bec"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 96,
-    "word": "AIGLE",
-    "forbidden": [
-      "ciel",
-      "ailes",
-      "montagne",
-      "bec",
-      "rapace"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 97,
-    "word": "HIBOU",
-    "forbidden": [
-      "nuit",
-      "yeux",
-      "arbre",
-      "plumes",
-      "forêt"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 98,
-    "word": "CHOUETTE",
-    "forbidden": [
-      "nuit",
-      "voler",
-      "yeux",
-      "oiseau",
-      "forêt"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 99,
-    "word": "CYGNE",
-    "forbidden": [
-      "blanc",
-      "lac",
-      "cou",
-      "beau",
-      "plumes"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 100,
-    "word": "MOUETTE",
-    "forbidden": [
-      "mer",
-      "blanche",
-      "plage",
-      "voler",
-      "poisson"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 101,
-    "word": "FLAMANT",
-    "forbidden": [
-      "rose",
-      "patte",
-      "oiseau",
-      "cou",
-      "eau"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 102,
-    "word": "AUTRUCHE",
-    "forbidden": [
-      "courir",
-      "sable",
-      "tête",
-      "plumes",
-      "grand"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 103,
-    "word": "PINGOUIN",
-    "forbidden": [
-      "noir",
-      "blanc",
-      "froid",
-      "glace",
-      "oiseau"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 104,
-    "word": "LION",
-    "forbidden": [
-      "roi",
-      "crinière",
-      "savane",
-      "rugir",
-      "fauve"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 105,
-    "word": "TIGRE",
-    "forbidden": [
-      "rayures",
-      "orange",
-      "noir",
-      "félin",
-      "jungle"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 106,
-    "word": "LÉOPARD",
-    "forbidden": [
-      "taches",
-      "félin",
-      "arbre",
-      "rapide",
-      "jaune"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 107,
-    "word": "GUÉPARD",
-    "forbidden": [
-      "rapide",
-      "courir",
-      "taches",
-      "savane",
-      "vitesse"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 108,
-    "word": "ÉLÉPHANT",
-    "forbidden": [
-      "animal",
-      "gris",
-      "grand",
-      "oreilles",
-      "Afrique"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 109,
-    "word": "GIRAFE",
-    "forbidden": [
-      "Afrique",
-      "taches",
-      "jaune",
-      "feuilles",
-      "grande"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 110,
-    "word": "ZÈBRE",
-    "forbidden": [
-      "rayures",
-      "noir",
-      "blanc",
-      "cheval",
-      "savane"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 111,
-    "word": "SINGE",
-    "forbidden": [
-      "banane",
-      "arbre",
-      "grimper",
-      "jungle",
-      "queue"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 112,
-    "word": "GORILLE",
-    "forbidden": [
-      "singe",
-      "fort",
-      "noir",
-      "forêt",
-      "bras"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 113,
-    "word": "PANDA",
-    "forbidden": [
-      "bambou",
-      "Chine",
-      "noir",
-      "blanc",
-      "ours"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 114,
-    "word": "KOALA",
-    "forbidden": [
-      "Australie",
-      "arbre",
-      "gris",
-      "dormir",
-      "feuilles"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 115,
-    "word": "KANGOUROU",
-    "forbidden": [
-      "poche",
-      "Australie",
-      "sauter",
-      "bébé",
-      "queue"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 116,
-    "word": "OURS",
-    "forbidden": [
-      "miel",
-      "brun",
-      "forêt",
-      "peluche",
-      "hiver"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 117,
-    "word": "LOUP",
-    "forbidden": [
-      "hurler",
-      "lune",
-      "forêt",
-      "meute",
-      "dents"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 118,
-    "word": "RENARD",
-    "forbidden": [
-      "roux",
-      "rusé",
-      "queue",
-      "forêt",
-      "poules"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 119,
-    "word": "CERF",
-    "forbidden": [
-      "bois",
-      "forêt",
-      "cornes",
-      "grand",
-      "chasse"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 120,
-    "word": "ÉCUREUIL",
-    "forbidden": [
-      "noisette",
-      "arbre",
-      "queue",
-      "roux",
-      "grimper"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 121,
-    "word": "HÉRISSON",
-    "forbidden": [
-      "piques",
-      "boule",
-      "jardin",
-      "petit",
-      "dos"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 122,
-    "word": "TORTUE",
-    "forbidden": [
-      "lente",
-      "carapace",
-      "mer",
-      "verte",
-      "marcher"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 123,
-    "word": "CROCODILE",
-    "forbidden": [
-      "dents",
-      "vert",
-      "rivière",
-      "bouche",
-      "long"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 124,
-    "word": "SERPENT",
-    "forbidden": [
-      "ramper",
-      "langue",
-      "venin",
-      "long",
-      "peur"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 125,
-    "word": "LÉZARD",
-    "forbidden": [
-      "soleil",
-      "queue",
-      "mur",
-      "vert",
-      "pierre"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 126,
-    "word": "GRENOUILLE",
-    "forbidden": [
-      "verte",
-      "sauter",
-      "mare",
-      "prince",
-      "mouche"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 127,
-    "word": "ESCARGOT",
-    "forbidden": [
-      "coquille",
-      "lent",
-      "pluie",
-      "bave",
-      "jardin"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 128,
-    "word": "ARAIGNÉE",
-    "forbidden": [
-      "huit",
-      "pattes",
-      "peur",
-      "noir",
-      "mur"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 129,
-    "word": "ABEILLE",
-    "forbidden": [
-      "insecte",
-      "ruche",
-      "fleurs",
-      "jaune",
-      "piquer"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 130,
-    "word": "GUÊPE",
-    "forbidden": [
-      "piquer",
-      "jaune",
-      "noir",
-      "été",
-      "insecte"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 131,
-    "word": "MOUCHE",
-    "forbidden": [
-      "voler",
-      "noir",
-      "insecte",
-      "ailes",
-      "bruit"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 132,
-    "word": "MOUSTIQUE",
-    "forbidden": [
-      "piquer",
-      "sang",
-      "été",
-      "nuit",
-      "bouton"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 133,
-    "word": "FOURMI",
-    "forbidden": [
-      "petite",
-      "travail",
-      "sucre",
-      "colonie",
-      "noire"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 134,
-    "word": "PAPILLON",
-    "forbidden": [
-      "ailes",
-      "couleurs",
-      "fleurs",
-      "chenille",
-      "voler"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 135,
-    "word": "COCCINELLE",
-    "forbidden": [
-      "points",
-      "rouge",
-      "noir",
-      "chance",
-      "jardin"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 136,
-    "word": "CHENILLE",
-    "forbidden": [
-      "papillon",
-      "feuilles",
-      "ramper",
-      "verte",
-      "poils"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 137,
-    "word": "POISSON",
-    "forbidden": [
-      "eau",
-      "nager",
-      "rouge",
-      "aquarium",
-      "nageoires"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 138,
-    "word": "REQUIN",
-    "forbidden": [
-      "dents",
-      "mer",
-      "peur",
-      "aileron",
-      "plage"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 139,
-    "word": "DAUPHIN",
-    "forbidden": [
-      "sauter",
-      "mer",
-      "gris",
-      "intelligent",
-      "nager"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 140,
-    "word": "BALEINE",
-    "forbidden": [
-      "grande",
-      "mer",
-      "jet",
-      "bleu",
-      "géante"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 141,
-    "word": "PIEUVRE",
-    "forbidden": [
-      "bras",
-      "mer",
-      "encre",
-      "huit",
-      "tentacules"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 142,
-    "word": "CRABE",
-    "forbidden": [
-      "pinces",
-      "plage",
-      "rouge",
-      "sable",
-      "marcher"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 143,
-    "word": "CREVETTE",
-    "forbidden": [
-      "rose",
-      "petite",
-      "mer",
-      "queue",
-      "manger"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 144,
-    "word": "MÉDUSE",
-    "forbidden": [
-      "piquer",
-      "mer",
-      "transparente",
-      "plage",
-      "eau"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 145,
-    "word": "PHOQUE",
-    "forbidden": [
-      "glace",
-      "mer",
-      "gris",
-      "moustaches",
-      "poisson"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 146,
-    "word": "CHAMEAU",
-    "forbidden": [
-      "bosses",
-      "désert",
-      "sable",
-      "chaud",
-      "dos"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 147,
-    "word": "RHINOCÉROS",
-    "forbidden": [
-      "corne",
-      "gris",
-      "lourd",
-      "savane",
-      "nez"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 148,
-    "word": "HIPPOPOTAME",
-    "forbidden": [
-      "gros",
-      "eau",
-      "bouche",
-      "Afrique",
-      "gris"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 149,
-    "word": "PAON",
-    "forbidden": [
-      "plumes",
-      "roue",
-      "bleu",
-      "oiseau",
-      "couleurs"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 150,
-    "word": "TAUPE",
-    "forbidden": [
-      "terre",
-      "trou",
-      "jardin",
-      "aveugle",
-      "creuser"
-    ],
-    "category": "Animaux"
-  },
-  {
-    "id": 151,
-    "word": "POMME",
-    "forbidden": [
-      "rouge",
-      "fruit",
-      "arbre",
-      "croquer",
-      "verte"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 152,
-    "word": "BANANE",
-    "forbidden": [
-      "longue",
-      "fruit",
-      "singe",
-      "peau",
-      "courbe"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 153,
-    "word": "POIRE",
-    "forbidden": [
-      "fruit",
-      "verte",
-      "jus",
-      "arbre",
-      "sucrée"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 154,
-    "word": "FRAISE",
-    "forbidden": [
-      "rouge",
-      "fruit",
-      "sucre",
-      "crème",
-      "printemps"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 155,
-    "word": "FRAMBOISE",
-    "forbidden": [
-      "rose",
-      "fruit",
-      "petite",
-      "confiture",
-      "rouge"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 156,
-    "word": "CERISE",
-    "forbidden": [
-      "rouge",
-      "noyau",
-      "queue",
-      "fruit",
-      "gâteau"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 157,
-    "word": "ORANGE",
-    "forbidden": [
-      "jus",
-      "fruit",
-      "couleur",
-      "presser",
-      "rond"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 158,
-    "word": "CITRON",
-    "forbidden": [
-      "jaune",
-      "acide",
-      "jus",
-      "presser",
-      "fruit"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 159,
-    "word": "RAISIN",
-    "forbidden": [
-      "grappe",
-      "vin",
-      "violet",
-      "fruit",
-      "grains"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 160,
-    "word": "PÊCHE",
-    "forbidden": [
-      "fruit",
-      "noyau",
-      "peau",
-      "douce",
-      "été"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 161,
-    "word": "ABRICOT",
-    "forbidden": [
-      "orange",
-      "noyau",
-      "été",
-      "fruit",
-      "confiture"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 162,
-    "word": "KIWI",
-    "forbidden": [
-      "vert",
-      "poils",
-      "fruit",
-      "graines",
-      "marron"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 163,
-    "word": "ANANAS",
-    "forbidden": [
-      "jaune",
-      "île",
-      "fruit",
-      "jus",
-      "feuilles"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 164,
-    "word": "MANGUE",
-    "forbidden": [
-      "fruit",
-      "orange",
-      "exotique",
-      "jus",
-      "noyau"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 165,
-    "word": "MELON",
-    "forbidden": [
-      "été",
-      "orange",
-      "rond",
-      "jambon",
-      "pépins"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 166,
-    "word": "PASTÈQUE",
-    "forbidden": [
-      "eau",
-      "été",
-      "rouge",
-      "verte",
-      "pépins"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 167,
-    "word": "NOISETTE",
-    "forbidden": [
-      "écureuil",
-      "chocolat",
-      "coque",
-      "arbre",
-      "petite"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 168,
-    "word": "NOIX",
-    "forbidden": [
-      "coque",
-      "casser",
-      "arbre",
-      "huile",
-      "dure"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 169,
-    "word": "TOMATE",
-    "forbidden": [
-      "rouge",
-      "salade",
-      "sauce",
-      "ronde",
-      "jardin"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 170,
-    "word": "CAROTTE",
-    "forbidden": [
-      "orange",
-      "lapin",
-      "légume",
-      "râper",
-      "longue"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 171,
-    "word": "CONCOMBRE",
-    "forbidden": [
-      "vert",
-      "salade",
-      "long",
-      "rondelles",
-      "eau"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 172,
-    "word": "SALADE",
-    "forbidden": [
-      "verte",
-      "feuilles",
-      "vinaigrette",
-      "bol",
-      "laitue"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 173,
-    "word": "PATATE",
-    "forbidden": [
-      "terre",
-      "frites",
-      "purée",
-      "légume",
-      "four"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 174,
-    "word": "COURGETTE",
-    "forbidden": [
-      "verte",
-      "légume",
-      "longue",
-      "soupe",
-      "rondelle"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 175,
-    "word": "CITROUILLE",
-    "forbidden": [
-      "orange",
-      "Halloween",
-      "soupe",
-      "ronde",
-      "creuser"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 176,
-    "word": "CHAMPIGNON",
-    "forbidden": [
-      "forêt",
-      "chapeau",
-      "pied",
-      "pizza",
-      "cueillir"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 177,
-    "word": "OIGNON",
-    "forbidden": [
-      "pleurer",
-      "couper",
-      "soupe",
-      "cuisine",
-      "blanc"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 178,
-    "word": "MAÏS",
-    "forbidden": [
-      "jaune",
-      "grains",
-      "épi",
-      "salade",
-      "popcorn"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 179,
-    "word": "AVOCAT",
-    "forbidden": [
-      "vert",
-      "noyau",
-      "salade",
-      "peau",
-      "fruit"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 180,
-    "word": "OLIVE",
-    "forbidden": [
-      "huile",
-      "verte",
-      "noire",
-      "apéro",
-      "pizza"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 181,
-    "word": "CORNICHON",
-    "forbidden": [
-      "vert",
-      "petit",
-      "vinaigre",
-      "bocal",
-      "croquant"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 182,
-    "word": "HARICOT",
-    "forbidden": [
-      "vert",
-      "légume",
-      "long",
-      "rouge",
-      "boîte"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 183,
-    "word": "BROCOLI",
-    "forbidden": [
-      "vert",
-      "arbre",
-      "légume",
-      "vapeur",
-      "chou"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 184,
-    "word": "PAIN",
-    "forbidden": [
-      "boulangerie",
-      "tranche",
-      "croûte",
-      "farine",
-      "mie"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 185,
-    "word": "BAGUETTE",
-    "forbidden": [
-      "pain",
-      "longue",
-      "boulangerie",
-      "France",
-      "croûte"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 186,
-    "word": "CROISSANT",
-    "forbidden": [
-      "matin",
-      "beurre",
-      "boulangerie",
-      "lune",
-      "café"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 187,
-    "word": "BRIOCHE",
-    "forbidden": [
-      "moelleuse",
-      "beurre",
-      "sucre",
-      "matin",
-      "tranche"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 188,
-    "word": "TARTINE",
-    "forbidden": [
-      "pain",
-      "beurre",
-      "confiture",
-      "matin",
-      "griller"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 189,
-    "word": "CÉRÉALES",
-    "forbidden": [
-      "lait",
-      "bol",
-      "matin",
-      "chocolat",
-      "grains"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 190,
-    "word": "BISCOTTE",
-    "forbidden": [
-      "pain",
-      "sèche",
-      "matin",
-      "beurre",
-      "craquer"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 191,
-    "word": "BEURRE",
-    "forbidden": [
-      "jaune",
-      "pain",
-      "lait",
-      "tartiner",
-      "fondre"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 192,
-    "word": "CONFITURE",
-    "forbidden": [
-      "fruits",
-      "pot",
-      "sucre",
-      "pain",
-      "fraise"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 193,
-    "word": "MIEL",
-    "forbidden": [
-      "abeille",
-      "pot",
-      "sucre",
-      "jaune",
-      "fleurs"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 194,
-    "word": "LAIT",
-    "forbidden": [
-      "blanc",
-      "vache",
-      "boire",
-      "chocolat",
-      "bol"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 195,
-    "word": "FROMAGE",
-    "forbidden": [
-      "lait",
-      "souris",
-      "trou",
-      "fondue",
-      "odeur"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 196,
-    "word": "YAOURT",
-    "forbidden": [
-      "lait",
-      "pot",
-      "cuillère",
-      "dessert",
-      "fruits"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 197,
-    "word": "ŒUF",
-    "forbidden": [
-      "poule",
-      "jaune",
-      "blanc",
-      "coquille",
-      "casser"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 198,
-    "word": "OMELETTE",
-    "forbidden": [
-      "œufs",
-      "poêle",
-      "battre",
-      "fromage",
-      "plat"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 199,
-    "word": "JAMBON",
-    "forbidden": [
-      "rose",
-      "cochon",
-      "tranche",
-      "sandwich",
-      "viande"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 200,
-    "word": "SAUCISSE",
-    "forbidden": [
-      "barbecue",
-      "viande",
-      "longue",
-      "pain",
-      "griller"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 201,
-    "word": "POULET",
-    "forbidden": [
-      "viande",
-      "rôti",
-      "ferme",
-      "cuisse",
-      "four"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 202,
-    "word": "STEAK",
-    "forbidden": [
-      "viande",
-      "bœuf",
-      "haché",
-      "frites",
-      "cuisson"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 203,
-    "word": "SAUMON",
-    "forbidden": [
-      "poisson",
-      "rose",
-      "fumé",
-      "mer",
-      "tranche"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 204,
-    "word": "THON",
-    "forbidden": [
-      "poisson",
-      "boîte",
-      "salade",
-      "mer",
-      "huile"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 205,
-    "word": "RIZ",
-    "forbidden": [
-      "blanc",
-      "grains",
-      "Chine",
-      "bol",
-      "cuire"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 206,
-    "word": "PÂTES",
-    "forbidden": [
-      "Italie",
-      "sauce",
-      "eau",
-      "fromage",
-      "cuire"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 207,
-    "word": "SPAGHETTI",
-    "forbidden": [
-      "longs",
-      "Italie",
-      "tomate",
-      "fourchette",
-      "sauce"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 208,
-    "word": "LASAGNES",
-    "forbidden": [
-      "couches",
-      "Italie",
-      "viande",
-      "four",
-      "fromage"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 209,
-    "word": "PIZZA",
-    "forbidden": [
-      "ronde",
-      "pâte",
-      "tomate",
-      "fromage",
-      "four"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 210,
-    "word": "BURGER",
-    "forbidden": [
-      "pain",
-      "viande",
-      "fromage",
-      "frites",
-      "rond"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 211,
-    "word": "FRITES",
-    "forbidden": [
-      "huile",
-      "patate",
-      "sel",
-      "longues",
-      "jaunes"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 212,
-    "word": "SANDWICH",
-    "forbidden": [
-      "pain",
-      "jambon",
-      "pique-nique",
-      "manger",
-      "fromage"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 213,
-    "word": "KEBAB",
-    "forbidden": [
-      "viande",
-      "pain",
-      "sauce",
-      "frites",
-      "broche"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 214,
-    "word": "TACOS",
-    "forbidden": [
-      "galette",
-      "sauce",
-      "viande",
-      "frites",
-      "fromage"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 215,
-    "word": "SOUPE",
-    "forbidden": [
-      "légumes",
-      "chaude",
-      "bol",
-      "cuillère",
-      "hiver"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 216,
-    "word": "PURÉE",
-    "forbidden": [
-      "patate",
-      "écraser",
-      "lait",
-      "bébé",
-      "beurre"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 217,
-    "word": "RACLETTE",
-    "forbidden": [
-      "fromage",
-      "hiver",
-      "fondre",
-      "patates",
-      "jambon"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 218,
-    "word": "CRÊPE",
-    "forbidden": [
-      "ronde",
-      "poêle",
-      "sucre",
-      "Bretagne",
-      "fine"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 219,
-    "word": "GAUFRE",
-    "forbidden": [
-      "carrés",
-      "sucre",
-      "chaude",
-      "pâte",
-      "chocolat"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 220,
-    "word": "GÂTEAU",
-    "forbidden": [
-      "anniversaire",
-      "bougies",
-      "dessert",
-      "four",
-      "parts"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 221,
-    "word": "TARTE",
-    "forbidden": [
-      "pommes",
-      "pâte",
-      "ronde",
-      "dessert",
-      "fruits"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 222,
-    "word": "BISCUIT",
-    "forbidden": [
-      "sec",
-      "goûter",
-      "chocolat",
-      "paquet",
-      "croquer"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 223,
-    "word": "COOKIE",
-    "forbidden": [
-      "pépites",
-      "chocolat",
-      "rond",
-      "américain",
-      "goûter"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 224,
-    "word": "DONUT",
-    "forbidden": [
-      "trou",
-      "rond",
-      "sucre",
-      "rose",
-      "américain"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 225,
-    "word": "BEIGNET",
-    "forbidden": [
-      "sucre",
-      "huile",
-      "rond",
-      "carnaval",
-      "pâte"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 226,
-    "word": "CHOCOLAT",
-    "forbidden": [
-      "tablette",
-      "noir",
-      "lait",
-      "cacao",
-      "fondre"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 227,
-    "word": "BONBON",
-    "forbidden": [
-      "sucre",
-      "enfant",
-      "sachet",
-      "couleurs",
-      "dents"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 228,
-    "word": "SUCETTE",
-    "forbidden": [
-      "bonbon",
-      "bâton",
-      "lécher",
-      "sucre",
-      "bouche"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 229,
-    "word": "GLACE",
-    "forbidden": [
-      "froid",
-      "cornet",
-      "été",
-      "vanille",
-      "boule"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 230,
-    "word": "VANILLE",
-    "forbidden": [
-      "parfum",
-      "jaune",
-      "dessert",
-      "gousse",
-      "glace"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 231,
-    "word": "CARAMEL",
-    "forbidden": [
-      "sucre",
-      "marron",
-      "beurre",
-      "chaud",
-      "bonbon"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 232,
-    "word": "POPCORN",
-    "forbidden": [
-      "cinéma",
-      "maïs",
-      "sucre",
-      "sel",
-      "film"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 233,
-    "word": "CHIPS",
-    "forbidden": [
-      "paquet",
-      "sel",
-      "apéro",
-      "croquer",
-      "fines"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 234,
-    "word": "SUCRE",
-    "forbidden": [
-      "blanc",
-      "café",
-      "poudre",
-      "doux",
-      "morceau"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 235,
-    "word": "SEL",
-    "forbidden": [
-      "blanc",
-      "poivre",
-      "mer",
-      "cuisine",
-      "grains"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 236,
-    "word": "POIVRE",
-    "forbidden": [
-      "noir",
-      "sel",
-      "piquer",
-      "moulin",
-      "cuisine"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 237,
-    "word": "FARINE",
-    "forbidden": [
-      "blanche",
-      "poudre",
-      "gâteau",
-      "blé",
-      "pain"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 238,
-    "word": "HUILE",
-    "forbidden": [
-      "bouteille",
-      "olive",
-      "frire",
-      "cuisine",
-      "liquide"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 239,
-    "word": "KETCHUP",
-    "forbidden": [
-      "rouge",
-      "tomate",
-      "frites",
-      "sauce",
-      "bouteille"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 240,
-    "word": "MAYONNAISE",
-    "forbidden": [
-      "sauce",
-      "œuf",
-      "huile",
-      "frites",
-      "blanche"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 241,
-    "word": "MOUTARDE",
-    "forbidden": [
-      "jaune",
-      "pique",
-      "sauce",
-      "pot",
-      "Dijon"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 242,
-    "word": "EAU",
-    "forbidden": [
-      "boire",
-      "verre",
-      "bouteille",
-      "robinet",
-      "soif"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 243,
-    "word": "JUS",
-    "forbidden": [
-      "fruit",
-      "orange",
-      "verre",
-      "boire",
-      "presser"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 244,
-    "word": "LIMONADE",
-    "forbidden": [
-      "citron",
-      "bulles",
-      "sucre",
-      "boire",
-      "verre"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 245,
-    "word": "SODA",
-    "forbidden": [
-      "bulles",
-      "sucre",
-      "canette",
-      "boire",
-      "cola"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 246,
-    "word": "SIROP",
-    "forbidden": [
-      "eau",
-      "sucre",
-      "grenadine",
-      "verre",
-      "bouteille"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 247,
-    "word": "CAFÉ",
-    "forbidden": [
-      "noir",
-      "tasse",
-      "matin",
-      "boire",
-      "chaud"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 248,
-    "word": "THÉ",
-    "forbidden": [
-      "tasse",
-      "chaud",
-      "sachet",
-      "citron",
-      "boire"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 249,
-    "word": "MENTHE",
-    "forbidden": [
-      "verte",
-      "fraîche",
-      "feuilles",
-      "sirop",
-      "goût"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 250,
-    "word": "COMPOTE",
-    "forbidden": [
-      "pomme",
-      "fruit",
-      "dessert",
-      "cuillère",
-      "bébé"
-    ],
-    "category": "Nourriture"
-  },
-  {
-    "id": 251,
-    "word": "TABLE",
-    "forbidden": [
-      "manger",
-      "pieds",
-      "bois",
-      "poser",
-      "cuisine"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 252,
-    "word": "CHAISE",
-    "forbidden": [
-      "asseoir",
-      "dossier",
-      "pieds",
-      "table",
-      "bois"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 253,
-    "word": "CANAPÉ",
-    "forbidden": [
-      "salon",
-      "asseoir",
-      "télé",
-      "coussins",
-      "repos"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 254,
-    "word": "FAUTEUIL",
-    "forbidden": [
-      "assis",
-      "salon",
-      "bras",
-      "confortable",
-      "place"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 255,
-    "word": "LIT",
-    "forbidden": [
-      "dormir",
-      "nuit",
-      "matelas",
-      "chambre",
-      "drap"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 256,
-    "word": "OREILLER",
-    "forbidden": [
-      "tête",
-      "dormir",
-      "lit",
-      "doux",
-      "nuit"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 257,
-    "word": "COUETTE",
-    "forbidden": [
-      "lit",
-      "hiver",
-      "chaud",
-      "dormir",
-      "couverture"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 258,
-    "word": "DRAP",
-    "forbidden": [
-      "lit",
-      "blanc",
-      "tissu",
-      "dormir",
-      "matelas"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 259,
-    "word": "MATELAS",
-    "forbidden": [
-      "dormir",
-      "lit",
-      "mou",
-      "ressorts",
-      "épais"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 260,
-    "word": "COUSSIN",
-    "forbidden": [
-      "canapé",
-      "doux",
-      "tête",
-      "salon",
-      "carré"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 261,
-    "word": "ARMOIRE",
-    "forbidden": [
-      "vêtements",
-      "portes",
-      "chambre",
-      "ranger",
-      "bois"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 262,
-    "word": "TIROIR",
-    "forbidden": [
-      "ouvrir",
-      "meuble",
-      "ranger",
-      "poignée",
-      "tirer"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 263,
-    "word": "ÉTAGÈRE",
-    "forbidden": [
-      "livres",
-      "mur",
-      "poser",
-      "bois",
-      "ranger"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 264,
-    "word": "BUREAU",
-    "forbidden": [
-      "travail",
-      "ordinateur",
-      "chaise",
-      "table",
-      "écrire"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 265,
-    "word": "LAMPE",
-    "forbidden": [
-      "lumière",
-      "allumer",
-      "nuit",
-      "ampoule",
-      "chevet"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 266,
-    "word": "AMPOULE",
-    "forbidden": [
-      "lumière",
-      "verre",
-      "plafond",
-      "électrique",
-      "visser"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 267,
-    "word": "BOUGIE",
-    "forbidden": [
-      "flamme",
-      "cire",
-      "anniversaire",
-      "souffler",
-      "lumière"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 268,
-    "word": "MIROIR",
-    "forbidden": [
-      "reflet",
-      "visage",
-      "regarder",
-      "salle",
-      "verre"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 269,
-    "word": "TAPIS",
-    "forbidden": [
-      "sol",
-      "salon",
-      "doux",
-      "pieds",
-      "poser"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 270,
-    "word": "RIDEAU",
-    "forbidden": [
-      "fenêtre",
-      "tissu",
-      "cacher",
-      "soleil",
-      "fermer"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 271,
-    "word": "PORTE",
-    "forbidden": [
-      "ouvrir",
-      "clé",
-      "poignée",
-      "entrée",
-      "fermer"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 272,
-    "word": "FENÊTRE",
-    "forbidden": [
-      "vitre",
-      "ouvrir",
-      "air",
-      "maison",
-      "dehors"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 273,
-    "word": "CLÉ",
-    "forbidden": [
-      "maison",
-      "ouvrir",
-      "porte",
-      "métal",
-      "voiture"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 274,
-    "word": "CADENAS",
-    "forbidden": [
-      "clé",
-      "fermer",
-      "code",
-      "vélo",
-      "métal"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 275,
-    "word": "SONNETTE",
-    "forbidden": [
-      "porte",
-      "bruit",
-      "entrée",
-      "appuyer",
-      "visite"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 276,
-    "word": "ESCALIER",
-    "forbidden": [
-      "marches",
-      "monter",
-      "descendre",
-      "étage",
-      "maison"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 277,
-    "word": "HORLOGE",
-    "forbidden": [
-      "heure",
-      "aiguilles",
-      "mur",
-      "temps",
-      "ronde"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 278,
-    "word": "RÉVEIL",
-    "forbidden": [
-      "matin",
-      "sonner",
-      "dormir",
-      "heure",
-      "lit"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 279,
-    "word": "MONTRE",
-    "forbidden": [
-      "poignet",
-      "heure",
-      "bracelet",
-      "temps",
-      "aiguilles"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 280,
-    "word": "LUNETTES",
+    "word": "REGARDER",
     "forbidden": [
       "yeux",
       "voir",
-      "soleil",
-      "nez",
-      "verres"
+      "film",
+      "écran",
+      "télévision"
     ],
-    "category": "Objets"
+    "category": "Général"
   },
   {
-    "id": 281,
-    "word": "PARAPLUIE",
+    "id": 74,
+    "word": "OUBLIER",
     "forbidden": [
-      "abri",
-      "ouvrir",
-      "protéger",
-      "manche",
-      "gouttes"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 282,
-    "word": "SAC",
-    "forbidden": [
-      "porter",
-      "dos",
-      "affaires",
-      "école",
-      "main"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 283,
-    "word": "VALISE",
-    "forbidden": [
-      "voyage",
-      "vêtements",
-      "roulettes",
-      "partir",
-      "vacances"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 284,
-    "word": "PORTEFEUILLE",
-    "forbidden": [
-      "argent",
-      "poche",
-      "billets",
-      "cartes",
-      "cuir"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 285,
-    "word": "PIÈCE",
-    "forbidden": [
-      "argent",
-      "ronde",
-      "monnaie",
-      "métal",
-      "euro"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 286,
-    "word": "BILLET",
-    "forbidden": [
-      "argent",
-      "papier",
-      "euro",
-      "payer",
-      "banque"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 287,
-    "word": "CARTE",
-    "forbidden": [
-      "jouer",
-      "banque",
-      "payer",
-      "poche",
-      "puce"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 288,
-    "word": "LIVRE",
-    "forbidden": [
-      "lire",
-      "pages",
-      "histoire",
-      "couverture",
-      "papier"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 289,
-    "word": "CAHIER",
-    "forbidden": [
-      "école",
-      "pages",
-      "écrire",
-      "lignes",
-      "devoirs"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 290,
-    "word": "STYLO",
-    "forbidden": [
-      "écrire",
-      "encre",
-      "bleu",
-      "trousse",
-      "papier"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 291,
-    "word": "CRAYON",
-    "forbidden": [
-      "mine",
-      "écrire",
-      "bois",
-      "dessiner",
-      "tailler"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 292,
-    "word": "GOMME",
-    "forbidden": [
-      "effacer",
-      "crayon",
-      "trousse",
-      "erreur",
-      "école"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 293,
-    "word": "RÈGLE",
-    "forbidden": [
-      "mesurer",
-      "droite",
-      "trousse",
-      "tracer",
-      "centimètres"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 294,
-    "word": "CISEAUX",
-    "forbidden": [
-      "couper",
-      "papier",
-      "lames",
-      "doigts",
-      "école"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 295,
-    "word": "COLLE",
-    "forbidden": [
-      "papier",
-      "tube",
-      "bâton",
-      "fixer",
-      "école"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 296,
-    "word": "FEUTRE",
-    "forbidden": [
-      "couleur",
-      "dessiner",
-      "bouchon",
-      "trousse",
-      "papier"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 297,
-    "word": "PINCEAU",
-    "forbidden": [
-      "peinture",
-      "poils",
-      "dessiner",
-      "couleur",
-      "tableau"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 298,
-    "word": "TABLEAU",
-    "forbidden": [
-      "mur",
-      "craie",
-      "écrire",
-      "classe",
-      "maître"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 299,
-    "word": "CARTABLE",
-    "forbidden": [
-      "école",
-      "dos",
-      "cahiers",
-      "porter",
-      "enfant"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 300,
-    "word": "TROUSSE",
-    "forbidden": [
-      "crayons",
-      "école",
-      "stylos",
-      "gomme",
-      "ranger"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 301,
-    "word": "PAPIER",
-    "forbidden": [
-      "feuille",
-      "blanc",
-      "écrire",
-      "arbre",
-      "plier"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 302,
-    "word": "ENVELOPPE",
-    "forbidden": [
-      "lettre",
-      "timbre",
-      "poster",
-      "papier",
-      "adresse"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 303,
-    "word": "TIMBRE",
-    "forbidden": [
-      "lettre",
-      "poste",
-      "coller",
-      "enveloppe",
-      "coin"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 304,
-    "word": "JOURNAL",
-    "forbidden": [
-      "lire",
-      "nouvelles",
-      "papier",
-      "matin",
-      "pages"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 305,
-    "word": "PHOTO",
-    "forbidden": [
-      "image",
+      "mémoire",
       "souvenir",
-      "appareil",
-      "sourire",
-      "cadre"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 306,
-    "word": "CADRE",
-    "forbidden": [
-      "photo",
-      "mur",
-      "bois",
-      "accrocher",
-      "image"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 307,
-    "word": "CADEAU",
-    "forbidden": [
-      "anniversaire",
-      "Noël",
-      "offrir",
-      "papier",
-      "surprise"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 308,
-    "word": "BOÎTE",
-    "forbidden": [
-      "carton",
-      "ranger",
-      "couvercle",
-      "ouvrir",
-      "carré"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 309,
-    "word": "BOUTEILLE",
-    "forbidden": [
-      "boire",
-      "eau",
-      "bouchon",
-      "verre",
-      "plastique"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 310,
-    "word": "VERRE",
-    "forbidden": [
-      "boire",
-      "eau",
-      "fragile",
-      "transparent",
-      "table"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 311,
-    "word": "TASSE",
-    "forbidden": [
-      "café",
-      "thé",
-      "anse",
-      "boire",
-      "chaud"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 312,
-    "word": "BOL",
-    "forbidden": [
-      "lait",
-      "céréales",
-      "soupe",
-      "matin",
-      "rond"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 313,
-    "word": "ASSIETTE",
-    "forbidden": [
-      "manger",
-      "ronde",
-      "table",
-      "plat",
-      "repas"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 314,
-    "word": "FOURCHETTE",
-    "forbidden": [
-      "dents",
-      "manger",
-      "couteau",
-      "main",
-      "piquer"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 315,
-    "word": "CUILLÈRE",
-    "forbidden": [
-      "soupe",
-      "manger",
-      "petite",
-      "dessert",
-      "métal"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 316,
-    "word": "COUTEAU",
-    "forbidden": [
-      "couper",
-      "lame",
-      "fourchette",
-      "table",
-      "viande"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 317,
-    "word": "POÊLE",
-    "forbidden": [
-      "cuire",
-      "crêpe",
-      "manche",
-      "feu",
-      "cuisine"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 318,
-    "word": "CASSEROLE",
-    "forbidden": [
-      "eau",
-      "pâtes",
-      "cuisine",
-      "manche",
-      "bouillir"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 319,
-    "word": "MARMITE",
-    "forbidden": [
-      "soupe",
-      "cuisine",
-      "grande",
-      "couvercle",
-      "cuire"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 320,
-    "word": "FOUR",
-    "forbidden": [
-      "cuire",
-      "chaud",
-      "cuisine",
-      "gâteau",
-      "pizza"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 321,
-    "word": "FRIGO",
-    "forbidden": [
-      "froid",
-      "cuisine",
-      "aliments",
-      "porte",
-      "lait"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 322,
-    "word": "ÉPONGE",
-    "forbidden": [
-      "vaisselle",
-      "laver",
-      "eau",
-      "jaune",
-      "mousse"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 323,
-    "word": "ROBINET",
-    "forbidden": [
-      "eau",
-      "couler",
-      "ouvrir",
-      "mains",
-      "évier"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 324,
-    "word": "ÉVIER",
-    "forbidden": [
-      "cuisine",
-      "eau",
-      "laver",
-      "vaisselle",
-      "robinet"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 325,
-    "word": "POUBELLE",
-    "forbidden": [
-      "jeter",
-      "déchets",
-      "sac",
-      "sale",
-      "vider"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 326,
-    "word": "BALAI",
-    "forbidden": [
-      "sol",
-      "poussière",
-      "nettoyer",
-      "manche",
-      "sorcière"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 327,
-    "word": "ASPIRATEUR",
-    "forbidden": [
-      "poussière",
-      "bruit",
-      "sol",
-      "ménage",
-      "tapis"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 328,
-    "word": "SAVON",
-    "forbidden": [
-      "laver",
-      "mousse",
-      "mains",
-      "propre",
-      "douche"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 329,
-    "word": "SHAMPOING",
-    "forbidden": [
-      "cheveux",
-      "laver",
-      "mousse",
-      "douche",
-      "bouteille"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 330,
-    "word": "BROSSE",
-    "forbidden": [
-      "cheveux",
-      "dents",
-      "poils",
-      "coiffer",
-      "manche"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 331,
-    "word": "PEIGNE",
-    "forbidden": [
-      "cheveux",
-      "dents",
-      "coiffer",
-      "nœuds",
-      "plastique"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 332,
-    "word": "DENTIFRICE",
-    "forbidden": [
-      "tube",
-      "brosse",
-      "menthe",
-      "bouche",
-      "blanc"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 333,
-    "word": "SERVIETTE",
-    "forbidden": [
-      "sécher",
-      "bain",
-      "plage",
-      "tissu",
-      "mains"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 334,
-    "word": "BAIGNOIRE",
-    "forbidden": [
-      "eau",
-      "mousse",
-      "laver",
-      "salle",
-      "douche"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 335,
-    "word": "DOUCHE",
-    "forbidden": [
-      "eau",
-      "laver",
-      "savon",
-      "matin",
-      "chaude"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 336,
-    "word": "PARFUM",
-    "forbidden": [
-      "odeur",
-      "sentir",
-      "bouteille",
-      "fleurs",
-      "cou"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 337,
-    "word": "RASOIR",
-    "forbidden": [
-      "barbe",
-      "couper",
-      "poils",
-      "mousse",
-      "visage"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 338,
-    "word": "PANSEMENT",
-    "forbidden": [
-      "blessure",
-      "coller",
-      "sang",
-      "doigt",
-      "bobo"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 339,
-    "word": "THERMOMÈTRE",
-    "forbidden": [
-      "fièvre",
-      "température",
-      "degrés",
-      "malade",
-      "mesurer"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 340,
-    "word": "MARTEAU",
-    "forbidden": [
-      "clou",
-      "taper",
-      "outil",
-      "bois",
-      "manche"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 341,
-    "word": "CLOU",
-    "forbidden": [
-      "marteau",
-      "mur",
-      "planter",
-      "métal",
-      "pointe"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 342,
-    "word": "TOURNEVIS",
-    "forbidden": [
-      "outil",
-      "serrer",
-      "meuble",
-      "manche",
-      "métal"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 343,
-    "word": "ÉCHELLE",
-    "forbidden": [
-      "monter",
-      "barreaux",
-      "mur",
-      "haut",
-      "toit"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 344,
-    "word": "CORDE",
-    "forbidden": [
-      "sauter",
-      "nœud",
-      "tirer",
-      "attacher",
-      "longue"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 345,
-    "word": "FICELLE",
-    "forbidden": [
-      "nœud",
-      "attacher",
-      "fine",
-      "paquet",
-      "tirer"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 346,
-    "word": "AIGUILLE",
-    "forbidden": [
-      "coudre",
-      "fil",
-      "piquer",
-      "pointe",
-      "tissu"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 347,
-    "word": "BOUTON",
-    "forbidden": [
-      "chemise",
-      "trou",
-      "fermer",
-      "rond",
-      "coudre"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 348,
-    "word": "PULL",
-    "forbidden": [
-      "laine",
-      "hiver",
-      "chaud",
-      "manches",
-      "vêtement"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 349,
-    "word": "PANTALON",
-    "forbidden": [
-      "jambes",
-      "jean",
-      "ceinture",
-      "long",
-      "porter"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 350,
-    "word": "SHORT",
-    "forbidden": [
-      "été",
-      "jambes",
-      "court",
-      "sport",
-      "vacances"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 351,
-    "word": "ROBE",
-    "forbidden": [
-      "fille",
-      "jupe",
-      "longue",
-      "soirée",
-      "vêtement"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 352,
-    "word": "JUPE",
-    "forbidden": [
-      "robe",
-      "jambes",
-      "courte",
-      "fille",
-      "porter"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 353,
-    "word": "CHEMISE",
-    "forbidden": [
-      "boutons",
-      "col",
-      "manches",
-      "travail",
-      "homme"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 354,
-    "word": "MANTEAU",
-    "forbidden": [
-      "hiver",
-      "froid",
-      "chaud",
-      "veste",
-      "dehors"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 355,
-    "word": "VESTE",
-    "forbidden": [
-      "manches",
-      "manteau",
-      "fermer",
-      "porter",
-      "froid"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 356,
-    "word": "PYJAMA",
-    "forbidden": [
-      "nuit",
-      "dormir",
-      "lit",
-      "vêtement",
-      "soir"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 357,
-    "word": "SLIP",
-    "forbidden": [
-      "dessous",
-      "garçon",
-      "culotte",
-      "vêtement",
-      "élastique"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 358,
-    "word": "CHAUSSETTE",
-    "forbidden": [
-      "pied",
-      "chaussure",
-      "paire",
-      "trou",
-      "laine"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 359,
-    "word": "CHAUSSURE",
-    "forbidden": [
-      "pied",
-      "lacets",
-      "paire",
-      "marcher",
-      "semelle"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 360,
-    "word": "BOTTE",
-    "forbidden": [
-      "pluie",
-      "pied",
-      "caoutchouc",
-      "hiver",
-      "haute"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 361,
-    "word": "SANDALE",
-    "forbidden": [
-      "été",
-      "pied",
-      "plage",
-      "ouverte",
-      "chaussure"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 362,
-    "word": "BONNET",
-    "forbidden": [
       "tête",
-      "hiver",
-      "laine",
-      "froid",
-      "oreilles"
+      "perdre",
+      "nom"
     ],
-    "category": "Objets"
+    "category": "Général"
   },
   {
-    "id": 363,
-    "word": "CHAPEAU",
-    "forbidden": [
-      "tête",
-      "soleil",
-      "porter",
-      "rond",
-      "bord"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 364,
-    "word": "CASQUETTE",
-    "forbidden": [
-      "tête",
-      "visière",
-      "soleil",
-      "sport",
-      "porter"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 365,
-    "word": "ÉCHARPE",
-    "forbidden": [
-      "cou",
-      "hiver",
-      "laine",
-      "chaud",
-      "froid"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 366,
-    "word": "GANT",
-    "forbidden": [
-      "main",
-      "doigts",
-      "hiver",
-      "froid",
-      "paire"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 367,
-    "word": "CEINTURE",
-    "forbidden": [
-      "taille",
-      "pantalon",
-      "boucle",
-      "cuir",
-      "serrer"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 368,
-    "word": "BAGUE",
-    "forbidden": [
-      "doigt",
-      "mariage",
-      "bijou",
-      "or",
-      "diamant"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 369,
-    "word": "COLLIER",
-    "forbidden": [
-      "cou",
-      "bijou",
-      "perles",
-      "chaîne",
-      "porter"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 370,
-    "word": "BRACELET",
-    "forbidden": [
-      "poignet",
-      "bijou",
-      "montre",
-      "perles",
-      "porter"
-    ],
-    "category": "Objets"
-  },
-  {
-    "id": 371,
-    "word": "MAISON",
-    "forbidden": [
-      "toit",
-      "famille",
-      "habiter",
-      "porte",
-      "jardin"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 372,
-    "word": "APPARTEMENT",
-    "forbidden": [
-      "immeuble",
-      "étage",
-      "habiter",
-      "balcon",
-      "pièces"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 373,
-    "word": "CHAMBRE",
-    "forbidden": [
-      "dormir",
-      "lit",
-      "pièce",
-      "nuit",
-      "maison"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 374,
-    "word": "CUISINE",
-    "forbidden": [
-      "repas",
-      "four",
-      "manger",
-      "préparer",
-      "pièce"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 375,
-    "word": "SALON",
-    "forbidden": [
-      "canapé",
-      "télé",
-      "pièce",
-      "famille",
-      "maison"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 376,
-    "word": "GARAGE",
-    "forbidden": [
-      "voiture",
-      "ranger",
-      "porte",
-      "maison",
-      "parking"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 377,
-    "word": "JARDIN",
-    "forbidden": [
-      "fleurs",
-      "herbe",
-      "maison",
-      "dehors",
-      "plantes"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 378,
-    "word": "BALCON",
-    "forbidden": [
-      "appartement",
-      "dehors",
-      "étage",
-      "vue",
-      "terrasse"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 379,
-    "word": "ÉCOLE",
-    "forbidden": [
-      "classe",
-      "enfants",
-      "apprendre",
-      "maîtresse",
-      "devoirs"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 380,
-    "word": "COLLÈGE",
-    "forbidden": [
-      "école",
-      "élèves",
-      "cours",
-      "professeurs",
-      "sixième"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 381,
-    "word": "CANTINE",
-    "forbidden": [
-      "midi",
-      "manger",
-      "école",
-      "plateau",
-      "repas"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 382,
-    "word": "BIBLIOTHÈQUE",
-    "forbidden": [
-      "livres",
-      "lire",
-      "silence",
-      "emprunter",
-      "rayons"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 383,
-    "word": "HÔPITAL",
-    "forbidden": [
-      "médecin",
-      "malade",
-      "soigner",
-      "urgence",
-      "lit"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 384,
-    "word": "PHARMACIE",
-    "forbidden": [
-      "médicaments",
-      "croix",
-      "verte",
-      "malade",
-      "acheter"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 385,
-    "word": "BOULANGERIE",
-    "forbidden": [
-      "pain",
-      "croissant",
-      "baguette",
-      "acheter",
-      "matin"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 386,
-    "word": "RESTAURANT",
-    "forbidden": [
-      "manger",
-      "serveur",
-      "menu",
-      "table",
-      "repas"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 387,
-    "word": "SUPERMARCHÉ",
-    "forbidden": [
-      "courses",
-      "chariot",
-      "caisse",
-      "acheter",
-      "rayons"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 388,
-    "word": "MARCHÉ",
-    "forbidden": [
-      "fruits",
-      "légumes",
-      "place",
-      "acheter",
-      "matin"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 389,
-    "word": "MAGASIN",
-    "forbidden": [
-      "acheter",
-      "vendre",
-      "caisse",
-      "vitrine",
-      "boutique"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 390,
-    "word": "BANQUE",
-    "forbidden": [
-      "argent",
-      "compte",
-      "retirer",
-      "carte",
-      "payer"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 391,
-    "word": "POSTE",
-    "forbidden": [
-      "courrier",
-      "lettre",
-      "colis",
-      "timbre",
-      "envoyer"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 392,
-    "word": "CINÉMA",
-    "forbidden": [
-      "film",
-      "écran",
-      "popcorn",
-      "salle",
-      "regarder"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 393,
-    "word": "THÉÂTRE",
-    "forbidden": [
-      "scène",
-      "acteurs",
-      "spectacle",
-      "rideau",
-      "public"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 394,
-    "word": "MUSÉE",
-    "forbidden": [
-      "tableaux",
-      "art",
-      "visite",
-      "peinture",
-      "histoire"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 395,
-    "word": "CIRQUE",
-    "forbidden": [
-      "clown",
-      "chapiteau",
-      "spectacle",
-      "piste",
-      "acrobate"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 396,
-    "word": "ZOO",
-    "forbidden": [
-      "animaux",
-      "cages",
-      "lion",
-      "visite",
-      "singe"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 397,
-    "word": "PARC",
-    "forbidden": [
-      "arbres",
-      "jeux",
-      "promenade",
-      "enfants",
-      "banc"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 398,
-    "word": "PISCINE",
-    "forbidden": [
-      "eau",
-      "nager",
-      "maillot",
-      "plonger",
-      "été"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 399,
-    "word": "STADE",
-    "forbidden": [
-      "foot",
-      "match",
-      "ballon",
-      "public",
-      "équipe"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 400,
-    "word": "PLAGE",
-    "forbidden": [
-      "sable",
-      "mer",
-      "soleil",
-      "vacances",
-      "serviette"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 401,
-    "word": "FORÊT",
-    "forbidden": [
-      "arbres",
-      "bois",
-      "promenade",
-      "animaux",
-      "feuilles"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 402,
-    "word": "MONTAGNE",
-    "forbidden": [
-      "neige",
-      "sommet",
-      "ski",
-      "grimper",
-      "haute"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 403,
-    "word": "CAMPAGNE",
-    "forbidden": [
-      "ferme",
-      "champs",
-      "village",
-      "nature",
-      "calme"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 404,
-    "word": "FERME",
-    "forbidden": [
-      "animaux",
-      "vache",
-      "tracteur",
-      "champs",
-      "poules"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 405,
-    "word": "CHÂTEAU",
-    "forbidden": [
-      "roi",
-      "princesse",
-      "tours",
-      "chevalier",
-      "pierre"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 406,
-    "word": "PRISON",
-    "forbidden": [
-      "barreaux",
-      "enfermé",
-      "police",
-      "sortir",
-      "cellule"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 407,
-    "word": "GARE",
-    "forbidden": [
-      "train",
-      "quai",
-      "billet",
-      "départ",
-      "rails"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 408,
-    "word": "AÉROPORT",
-    "forbidden": [
-      "avion",
-      "voyage",
-      "valise",
-      "décoller",
-      "départ"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 409,
-    "word": "HÔTEL",
-    "forbidden": [
-      "dormir",
-      "chambre",
-      "vacances",
-      "nuit",
-      "réception"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 410,
-    "word": "CAMPING",
-    "forbidden": [
-      "tente",
-      "vacances",
-      "dormir",
-      "caravane",
-      "dehors"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 411,
-    "word": "ÎLE",
-    "forbidden": [
-      "mer",
-      "bateau",
-      "plage",
-      "sable",
-      "eau"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 412,
-    "word": "DÉSERT",
-    "forbidden": [
-      "sable",
-      "chaud",
-      "chameau",
-      "soleil",
-      "sec"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 413,
-    "word": "VILLE",
-    "forbidden": [
-      "rues",
-      "immeubles",
-      "voitures",
-      "habitants",
-      "centre"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 414,
-    "word": "VILLAGE",
-    "forbidden": [
-      "petit",
-      "maisons",
-      "campagne",
-      "habitants",
-      "église"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 415,
-    "word": "RUE",
-    "forbidden": [
-      "voitures",
-      "trottoir",
-      "maisons",
-      "marcher",
-      "route"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 416,
-    "word": "PONT",
-    "forbidden": [
-      "traverser",
-      "rivière",
-      "route",
-      "eau",
-      "passer"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 417,
-    "word": "TUNNEL",
-    "forbidden": [
-      "sombre",
-      "route",
-      "montagne",
-      "train",
-      "passer"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 418,
-    "word": "PARIS",
-    "forbidden": [
-      "France",
-      "capitale",
-      "tour",
-      "Eiffel",
-      "Seine"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 419,
-    "word": "FRANCE",
-    "forbidden": [
-      "Paris",
-      "pays",
-      "drapeau",
-      "bleu",
-      "Europe"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 420,
-    "word": "ITALIE",
-    "forbidden": [
-      "pizza",
-      "pays",
-      "Rome",
-      "pâtes",
-      "botte"
-    ],
-    "category": "Lieux"
-  },
-  {
-    "id": 421,
-    "word": "POMPIER",
-    "forbidden": [
-      "feu",
-      "camion",
-      "rouge",
-      "sauver",
-      "eau"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 422,
-    "word": "POLICIER",
-    "forbidden": [
-      "uniforme",
-      "voiture",
-      "arrêter",
-      "voleur",
-      "loi"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 423,
-    "word": "MÉDECIN",
-    "forbidden": [
-      "malade",
-      "soigner",
-      "docteur",
-      "santé",
-      "hôpital"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 424,
-    "word": "INFIRMIÈRE",
-    "forbidden": [
-      "hôpital",
-      "soins",
-      "piqûre",
-      "malade",
-      "médecin"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 425,
-    "word": "DENTISTE",
-    "forbidden": [
-      "bouche",
-      "carie",
-      "fauteuil",
-      "soigner",
-      "sourire"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 426,
-    "word": "VÉTÉRINAIRE",
-    "forbidden": [
-      "animaux",
-      "soigner",
-      "chien",
-      "chat",
-      "malade"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 427,
-    "word": "MAÎTRESSE",
-    "forbidden": [
-      "école",
-      "classe",
-      "élèves",
-      "apprendre",
-      "tableau"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 428,
-    "word": "BOULANGER",
-    "forbidden": [
-      "pain",
-      "farine",
-      "baguette",
-      "four",
-      "matin"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 429,
-    "word": "PÂTISSIER",
-    "forbidden": [
-      "gâteau",
-      "dessert",
-      "sucre",
-      "crème",
-      "four"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 430,
-    "word": "CUISINIER",
-    "forbidden": [
-      "restaurant",
-      "chef",
-      "repas",
-      "plat",
-      "préparer"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 431,
-    "word": "SERVEUR",
-    "forbidden": [
-      "restaurant",
-      "table",
-      "commande",
-      "plateau",
-      "menu"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 432,
-    "word": "COIFFEUR",
-    "forbidden": [
-      "cheveux",
-      "couper",
-      "ciseaux",
-      "salon",
-      "tête"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 433,
-    "word": "FACTEUR",
-    "forbidden": [
-      "lettres",
-      "courrier",
-      "vélo",
-      "distribuer",
-      "colis"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 434,
-    "word": "CHAUFFEUR",
-    "forbidden": [
-      "conduire",
-      "bus",
-      "voiture",
-      "route",
-      "volant"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 435,
-    "word": "PILOTE",
-    "forbidden": [
-      "avion",
-      "conduire",
-      "ciel",
-      "course",
-      "voler"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 436,
-    "word": "MARIN",
-    "forbidden": [
-      "bateau",
-      "mer",
-      "port",
-      "naviguer",
-      "voyage"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 437,
-    "word": "FERMIER",
-    "forbidden": [
-      "animaux",
-      "champs",
-      "tracteur",
-      "vaches",
-      "campagne"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 438,
-    "word": "JARDINIER",
-    "forbidden": [
-      "fleurs",
-      "plantes",
-      "terre",
-      "arroser",
-      "herbe"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 439,
-    "word": "PEINTRE",
-    "forbidden": [
-      "couleurs",
-      "tableau",
-      "pinceau",
-      "mur",
-      "artiste"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 440,
-    "word": "ACTEUR",
-    "forbidden": [
-      "film",
-      "rôle",
-      "cinéma",
-      "jouer",
-      "scène"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 441,
-    "word": "CHANTEUR",
-    "forbidden": [
-      "musique",
-      "voix",
-      "micro",
-      "concert",
-      "scène"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 442,
-    "word": "DANSEUR",
-    "forbidden": [
-      "musique",
-      "bouger",
-      "scène",
-      "spectacle",
-      "pieds"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 443,
-    "word": "PHOTOGRAPHE",
-    "forbidden": [
-      "image",
-      "appareil",
-      "sourire",
-      "mariage",
-      "portrait"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 444,
-    "word": "VENDEUR",
-    "forbidden": [
-      "magasin",
-      "client",
-      "acheter",
-      "boutique",
-      "argent"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 445,
-    "word": "CAISSIÈRE",
-    "forbidden": [
-      "payer",
-      "courses",
-      "magasin",
-      "argent",
-      "client"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 446,
-    "word": "GARAGISTE",
-    "forbidden": [
-      "voiture",
-      "moteur",
-      "réparer",
-      "roue",
-      "panne"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 447,
-    "word": "PLOMBIER",
-    "forbidden": [
-      "eau",
-      "tuyau",
-      "fuite",
-      "réparer",
-      "robinet"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 448,
-    "word": "MAÇON",
-    "forbidden": [
-      "maison",
-      "mur",
-      "briques",
-      "construire",
-      "ciment"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 449,
-    "word": "ASTRONAUTE",
-    "forbidden": [
-      "espace",
-      "fusée",
-      "lune",
-      "planète",
-      "casque"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 450,
-    "word": "CLOWN",
-    "forbidden": [
-      "nez",
-      "rouge",
-      "cirque",
-      "drôle",
-      "rire"
-    ],
-    "category": "Métiers"
-  },
-  {
-    "id": 451,
-    "word": "VOITURE",
-    "forbidden": [
-      "roues",
-      "route",
-      "conduire",
-      "moteur",
-      "volant"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 452,
-    "word": "CAMION",
-    "forbidden": [
-      "grand",
-      "route",
-      "chauffeur",
-      "transport",
-      "roues"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 453,
-    "word": "BUS",
-    "forbidden": [
-      "école",
-      "arrêt",
-      "transport",
-      "ville",
-      "chauffeur"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 454,
-    "word": "TRAIN",
-    "forbidden": [
-      "rails",
-      "gare",
-      "wagon",
-      "voyage",
-      "billet"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 455,
-    "word": "AVION",
-    "forbidden": [
-      "ciel",
-      "voyage",
-      "ailes",
-      "pilote",
-      "aéroport"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 456,
-    "word": "BATEAU",
-    "forbidden": [
-      "mer",
-      "pêche",
-      "voile",
-      "port",
-      "naviguer"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 457,
-    "word": "MOTO",
-    "forbidden": [
-      "roues",
-      "casque",
-      "moteur",
-      "route",
-      "deux"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 458,
-    "word": "TAXI",
-    "forbidden": [
-      "voiture",
-      "payer",
-      "chauffeur",
-      "ville",
-      "course"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 459,
-    "word": "MÉTRO",
-    "forbidden": [
-      "ville",
-      "station",
-      "train",
-      "tunnel",
-      "Paris"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 460,
-    "word": "TRAMWAY",
-    "forbidden": [
-      "rails",
-      "ville",
-      "transport",
-      "arrêt",
-      "électrique"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 461,
-    "word": "TROTTINETTE",
-    "forbidden": [
-      "roues",
-      "pied",
-      "guidon",
-      "pousser",
-      "enfant"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 462,
-    "word": "TRACTEUR",
-    "forbidden": [
-      "ferme",
-      "champs",
-      "roues",
-      "campagne",
-      "tirer"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 463,
-    "word": "HÉLICOPTÈRE",
-    "forbidden": [
-      "ciel",
-      "voler",
-      "hélice",
-      "pilote",
-      "bruit"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 464,
-    "word": "FUSÉE",
-    "forbidden": [
-      "espace",
-      "lune",
-      "décoller",
-      "ciel",
-      "feu"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 465,
-    "word": "AMBULANCE",
-    "forbidden": [
-      "hôpital",
-      "sirène",
-      "malade",
-      "urgence",
-      "transport"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 466,
-    "word": "CARAVANE",
-    "forbidden": [
-      "camping",
-      "vacances",
-      "voiture",
-      "dormir",
-      "roues"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 467,
-    "word": "VÉLO",
-    "forbidden": [
-      "roues",
-      "pédales",
-      "guidon",
-      "casque",
-      "rouler"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 468,
-    "word": "VOLANT",
-    "forbidden": [
-      "voiture",
-      "conduire",
-      "tourner",
-      "mains",
-      "rond"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 469,
-    "word": "ROUE",
-    "forbidden": [
-      "pneu",
-      "rond",
-      "tourner",
-      "vélo",
-      "voiture"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 470,
-    "word": "FEU",
-    "forbidden": [
-      "rouge",
-      "vert",
-      "orange",
-      "route",
-      "stop"
-    ],
-    "category": "Voyage"
-  },
-  {
-    "id": 471,
-    "word": "FOOTBALL",
-    "forbidden": [
-      "sport",
-      "pied",
-      "but",
-      "équipe",
-      "match"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 472,
-    "word": "BASKET",
-    "forbidden": [
-      "sport",
-      "ballon",
-      "main",
-      "sauter",
-      "équipe"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 473,
-    "word": "TENNIS",
-    "forbidden": [
-      "raquette",
-      "balle",
-      "filet",
-      "jaune",
-      "court"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 474,
-    "word": "RUGBY",
-    "forbidden": [
-      "ballon",
-      "ovale",
-      "équipe",
-      "essai",
-      "terrain"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 475,
-    "word": "NATATION",
-    "forbidden": [
-      "piscine",
-      "eau",
-      "nager",
-      "sport",
-      "maillot"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 476,
-    "word": "SKI",
-    "forbidden": [
-      "neige",
-      "montagne",
-      "glisser",
-      "hiver",
-      "bâtons"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 477,
-    "word": "SURF",
-    "forbidden": [
-      "vague",
-      "planche",
-      "mer",
-      "plage",
-      "glisser"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 478,
-    "word": "JUDO",
-    "forbidden": [
-      "ceinture",
-      "blanc",
-      "tapis",
-      "combat",
-      "kimono"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 479,
-    "word": "BOXE",
-    "forbidden": [
-      "gants",
-      "ring",
-      "poing",
-      "combat",
-      "frapper"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 480,
-    "word": "GOLF",
-    "forbidden": [
-      "balle",
-      "trou",
-      "vert",
-      "club",
-      "terrain"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 481,
-    "word": "DANSE",
-    "forbidden": [
-      "musique",
-      "bouger",
-      "pieds",
-      "rythme",
-      "ballerine"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 482,
-    "word": "COURSE",
-    "forbidden": [
-      "courir",
-      "vite",
-      "départ",
-      "gagner",
-      "arrivée"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 483,
-    "word": "ESCALADE",
-    "forbidden": [
-      "grimper",
-      "mur",
-      "corde",
-      "haut",
-      "montagne"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 484,
-    "word": "GYMNASTIQUE",
-    "forbidden": [
-      "souple",
-      "équilibre",
-      "tapis",
-      "roue",
-      "poutre"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 485,
-    "word": "BALLON",
-    "forbidden": [
-      "rond",
-      "gonfler",
-      "pied",
-      "jouer",
-      "air"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 486,
-    "word": "RAQUETTE",
-    "forbidden": [
-      "tennis",
-      "balle",
-      "manche",
-      "filet",
-      "frapper"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 487,
-    "word": "MÉDAILLE",
-    "forbidden": [
-      "or",
-      "gagner",
-      "cou",
-      "argent",
-      "champion"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 488,
-    "word": "COUPE",
-    "forbidden": [
-      "gagner",
-      "trophée",
-      "victoire",
-      "équipe",
-      "finale"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 489,
-    "word": "ARBITRE",
-    "forbidden": [
-      "sifflet",
-      "match",
-      "faute",
-      "carton",
-      "règles"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 490,
-    "word": "GARDIEN",
-    "forbidden": [
-      "but",
-      "ballon",
-      "arrêter",
-      "gants",
-      "équipe"
-    ],
-    "category": "Sport"
-  },
-  {
-    "id": 491,
-    "word": "PIANO",
-    "forbidden": [
-      "instrument",
-      "noir",
-      "blanc",
-      "jouer",
-      "doigts"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 492,
-    "word": "GUITARE",
-    "forbidden": [
-      "cordes",
-      "jouer",
-      "électrique",
-      "musique",
-      "mains"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 493,
-    "word": "BATTERIE",
-    "forbidden": [
-      "baguettes",
-      "rythme",
-      "taper",
-      "bruit",
-      "tambour"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 494,
-    "word": "FLÛTE",
-    "forbidden": [
-      "souffler",
-      "trous",
-      "bouche",
-      "instrument",
-      "école"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 495,
-    "word": "VIOLON",
-    "forbidden": [
-      "cordes",
-      "archet",
-      "épaule",
-      "jouer",
-      "instrument"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 496,
-    "word": "TAMBOUR",
-    "forbidden": [
-      "taper",
-      "mains",
-      "rythme",
-      "baguettes",
-      "bruit"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 497,
-    "word": "MICRO",
-    "forbidden": [
-      "voix",
-      "chanter",
-      "parler",
-      "scène",
-      "son"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 498,
-    "word": "CONCERT",
-    "forbidden": [
-      "musique",
-      "scène",
-      "public",
-      "chanteur",
-      "billets"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 499,
-    "word": "CHANSON",
-    "forbidden": [
-      "paroles",
-      "musique",
-      "voix",
-      "écouter",
-      "refrain"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 500,
-    "word": "RADIO",
-    "forbidden": [
-      "musique",
-      "voiture",
-      "écouter",
-      "station",
-      "son"
-    ],
-    "category": "Musique"
-  },
-  {
-    "id": 501,
-    "word": "TÉLÉPHONE",
-    "forbidden": [
-      "appeler",
-      "message",
-      "portable",
-      "numéro",
-      "écran"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 502,
-    "word": "ORDINATEUR",
-    "forbidden": [
-      "clavier",
-      "souris",
-      "écran",
-      "travail",
-      "internet"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 503,
-    "word": "TÉLÉVISION",
-    "forbidden": [
-      "écran",
-      "regarder",
-      "télécommande",
-      "film",
-      "salon"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 504,
-    "word": "TABLETTE",
-    "forbidden": [
-      "écran",
-      "tactile",
-      "portable",
-      "jeux",
-      "doigts"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 505,
-    "word": "CLAVIER",
-    "forbidden": [
-      "touches",
-      "lettres",
-      "écrire",
-      "ordinateur",
-      "taper"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 506,
-    "word": "ÉCRAN",
-    "forbidden": [
-      "regarder",
-      "image",
-      "ordinateur",
-      "télévision",
-      "noir"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 507,
-    "word": "TÉLÉCOMMANDE",
-    "forbidden": [
-      "boutons",
-      "chaîne",
-      "changer",
-      "canapé",
-      "volume"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 508,
-    "word": "CASQUE",
-    "forbidden": [
-      "oreilles",
-      "musique",
-      "écouter",
-      "tête",
-      "son"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 509,
-    "word": "INTERNET",
-    "forbidden": [
-      "réseau",
-      "connexion",
-      "ordinateur",
-      "site",
-      "wifi"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 510,
-    "word": "CHARGEUR",
-    "forbidden": [
-      "prise",
-      "téléphone",
-      "câble",
-      "batterie",
-      "brancher"
-    ],
-    "category": "Technologie"
-  },
-  {
-    "id": 511,
-    "word": "POUPÉE",
-    "forbidden": [
-      "fille",
-      "jouet",
-      "bébé",
-      "cheveux",
-      "robe"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 512,
-    "word": "PELUCHE",
-    "forbidden": [
-      "ours",
-      "doux",
-      "enfant",
-      "dormir",
-      "câlin"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 513,
-    "word": "PUZZLE",
-    "forbidden": [
-      "pièces",
-      "image",
-      "assembler",
-      "jeu",
-      "carton"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 514,
-    "word": "DOMINO",
-    "forbidden": [
-      "points",
-      "noir",
-      "blanc",
-      "poser",
-      "tomber"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 515,
-    "word": "DÉ",
-    "forbidden": [
-      "six",
-      "points",
-      "lancer",
-      "cube",
-      "hasard"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 516,
-    "word": "BILLES",
-    "forbidden": [
-      "rondes",
-      "verre",
-      "cour",
-      "école",
-      "jouer"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 517,
-    "word": "TOBOGGAN",
-    "forbidden": [
-      "glisser",
-      "parc",
-      "descendre",
-      "enfants",
-      "monter"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 518,
-    "word": "BALANÇOIRE",
-    "forbidden": [
-      "pousser",
-      "parc",
-      "enfants",
-      "assis",
-      "haut"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 519,
-    "word": "MANÈGE",
-    "forbidden": [
-      "tourner",
-      "chevaux",
-      "fête",
-      "enfants",
-      "musique"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 520,
-    "word": "CACHETTE",
+    "id": 75,
+    "word": "CHERCHER",
     "forbidden": [
       "trouver",
-      "chercher",
+      "perdu",
+      "lunettes",
+      "partout",
+      "objet"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 76,
+    "word": "COMPTER",
+    "forbidden": [
+      "chiffres",
+      "doigts",
+      "nombres",
+      "calculer",
+      "dix"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 77,
+    "word": "CHUCHOTER",
+    "forbidden": [
+      "doucement",
+      "oreille",
+      "parler",
       "secret",
-      "jeu",
-      "compter"
-    ],
-    "category": "Jeux"
-  },
-  {
-    "id": 521,
-    "word": "SOLEIL",
-    "forbidden": [
-      "rond",
-      "chaud",
-      "ciel",
-      "été",
-      "lumière"
+      "voix"
     ],
     "category": "Général"
   },
   {
-    "id": 522,
-    "word": "LUNE",
+    "id": 78,
+    "word": "CRIER",
     "forbidden": [
-      "nuit",
-      "ciel",
-      "ronde",
-      "étoiles",
-      "blanc"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 523,
-    "word": "ÉTOILE",
-    "forbidden": [
-      "ciel",
-      "nuit",
-      "briller",
-      "cinq",
-      "branches"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 524,
-    "word": "NUAGE",
-    "forbidden": [
-      "blanc",
-      "ciel",
-      "pluie",
-      "gris",
-      "coton"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 525,
-    "word": "PLUIE",
-    "forbidden": [
-      "eau",
-      "tomber",
-      "mouillé",
-      "gouttes",
-      "ciel"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 526,
-    "word": "NEIGE",
-    "forbidden": [
-      "blanc",
-      "froid",
-      "hiver",
-      "tomber",
-      "flocons"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 527,
-    "word": "VENT",
-    "forbidden": [
-      "souffler",
-      "air",
-      "feuilles",
       "fort",
-      "cheveux"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 528,
-    "word": "ORAGE",
-    "forbidden": [
-      "tonnerre",
-      "éclair",
-      "pluie",
+      "voix",
       "bruit",
-      "ciel"
+      "hurler",
+      "colère"
     ],
     "category": "Général"
   },
   {
-    "id": 529,
-    "word": "ÉCLAIR",
+    "id": 79,
+    "word": "PARLER",
     "forbidden": [
-      "lumière",
-      "orage",
-      "ciel",
-      "rapide",
-      "bruit"
+      "voix",
+      "bouche",
+      "dire",
+      "mots",
+      "langue"
     ],
     "category": "Général"
   },
   {
-    "id": 530,
-    "word": "MER",
+    "id": 80,
+    "word": "APPELER",
     "forbidden": [
-      "eau",
-      "plage",
-      "vagues",
-      "sel",
-      "bleu"
+      "téléphone",
+      "prénom",
+      "numéro",
+      "voix",
+      "venir"
     ],
     "category": "Général"
   },
   {
-    "id": 531,
-    "word": "VAGUE",
+    "id": 81,
+    "word": "SALUER",
     "forbidden": [
-      "mer",
-      "eau",
-      "surf",
-      "plage",
-      "rouler"
+      "bonjour",
+      "main",
+      "signe",
+      "revoir",
+      "arrivée"
     ],
     "category": "Général"
   },
   {
-    "id": 532,
-    "word": "SABLE",
+    "id": 82,
+    "word": "OFFRIR",
     "forbidden": [
-      "plage",
-      "château",
-      "jaune",
-      "grains",
-      "désert"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 533,
-    "word": "RIVIÈRE",
-    "forbidden": [
-      "eau",
-      "couler",
-      "poisson",
-      "pont",
-      "nager"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 534,
-    "word": "LAC",
-    "forbidden": [
-      "eau",
-      "montagne",
-      "bateau",
-      "nager",
-      "calme"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 535,
-    "word": "ARBRE",
-    "forbidden": [
-      "feuilles",
-      "tronc",
-      "branches",
-      "forêt",
-      "bois"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 536,
-    "word": "FLEUR",
-    "forbidden": [
-      "pétales",
-      "jardin",
-      "parfum",
-      "couleur",
-      "bouquet"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 537,
-    "word": "ROSE",
-    "forbidden": [
-      "fleur",
-      "rouge",
-      "épines",
-      "amour",
-      "bouquet"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 538,
-    "word": "HERBE",
-    "forbidden": [
-      "verte",
-      "jardin",
-      "pelouse",
-      "couper",
-      "vache"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 539,
-    "word": "FEUILLE",
-    "forbidden": [
-      "arbre",
-      "verte",
-      "automne",
-      "tomber",
-      "branche"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 540,
-    "word": "PIERRE",
-    "forbidden": [
-      "dure",
-      "caillou",
-      "grise",
-      "sol",
-      "mur"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 541,
-    "word": "TERRE",
-    "forbidden": [
-      "planète",
-      "sol",
-      "marron",
-      "jardin",
-      "monde"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 542,
-    "word": "VOLCAN",
-    "forbidden": [
-      "lave",
-      "montagne",
-      "feu",
-      "chaud",
-      "explosion"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 543,
-    "word": "FUMÉE",
-    "forbidden": [
-      "feu",
-      "gris",
-      "cheminée",
-      "air",
-      "noir"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 544,
-    "word": "FLAMME",
-    "forbidden": [
-      "feu",
-      "bougie",
-      "chaud",
-      "brûler",
-      "orange"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 545,
-    "word": "HIVER",
-    "forbidden": [
-      "froid",
-      "neige",
-      "saison",
-      "Noël",
-      "manteau"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 546,
-    "word": "ÉTÉ",
-    "forbidden": [
-      "chaud",
-      "soleil",
-      "vacances",
-      "plage",
-      "saison"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 547,
-    "word": "PRINTEMPS",
-    "forbidden": [
+      "cadeau",
+      "anniversaire",
+      "donner",
       "fleurs",
-      "saison",
-      "soleil",
-      "avril",
-      "jardin"
+      "surprise"
     ],
     "category": "Général"
   },
   {
-    "id": 548,
-    "word": "AUTOMNE",
+    "id": 83,
+    "word": "ENVOYER",
     "forbidden": [
-      "feuilles",
-      "saison",
-      "tomber",
-      "orange",
-      "arbres"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 549,
-    "word": "MATIN",
-    "forbidden": [
-      "réveil",
-      "lever",
-      "soleil",
-      "dormir",
-      "déjeuner"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 550,
-    "word": "NUIT",
-    "forbidden": [
-      "dormir",
-      "noir",
-      "lune",
-      "étoiles",
-      "soir"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 551,
-    "word": "NOËL",
-    "forbidden": [
-      "hiver",
-      "cadeaux",
-      "décembre",
-      "père",
-      "fête"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 552,
-    "word": "ANNIVERSAIRE",
-    "forbidden": [
-      "amis",
-      "bougies",
-      "âge",
-      "cadeaux",
-      "fête"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 553,
-    "word": "MARIAGE",
-    "forbidden": [
-      "robe",
-      "blanc",
-      "amour",
-      "bague",
-      "couple"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 554,
-    "word": "VACANCES",
-    "forbidden": [
-      "voyage",
-      "école",
-      "été",
-      "repos",
+      "message",
+      "lettre",
+      "poste",
+      "colis",
       "partir"
     ],
     "category": "Général"
   },
   {
-    "id": 555,
-    "word": "FAMILLE",
+    "id": 84,
+    "word": "ACHETER",
     "forbidden": [
-      "parents",
-      "enfants",
-      "maison",
-      "frère",
-      "sœur"
+      "magasin",
+      "argent",
+      "payer",
+      "prix",
+      "courses"
     ],
     "category": "Général"
   },
   {
-    "id": 556,
-    "word": "MAMAN",
+    "id": 85,
+    "word": "PAYER",
     "forbidden": [
-      "mère",
-      "papa",
-      "enfant",
-      "bébé",
-      "femme"
+      "argent",
+      "caisse",
+      "carte",
+      "prix",
+      "achat"
     ],
     "category": "Général"
   },
   {
-    "id": 557,
-    "word": "PAPA",
+    "id": 86,
+    "word": "VENDRE",
     "forbidden": [
-      "père",
-      "maman",
-      "enfant",
-      "bébé",
-      "homme"
+      "argent",
+      "magasin",
+      "client",
+      "prix",
+      "objet"
     ],
     "category": "Général"
   },
   {
-    "id": 558,
-    "word": "BÉBÉ",
+    "id": 87,
+    "word": "GAGNER",
     "forbidden": [
-      "petit",
-      "couche",
-      "pleurer",
-      "lait",
-      "biberon"
+      "perdre",
+      "victoire",
+      "premier",
+      "jeu",
+      "prix"
     ],
     "category": "Général"
   },
   {
-    "id": 559,
-    "word": "FRÈRE",
+    "id": 88,
+    "word": "PERDRE",
     "forbidden": [
-      "sœur",
-      "garçon",
-      "famille",
-      "parents",
-      "enfant"
+      "trouver",
+      "gagner",
+      "dernier",
+      "jeu",
+      "objet"
     ],
     "category": "Général"
   },
   {
-    "id": 560,
-    "word": "SŒUR",
+    "id": 89,
+    "word": "CACHER",
     "forbidden": [
-      "frère",
-      "fille",
-      "famille",
-      "parents",
-      "enfant"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 561,
-    "word": "AMI",
-    "forbidden": [
-      "copain",
-      "jouer",
-      "école",
-      "ensemble",
-      "meilleur"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 562,
-    "word": "TÊTE",
-    "forbidden": [
-      "cheveux",
-      "visage",
-      "cou",
-      "cerveau",
-      "haut"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 563,
-    "word": "CHEVEUX",
-    "forbidden": [
-      "tête",
-      "couper",
-      "coiffeur",
-      "longs",
-      "brosse"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 564,
-    "word": "ŒIL",
-    "forbidden": [
-      "voir",
-      "regarder",
-      "visage",
-      "lunettes",
+      "trouver",
+      "secret",
+      "derrière",
+      "chercher",
       "yeux"
     ],
     "category": "Général"
   },
   {
-    "id": 565,
-    "word": "NEZ",
+    "id": 90,
+    "word": "ATTRAPER",
     "forbidden": [
-      "sentir",
-      "visage",
-      "bouche",
-      "odeur",
-      "respirer"
+      "prendre",
+      "mains",
+      "ballon",
+      "lancer",
+      "saisir"
     ],
     "category": "Général"
   },
   {
-    "id": 566,
-    "word": "BOUCHE",
+    "id": 91,
+    "word": "LANCER",
+    "forbidden": [
+      "jeter",
+      "balle",
+      "loin",
+      "bras",
+      "cible"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 92,
+    "word": "POUSSER",
+    "forbidden": [
+      "tirer",
+      "porte",
+      "mains",
+      "avancer",
+      "fort"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 93,
+    "word": "SOULEVER",
+    "forbidden": [
+      "lourd",
+      "haut",
+      "bras",
+      "force",
+      "poids"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 94,
+    "word": "TOMBER",
+    "forbidden": [
+      "sol",
+      "mal",
+      "glisser",
+      "terre",
+      "genoux"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 95,
+    "word": "GLISSER",
+    "forbidden": [
+      "glace",
+      "tomber",
+      "neige",
+      "sol",
+      "savon"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 96,
+    "word": "MARCHER",
+    "forbidden": [
+      "pieds",
+      "avancer",
+      "courir",
+      "jambes",
+      "promenade"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 97,
+    "word": "RAMPER",
+    "forbidden": [
+      "ventre",
+      "sol",
+      "serpent",
+      "bébé",
+      "avancer"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 98,
+    "word": "GRIMPER",
+    "forbidden": [
+      "arbre",
+      "haut",
+      "monter",
+      "mains",
+      "mur"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 99,
+    "word": "MONTER",
+    "forbidden": [
+      "haut",
+      "escalier",
+      "descendre",
+      "étage",
+      "échelle"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 100,
+    "word": "DESCENDRE",
+    "forbidden": [
+      "bas",
+      "escalier",
+      "étage",
+      "ascenseur",
+      "pente"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 101,
+    "word": "TOURNER",
+    "forbidden": [
+      "rond",
+      "droite",
+      "gauche",
+      "volant",
+      "cercle"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 102,
+    "word": "RECULER",
+    "forbidden": [
+      "arrière",
+      "avancer",
+      "voiture",
+      "pas",
+      "marche"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 103,
+    "word": "AVANCER",
+    "forbidden": [
+      "devant",
+      "marcher",
+      "reculer",
+      "pas",
+      "chemin"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 104,
+    "word": "VOLER",
+    "forbidden": [
+      "ailes",
+      "ciel",
+      "oiseau",
+      "avion",
+      "air"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 105,
+    "word": "PLONGER",
+    "forbidden": [
+      "piscine",
+      "tête",
+      "sauter",
+      "eau",
+      "profondeur"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 106,
+    "word": "FLOTTER",
+    "forbidden": [
+      "eau",
+      "surface",
+      "bateau",
+      "couler",
+      "léger"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 107,
+    "word": "PÉDALER",
+    "forbidden": [
+      "vélo",
+      "pieds",
+      "roues",
+      "jambes",
+      "avancer"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 108,
+    "word": "CONDUIRE",
+    "forbidden": [
+      "voiture",
+      "volant",
+      "permis",
+      "route",
+      "moteur"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 109,
+    "word": "FREINER",
+    "forbidden": [
+      "voiture",
+      "arrêter",
+      "vitesse",
+      "ralentir",
+      "pédale"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 110,
+    "word": "GARER",
+    "forbidden": [
+      "voiture",
+      "place",
+      "parking",
+      "rue",
+      "stationner"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 111,
+    "word": "DÉMARRER",
+    "forbidden": [
+      "moteur",
+      "voiture",
+      "commencer",
+      "clé",
+      "bouton"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 112,
+    "word": "ENTRER",
+    "forbidden": [
+      "porte",
+      "sortir",
+      "maison",
+      "dedans",
+      "ouvrir"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 113,
+    "word": "SORTIR",
+    "forbidden": [
+      "dehors",
+      "entrer",
+      "porte",
+      "maison",
+      "amis"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 114,
+    "word": "OUVRIR",
+    "forbidden": [
+      "fermer",
+      "porte",
+      "clé",
+      "boîte",
+      "fenêtre"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 115,
+    "word": "FERMER",
+    "forbidden": [
+      "porte",
+      "ouvrir",
+      "clé",
+      "yeux",
+      "fenêtre"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 116,
+    "word": "FRAPPER",
+    "forbidden": [
+      "porte",
+      "main",
+      "coup",
+      "bruit",
+      "entrer"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 117,
+    "word": "SONNER",
+    "forbidden": [
+      "cloche",
+      "porte",
+      "bruit",
+      "bouton",
+      "visite"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 118,
+    "word": "ATTENDRE",
+    "forbidden": [
+      "temps",
+      "queue",
+      "patience",
+      "bus",
+      "retard"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 119,
+    "word": "TRAVERSER",
+    "forbidden": [
+      "rue",
+      "route",
+      "côté",
+      "passage",
+      "piéton"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 120,
+    "word": "CONSTRUIRE",
+    "forbidden": [
+      "maison",
+      "briques",
+      "bâtir",
+      "mur",
+      "chantier"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 121,
+    "word": "CASSER",
+    "forbidden": [
+      "verre",
+      "tomber",
+      "morceaux",
+      "fragile",
+      "briser"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 122,
+    "word": "RÉPARER",
+    "forbidden": [
+      "cassé",
+      "outils",
+      "panne",
+      "voiture",
+      "remettre"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 123,
+    "word": "COLLER",
+    "forbidden": [
+      "papier",
+      "fixer",
+      "ensemble",
+      "ruban",
+      "scotch"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 124,
+    "word": "COUPER",
+    "forbidden": [
+      "ciseaux",
+      "couteau",
+      "morceaux",
+      "papier",
+      "cheveux"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 125,
+    "word": "PLIER",
+    "forbidden": [
+      "papier",
+      "deux",
+      "feuille",
+      "vêtements",
+      "coin"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 126,
+    "word": "DÉCHIRER",
+    "forbidden": [
+      "papier",
+      "morceaux",
+      "feuille",
+      "trou",
+      "tirer"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 127,
+    "word": "EFFACER",
+    "forbidden": [
+      "gomme",
+      "tableau",
+      "erreur",
+      "enlever",
+      "crayon"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 128,
+    "word": "PEINDRE",
+    "forbidden": [
+      "couleur",
+      "pinceau",
+      "mur",
+      "tableau",
+      "artiste"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 129,
+    "word": "COLORIER",
+    "forbidden": [
+      "dessin",
+      "crayons",
+      "couleur",
+      "enfant",
+      "remplir"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 130,
+    "word": "PHOTOGRAPHIER",
+    "forbidden": [
+      "image",
+      "appareil",
+      "souvenir",
+      "sourire",
+      "téléphone"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 131,
+    "word": "FILMER",
+    "forbidden": [
+      "vidéo",
+      "caméra",
+      "scène",
+      "écran",
+      "téléphone"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 132,
+    "word": "IMPRIMER",
+    "forbidden": [
+      "papier",
+      "ordinateur",
+      "feuille",
+      "encre",
+      "document"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 133,
+    "word": "BRANCHER",
+    "forbidden": [
+      "prise",
+      "câble",
+      "courant",
+      "appareil",
+      "électricité"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 134,
+    "word": "ALLUMER",
+    "forbidden": [
+      "lumière",
+      "feu",
+      "bouton",
+      "lampe",
+      "éteindre"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 135,
+    "word": "ÉTEINDRE",
+    "forbidden": [
+      "lumière",
+      "feu",
+      "bouton",
+      "dormir",
+      "lampe"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 136,
+    "word": "CHARGER",
+    "forbidden": [
+      "téléphone",
+      "batterie",
+      "câble",
+      "prise",
+      "énergie"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 137,
+    "word": "LAVER",
+    "forbidden": [
+      "eau",
+      "savon",
+      "sale",
+      "propre",
+      "mains"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 138,
+    "word": "NETTOYER",
+    "forbidden": [
+      "ménage",
+      "propre",
+      "sale",
+      "éponge",
+      "maison"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 139,
+    "word": "RANGER",
+    "forbidden": [
+      "chambre",
+      "place",
+      "ordre",
+      "affaires",
+      "jouets"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 140,
+    "word": "BALAYER",
+    "forbidden": [
+      "sol",
+      "poussière",
+      "ménage",
+      "cuisine",
+      "manche"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 141,
+    "word": "ESSUYER",
+    "forbidden": [
+      "serviette",
+      "sec",
+      "mains",
+      "eau",
+      "chiffon"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 142,
+    "word": "SÉCHER",
+    "forbidden": [
+      "linge",
+      "soleil",
+      "eau",
+      "mouillé",
+      "cheveux"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 143,
+    "word": "REPASSER",
+    "forbidden": [
+      "fer",
+      "linge",
+      "vêtements",
+      "plis",
+      "chemise"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 144,
+    "word": "COUDRE",
+    "forbidden": [
+      "fil",
+      "aiguille",
+      "tissu",
+      "trou",
+      "bouton"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 145,
+    "word": "TRICOTER",
+    "forbidden": [
+      "laine",
+      "aiguilles",
+      "pull",
+      "écharpe",
+      "maille"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 146,
+    "word": "HABILLER",
+    "forbidden": [
+      "vêtements",
+      "matin",
+      "pantalon",
+      "mettre",
+      "robe"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 147,
+    "word": "RASER",
+    "forbidden": [
+      "barbe",
+      "poils",
+      "mousse",
+      "visage",
+      "enlever"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 148,
+    "word": "GRATTER",
+    "forbidden": [
+      "peau",
+      "ongles",
+      "moustique",
+      "dos",
+      "main"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 149,
+    "word": "PIQUER",
+    "forbidden": [
+      "moustique",
+      "aiguille",
+      "abeille",
+      "peau",
+      "mal"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 150,
+    "word": "SOIGNER",
+    "forbidden": [
+      "médecin",
+      "malade",
+      "blessure",
+      "médicament",
+      "hôpital"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 151,
+    "word": "TREMBLER",
+    "forbidden": [
+      "froid",
+      "peur",
+      "bouger",
+      "mains",
+      "corps"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 152,
+    "word": "TRANSPIRER",
+    "forbidden": [
+      "chaud",
+      "sport",
+      "sueur",
+      "courir",
+      "eau"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 153,
+    "word": "BRONZER",
+    "forbidden": [
+      "soleil",
+      "plage",
+      "peau",
+      "été",
+      "marron"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 154,
+    "word": "BRÛLER",
+    "forbidden": [
+      "feu",
+      "chaud",
+      "flamme",
+      "peau",
+      "mal"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 155,
+    "word": "GELER",
+    "forbidden": [
+      "froid",
+      "glace",
+      "hiver",
+      "eau",
+      "zéro"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 156,
+    "word": "FONDRE",
+    "forbidden": [
+      "glace",
+      "chaleur",
+      "chocolat",
+      "soleil",
+      "liquide"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 157,
+    "word": "CUIRE",
+    "forbidden": [
+      "four",
+      "feu",
+      "casserole",
+      "gâteau",
+      "viande"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 158,
+    "word": "MÉLANGER",
+    "forbidden": [
+      "cuillère",
+      "tourner",
+      "ingrédients",
+      "bol",
+      "pâte"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 159,
+    "word": "VERSER",
+    "forbidden": [
+      "liquide",
+      "verre",
+      "bouteille",
+      "eau",
+      "remplir"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 160,
+    "word": "ÉPLUCHER",
+    "forbidden": [
+      "peau",
+      "légume",
+      "fruit",
+      "pomme",
+      "couteau"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 161,
+    "word": "PRESSER",
+    "forbidden": [
+      "jus",
+      "orange",
+      "citron",
+      "mains",
+      "fruit"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 162,
+    "word": "TARTINER",
+    "forbidden": [
+      "pain",
+      "beurre",
+      "confiture",
+      "couteau",
+      "matin"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 163,
+    "word": "ARROSER",
+    "forbidden": [
+      "eau",
+      "plantes",
+      "jardin",
+      "fleurs",
+      "tuyau"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 164,
+    "word": "PLANTER",
+    "forbidden": [
+      "terre",
+      "graines",
+      "jardin",
+      "arbre",
+      "pousser"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 165,
+    "word": "CUEILLIR",
+    "forbidden": [
+      "fleurs",
+      "prendre",
+      "fruits",
+      "arbre",
+      "panier"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 166,
+    "word": "CREUSER",
+    "forbidden": [
+      "trou",
+      "pelle",
+      "terre",
+      "sable",
+      "jardin"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 167,
+    "word": "ENTERRER",
+    "forbidden": [
+      "pelle",
+      "trou",
+      "cacher",
+      "trésor",
+      "sable"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 168,
+    "word": "TONDRE",
+    "forbidden": [
+      "gazon",
+      "herbe",
+      "couper",
+      "jardin",
+      "machine"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 169,
+    "word": "PROMENER",
+    "forbidden": [
+      "chien",
+      "laisse",
+      "parc",
+      "marcher",
+      "dehors"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 170,
+    "word": "CARESSER",
+    "forbidden": [
+      "chat",
+      "main",
+      "doux",
+      "chien",
+      "poils"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 171,
+    "word": "NOURRIR",
     "forbidden": [
       "manger",
-      "lèvres",
-      "parler",
-      "dents",
-      "visage"
+      "animaux",
+      "bébé",
+      "donner",
+      "faim"
     ],
     "category": "Général"
   },
   {
-    "id": 567,
-    "word": "DENT",
+    "id": 172,
+    "word": "ADOPTER",
+    "forbidden": [
+      "chien",
+      "chat",
+      "famille",
+      "refuge",
+      "animal"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 173,
+    "word": "PÊCHER",
+    "forbidden": [
+      "poisson",
+      "canne",
+      "rivière",
+      "eau",
+      "attraper"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 174,
+    "word": "CHASSER",
+    "forbidden": [
+      "forêt",
+      "animal",
+      "attraper",
+      "courir",
+      "lapin"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 175,
+    "word": "ENCOURAGER",
+    "forbidden": [
+      "bravo",
+      "équipe",
+      "crier",
+      "soutenir",
+      "public"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 176,
+    "word": "FÊTER",
+    "forbidden": [
+      "anniversaire",
+      "amis",
+      "musique",
+      "gâteau",
+      "danser"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 177,
+    "word": "INVITER",
+    "forbidden": [
+      "amis",
+      "maison",
+      "fête",
+      "venir",
+      "anniversaire"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 178,
+    "word": "EMBRASSER",
+    "forbidden": [
+      "bisous",
+      "lèvres",
+      "amour",
+      "joue",
+      "bouche"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 179,
+    "word": "PUNIR",
+    "forbidden": [
+      "enfant",
+      "bêtise",
+      "parents",
+      "chambre",
+      "interdit"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 180,
+    "word": "PROTÉGER",
+    "forbidden": [
+      "danger",
+      "sécurité",
+      "casque",
+      "abri",
+      "couvrir"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 181,
+    "word": "SAUVER",
+    "forbidden": [
+      "danger",
+      "vie",
+      "pompier",
+      "aider",
+      "secours"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 182,
+    "word": "FUIR",
+    "forbidden": [
+      "courir",
+      "danger",
+      "peur",
+      "partir",
+      "vite"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 183,
+    "word": "SURVEILLER",
+    "forbidden": [
+      "regarder",
+      "attention",
+      "enfants",
+      "école",
+      "garder"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 184,
+    "word": "DÉCORER",
+    "forbidden": [
+      "Noël",
+      "sapin",
+      "maison",
+      "joli",
+      "fête"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 185,
+    "word": "SERVIR",
+    "forbidden": [
+      "table",
+      "restaurant",
+      "repas",
+      "donner",
+      "assiette"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 186,
+    "word": "CHOU",
+    "forbidden": [
+      "vert",
+      "feuilles",
+      "légume",
+      "rond",
+      "soupe"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 187,
+    "word": "POIREAU",
+    "forbidden": [
+      "vert",
+      "blanc",
+      "soupe",
+      "long",
+      "légume"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 188,
+    "word": "RADIS",
+    "forbidden": [
+      "rose",
+      "blanc",
+      "croquant",
+      "beurre",
+      "petit"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 189,
+    "word": "AUBERGINE",
+    "forbidden": [
+      "violet",
+      "légume",
+      "long",
+      "cuisine",
+      "peau"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 190,
+    "word": "BETTERAVE",
+    "forbidden": [
+      "rouge",
+      "salade",
+      "violet",
+      "terre",
+      "légume"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 191,
+    "word": "ÉPINARDS",
+    "forbidden": [
+      "verts",
+      "Popeye",
+      "force",
+      "feuilles",
+      "légumes"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 192,
+    "word": "POIVRON",
+    "forbidden": [
+      "rouge",
+      "vert",
+      "jaune",
+      "légume",
+      "cuisine"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 193,
+    "word": "PIMENT",
+    "forbidden": [
+      "rouge",
+      "fort",
+      "bouche",
+      "brûle",
+      "épice"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 194,
+    "word": "PERSIL",
+    "forbidden": [
+      "vert",
+      "feuilles",
+      "cuisine",
+      "herbe",
+      "bouquet"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 195,
+    "word": "BASILIC",
+    "forbidden": [
+      "feuilles",
+      "vertes",
+      "tomate",
+      "Italie",
+      "plante"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 196,
+    "word": "CANNELLE",
+    "forbidden": [
+      "épice",
+      "marron",
+      "poudre",
+      "Noël",
+      "pomme"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 197,
+    "word": "CACAHUÈTE",
+    "forbidden": [
+      "apéro",
+      "sel",
+      "coque",
+      "singe",
+      "beurre"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 198,
+    "word": "PISTACHE",
+    "forbidden": [
+      "vert",
+      "coque",
+      "glace",
+      "apéro",
+      "sel"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 199,
+    "word": "CHÂTAIGNE",
+    "forbidden": [
+      "marron",
+      "forêt",
+      "automne",
+      "chaud",
+      "piques"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 200,
+    "word": "PRUNE",
+    "forbidden": [
+      "violet",
+      "noyau",
+      "fruit",
+      "arbre",
+      "jus"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 201,
+    "word": "MYRTILLE",
+    "forbidden": [
+      "petite",
+      "bleue",
+      "fruit",
+      "forêt",
+      "confiture"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 202,
+    "word": "MÛRE",
+    "forbidden": [
+      "noire",
+      "fruit",
+      "buisson",
+      "confiture",
+      "épines"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 203,
+    "word": "CLÉMENTINE",
+    "forbidden": [
+      "orange",
+      "petite",
+      "hiver",
+      "fruit",
+      "quartiers"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 204,
+    "word": "PAMPLEMOUSSE",
+    "forbidden": [
+      "agrume",
+      "rose",
+      "jus",
+      "amer",
+      "gros"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 205,
+    "word": "FIGUE",
+    "forbidden": [
+      "fruit",
+      "violet",
+      "graines",
+      "arbre",
+      "confiture"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 206,
+    "word": "DATTE",
+    "forbidden": [
+      "palmier",
+      "fruit",
+      "marron",
+      "sucre",
+      "sèche"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 207,
+    "word": "CACAO",
+    "forbidden": [
+      "poudre",
+      "chocolat",
+      "lait",
+      "chaud",
+      "marron"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 208,
+    "word": "CHOCOLATINE",
+    "forbidden": [
+      "pain",
+      "pâte",
+      "matin",
+      "boulangerie",
+      "goûter"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 209,
+    "word": "MUFFIN",
+    "forbidden": [
+      "gâteau",
+      "petit",
+      "chocolat",
+      "pépites",
+      "papier"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 210,
+    "word": "BROWNIE",
+    "forbidden": [
+      "chocolat",
+      "carré",
+      "gâteau",
+      "noix",
+      "américain"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 211,
+    "word": "MADELEINE",
+    "forbidden": [
+      "bosse",
+      "gâteau",
+      "goûter",
+      "petit",
+      "beurre"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 212,
+    "word": "MERINGUE",
     "forbidden": [
       "blanc",
-      "bouche",
-      "sourire",
-      "brosse",
-      "carie"
+      "sucre",
+      "œufs",
+      "four",
+      "légère"
     ],
-    "category": "Général"
+    "category": "Nourriture"
   },
   {
-    "id": 568,
-    "word": "LANGUE",
+    "id": 213,
+    "word": "FLAN",
     "forbidden": [
-      "bouche",
-      "goût",
-      "tirer",
+      "dessert",
+      "jaune",
+      "caramel",
+      "part",
+      "lait"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 214,
+    "word": "TIRAMISU",
+    "forbidden": [
+      "café",
+      "dessert",
+      "Italie",
+      "crème",
+      "biscuits"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 215,
+    "word": "SORBET",
+    "forbidden": [
+      "fruit",
+      "glace",
+      "été",
+      "boule",
+      "froid"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 216,
+    "word": "CHANTILLY",
+    "forbidden": [
+      "crème",
+      "blanche",
+      "fraise",
+      "bombe",
+      "dessert"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 217,
+    "word": "GUIMAUVE",
+    "forbidden": [
       "rose",
-      "parler"
+      "blanc",
+      "bonbon",
+      "feu",
+      "mou"
     ],
-    "category": "Général"
+    "category": "Nourriture"
   },
   {
-    "id": 569,
-    "word": "OREILLE",
+    "id": 218,
+    "word": "RÉGLISSE",
     "forbidden": [
-      "entendre",
-      "écouter",
-      "son",
+      "noir",
+      "bonbon",
+      "rouleau",
+      "goût",
+      "spirale"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 219,
+    "word": "CARAMBAR",
+    "forbidden": [
+      "caramel",
+      "blague",
+      "bonbon",
+      "papier",
+      "long"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 220,
+    "word": "NUTELLA",
+    "forbidden": [
+      "chocolat",
+      "noisettes",
+      "pain",
+      "pot",
+      "crêpe"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 221,
+    "word": "KINDER",
+    "forbidden": [
+      "chocolat",
+      "surprise",
+      "jouet",
+      "enfant",
+      "lait"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 222,
+    "word": "HARIBO",
+    "forbidden": [
+      "bonbon",
+      "fraise",
+      "enfant",
+      "sucre",
+      "paquet"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 223,
+    "word": "OREO",
+    "forbidden": [
+      "biscuit",
+      "noir",
+      "blanc",
+      "lait",
+      "crème"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 224,
+    "word": "COCA",
+    "forbidden": [
+      "bulles",
+      "rouge",
+      "soda",
+      "bouteille",
+      "sucre"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 225,
+    "word": "GRENADINE",
+    "forbidden": [
+      "rouge",
+      "sirop",
+      "eau",
+      "fruit",
+      "rose"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 226,
+    "word": "SMOOTHIE",
+    "forbidden": [
+      "fruit",
+      "boire",
+      "mixeur",
+      "frais",
+      "épais"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 227,
+    "word": "MILKSHAKE",
+    "forbidden": [
+      "lait",
+      "glace",
+      "paille",
+      "boire",
+      "vanille"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 228,
+    "word": "PAILLE",
+    "forbidden": [
+      "verre",
+      "boire",
+      "aspirer",
+      "plastique",
+      "jus"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 229,
+    "word": "CROÛTON",
+    "forbidden": [
+      "pain",
+      "soupe",
+      "dur",
+      "petit",
+      "salade"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 230,
+    "word": "BRETZEL",
+    "forbidden": [
+      "Alsace",
+      "sel",
+      "apéro",
+      "nœud",
+      "pain"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 231,
+    "word": "PANCAKE",
+    "forbidden": [
+      "crêpe",
+      "épais",
+      "sirop",
+      "matin",
+      "américain"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 232,
+    "word": "BAGEL",
+    "forbidden": [
+      "pain",
+      "rond",
+      "trou",
+      "sandwich",
+      "fromage"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 233,
+    "word": "RAVIOLI",
+    "forbidden": [
+      "pâtes",
+      "viande",
+      "farce",
+      "tomate",
+      "carré"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 234,
+    "word": "NOUILLES",
+    "forbidden": [
+      "pâtes",
+      "Chine",
+      "baguettes",
+      "soupe",
+      "longues"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 235,
+    "word": "SEMOULE",
+    "forbidden": [
+      "couscous",
+      "grains",
+      "blé",
+      "petits",
+      "eau"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 236,
+    "word": "LENTILLES",
+    "forbidden": [
+      "vertes",
+      "saucisse",
+      "graines",
+      "plat",
+      "légumes"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 237,
+    "word": "BOULETTE",
+    "forbidden": [
+      "viande",
+      "ronde",
+      "sauce",
+      "tomate",
+      "pâtes"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 238,
+    "word": "SAUCISSON",
+    "forbidden": [
+      "apéro",
+      "sec",
+      "cochon",
+      "tranches",
+      "couteau"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 239,
+    "word": "LARDONS",
+    "forbidden": [
+      "petits",
+      "porc",
+      "fumés",
+      "pâtes",
+      "quiche"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 240,
+    "word": "HUÎTRE",
+    "forbidden": [
+      "coquillage",
+      "Noël",
+      "citron",
+      "mer",
+      "ouvrir"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 241,
+    "word": "MOULE",
+    "forbidden": [
+      "coquille",
+      "frites",
+      "mer",
+      "noire",
+      "casserole"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 242,
+    "word": "SARDINE",
+    "forbidden": [
+      "poisson",
+      "boîte",
+      "huile",
+      "petite",
+      "mer"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 243,
+    "word": "CABILLAUD",
+    "forbidden": [
+      "poisson",
+      "blanc",
+      "mer",
+      "filet",
+      "cuisine"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 244,
+    "word": "BŒUF",
+    "forbidden": [
+      "viande",
+      "vache",
+      "steak",
+      "rouge",
+      "manger"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 245,
+    "word": "MAGRET",
+    "forbidden": [
+      "canard",
+      "viande",
+      "rose",
+      "gras",
+      "cuire"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 246,
+    "word": "CAMEMBERT",
+    "forbidden": [
+      "fromage",
+      "rond",
+      "odeur",
+      "boîte",
+      "Normandie"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 247,
+    "word": "GRUYÈRE",
+    "forbidden": [
+      "fromage",
+      "trous",
+      "râpé",
+      "pâtes",
+      "souris"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 248,
+    "word": "MOZZARELLA",
+    "forbidden": [
+      "fromage",
+      "blanc",
+      "pizza",
+      "tomate",
+      "boule"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 249,
+    "word": "PARMESAN",
+    "forbidden": [
+      "fromage",
+      "pâtes",
+      "Italie",
+      "râpé",
+      "dur"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 250,
+    "word": "BARBECUE",
+    "forbidden": [
+      "été",
+      "jardin",
+      "griller",
+      "viande",
+      "charbon"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 251,
+    "word": "APÉRITIF",
+    "forbidden": [
+      "chips",
+      "amis",
+      "boire",
+      "avant",
+      "repas"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 252,
+    "word": "DÉJEUNER",
+    "forbidden": [
+      "midi",
+      "repas",
+      "manger",
+      "matin",
+      "table"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 253,
+    "word": "DÎNER",
+    "forbidden": [
+      "soir",
+      "repas",
+      "manger",
+      "famille",
+      "table"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 254,
+    "word": "DESSERT",
+    "forbidden": [
+      "sucre",
+      "gâteau",
+      "repas",
+      "fin",
+      "glace"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 255,
+    "word": "ENTRÉE",
+    "forbidden": [
+      "repas",
+      "début",
+      "salade",
+      "plat",
+      "porte"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 256,
+    "word": "BUFFET",
+    "forbidden": [
+      "table",
+      "plats",
+      "servir",
+      "fête",
+      "choix"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 257,
+    "word": "MENU",
+    "forbidden": [
+      "restaurant",
+      "carte",
+      "prix",
+      "plat",
+      "choix"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 258,
+    "word": "RECETTE",
+    "forbidden": [
+      "cuisine",
+      "ingrédients",
+      "livre",
+      "gâteau",
+      "étapes"
+    ],
+    "category": "Nourriture"
+  },
+  {
+    "id": 259,
+    "word": "SALADIER",
+    "forbidden": [
+      "bol",
+      "grand",
+      "mélanger",
+      "cuisine",
+      "verre"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 260,
+    "word": "FOUET",
+    "forbidden": [
+      "cuisine",
+      "battre",
+      "œufs",
+      "crème",
+      "mélange"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 261,
+    "word": "LOUCHE",
+    "forbidden": [
+      "soupe",
+      "servir",
+      "cuillère",
+      "grande",
+      "manche"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 262,
+    "word": "ROULEAU",
+    "forbidden": [
+      "pâte",
+      "bois",
+      "étaler",
+      "cuisine",
+      "tourner"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 263,
+    "word": "COUVERCLE",
+    "forbidden": [
+      "fermer",
+      "casserole",
+      "dessus",
+      "boîte",
+      "cuisine"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 264,
+    "word": "BOUCHON",
+    "forbidden": [
+      "bouteille",
+      "ouvrir",
+      "liège",
+      "fermer",
+      "vin"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 265,
+    "word": "CAPSULE",
+    "forbidden": [
+      "bouteille",
+      "métal",
+      "bière",
+      "café",
+      "ouvrir"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 266,
+    "word": "MUG",
+    "forbidden": [
+      "tasse",
+      "café",
+      "anse",
+      "chaud",
+      "boire"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 267,
+    "word": "NAPPE",
+    "forbidden": [
+      "table",
+      "tissu",
+      "repas",
+      "couvrir",
+      "taches"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 268,
+    "word": "TORCHON",
+    "forbidden": [
+      "cuisine",
+      "sécher",
+      "vaisselle",
+      "tissu",
+      "mains"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 269,
+    "word": "TABLIER",
+    "forbidden": [
+      "cuisine",
+      "vêtements",
+      "taches",
+      "porter",
+      "chef"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 270,
+    "word": "BASSINE",
+    "forbidden": [
+      "eau",
+      "plastique",
+      "linge",
+      "laver",
+      "récipient"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 271,
+    "word": "PEIGNOIR",
+    "forbidden": [
+      "bain",
+      "douche",
+      "sortir",
+      "serviette",
+      "porter"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 272,
+    "word": "PANTOUFLE",
+    "forbidden": [
+      "maison",
+      "pied",
+      "chaussure",
+      "chaud",
+      "intérieur"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 273,
+    "word": "BAVOIR",
+    "forbidden": [
+      "bébé",
+      "repas",
+      "cou",
+      "tache",
+      "manger"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 274,
+    "word": "TÉTINE",
+    "forbidden": [
+      "bébé",
+      "bouche",
+      "sucer",
+      "pleurer",
+      "dormir"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 275,
+    "word": "BIBERON",
+    "forbidden": [
+      "bébé",
+      "lait",
+      "boire",
+      "chaud",
+      "nuit"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 276,
+    "word": "COUCHE",
+    "forbidden": [
+      "bébé",
+      "changer",
+      "odeur",
+      "propre",
+      "culotte"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 277,
+    "word": "POUSSETTE",
+    "forbidden": [
+      "bébé",
+      "roues",
+      "promenade",
+      "pousser",
+      "enfant"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 278,
+    "word": "BERCEAU",
+    "forbidden": [
+      "bébé",
+      "lit",
+      "dormir",
+      "petit",
+      "balancer"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 279,
+    "word": "DOUDOU",
+    "forbidden": [
+      "enfant",
+      "dormir",
+      "peluche",
+      "doux",
+      "câlin"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 280,
+    "word": "HOCHET",
+    "forbidden": [
+      "bébé",
+      "bruit",
+      "secouer",
+      "jouet",
+      "main"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 281,
+    "word": "RUBAN",
+    "forbidden": [
+      "cadeau",
+      "nœud",
+      "tissu",
+      "couleur",
+      "cheveux"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 282,
+    "word": "ÉLASTIQUE",
+    "forbidden": [
+      "cheveux",
+      "attacher",
+      "tirer",
+      "souple",
+      "bracelet"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 283,
+    "word": "BARRETTE",
+    "forbidden": [
+      "cheveux",
+      "fille",
+      "attacher",
+      "pince",
+      "tête"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 284,
+    "word": "BOUCLE",
+    "forbidden": [
+      "oreilles",
+      "bijou",
+      "cheveux",
+      "rond",
+      "or"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 285,
+    "word": "COURONNE",
+    "forbidden": [
+      "roi",
       "tête",
-      "bruit"
+      "or",
+      "reine",
+      "princesse"
     ],
-    "category": "Général"
+    "category": "Objets"
   },
   {
-    "id": 570,
-    "word": "MAIN",
+    "id": 286,
+    "word": "DIADÈME",
     "forbidden": [
-      "doigts",
-      "bras",
-      "tenir",
-      "gauche",
-      "droite"
+      "princesse",
+      "tête",
+      "bijou",
+      "brillant",
+      "cheveux"
     ],
-    "category": "Général"
+    "category": "Objets"
   },
   {
-    "id": 571,
-    "word": "DOIGT",
+    "id": 287,
+    "word": "CAPE",
     "forbidden": [
+      "héros",
+      "dos",
+      "rouge",
+      "voler",
+      "tissu"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 288,
+    "word": "CRAVATE",
+    "forbidden": [
+      "cou",
+      "chemise",
+      "costume",
+      "nœud",
+      "travail"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 289,
+    "word": "CAPUCHE",
+    "forbidden": [
+      "pluie",
+      "tête",
+      "veste",
+      "cacher",
+      "manteau"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 290,
+    "word": "SALOPETTE",
+    "forbidden": [
+      "bretelles",
+      "pantalon",
+      "jean",
+      "bleu",
+      "bébé"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 291,
+    "word": "SURVÊTEMENT",
+    "forbidden": [
+      "sport",
+      "jogging",
+      "pantalon",
+      "veste",
+      "confort"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 292,
+    "word": "TALON",
+    "forbidden": [
+      "chaussure",
+      "haut",
+      "pied",
+      "marcher",
+      "femme"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 293,
+    "word": "LACETS",
+    "forbidden": [
+      "chaussures",
+      "nouer",
+      "nœud",
+      "serrer",
+      "pieds"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 294,
+    "word": "SEMELLE",
+    "forbidden": [
+      "chaussure",
+      "dessous",
+      "pied",
+      "marcher",
+      "sol"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 295,
+    "word": "TRINGLE",
+    "forbidden": [
+      "rideau",
+      "fenêtre",
+      "barre",
+      "accrocher",
+      "métal"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 296,
+    "word": "VOLET",
+    "forbidden": [
+      "fenêtre",
+      "fermer",
+      "nuit",
+      "lumière",
+      "maison"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 297,
+    "word": "POIGNÉE",
+    "forbidden": [
+      "porte",
       "main",
-      "cinq",
-      "bague",
-      "ongle",
-      "montrer"
+      "ouvrir",
+      "tourner",
+      "fermer"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 298,
+    "word": "SERRURE",
+    "forbidden": [
+      "clé",
+      "porte",
+      "fermer",
+      "ouvrir",
+      "trou"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 299,
+    "word": "INTERRUPTEUR",
+    "forbidden": [
+      "lumière",
+      "mur",
+      "bouton",
+      "allumer",
+      "éteindre"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 300,
+    "word": "PRISE",
+    "forbidden": [
+      "courant",
+      "mur",
+      "électrique",
+      "brancher",
+      "câble"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 301,
+    "word": "RALLONGE",
+    "forbidden": [
+      "câble",
+      "prise",
+      "électricité",
+      "brancher",
+      "fil"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 302,
+    "word": "PILE",
+    "forbidden": [
+      "énergie",
+      "télécommande",
+      "jouet",
+      "batterie",
+      "changer"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 303,
+    "word": "TORCHE",
+    "forbidden": [
+      "lampe",
+      "nuit",
+      "lumière",
+      "main",
+      "éclairer"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 304,
+    "word": "BRIQUET",
+    "forbidden": [
+      "feu",
+      "flamme",
+      "poche",
+      "gaz",
+      "allumer"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 305,
+    "word": "ALLUMETTE",
+    "forbidden": [
+      "bois",
+      "feu",
+      "boîte",
+      "frotter",
+      "flamme"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 306,
+    "word": "CHEMINÉE",
+    "forbidden": [
+      "feu",
+      "bois",
+      "salon",
+      "fumée",
+      "Noël"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 307,
+    "word": "BÛCHE",
+    "forbidden": [
+      "bois",
+      "feu",
+      "arbre",
+      "Noël",
+      "gâteau"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 308,
+    "word": "BROUETTE",
+    "forbidden": [
+      "jardin",
+      "transporter",
+      "terre",
+      "pousser",
+      "outil"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 309,
+    "word": "RÂTEAU",
+    "forbidden": [
+      "jardin",
+      "feuilles",
+      "dents",
+      "manche",
+      "ramasser"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 310,
+    "word": "PELLE",
+    "forbidden": [
+      "sable",
+      "trou",
+      "creuser",
+      "jardin",
+      "manche"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 311,
+    "word": "TUYAU",
+    "forbidden": [
+      "eau",
+      "jardin",
+      "arroser",
+      "long",
+      "robinet"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 312,
+    "word": "ARROSOIR",
+    "forbidden": [
+      "jardin",
+      "eau",
+      "fleurs",
+      "verser",
+      "poignée"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 313,
+    "word": "POT",
+    "forbidden": [
+      "fleurs",
+      "terre",
+      "plante",
+      "rond",
+      "balcon"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 314,
+    "word": "VASE",
+    "forbidden": [
+      "fleurs",
+      "eau",
+      "verre",
+      "bouquet",
+      "table"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 315,
+    "word": "CENDRIER",
+    "forbidden": [
+      "cigarette",
+      "table",
+      "fumer",
+      "gris",
+      "vider"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 316,
+    "word": "TIRELIRE",
+    "forbidden": [
+      "argent",
+      "cochon",
+      "pièces",
+      "économiser",
+      "fente"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 317,
+    "word": "COFFRE",
+    "forbidden": [
+      "trésor",
+      "argent",
+      "pirate",
+      "boîte",
+      "clé"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 318,
+    "word": "PANIER",
+    "forbidden": [
+      "courses",
+      "fruits",
+      "anse",
+      "porter",
+      "osier"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 319,
+    "word": "CHARIOT",
+    "forbidden": [
+      "courses",
+      "magasin",
+      "roues",
+      "pousser",
+      "caisse"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 320,
+    "word": "TICKET",
+    "forbidden": [
+      "caisse",
+      "papier",
+      "achat",
+      "prix",
+      "bus"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 321,
+    "word": "ÉTIQUETTE",
+    "forbidden": [
+      "prix",
+      "vêtement",
+      "nom",
+      "coller",
+      "papier"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 322,
+    "word": "COLIS",
+    "forbidden": [
+      "poste",
+      "paquet",
+      "livraison",
+      "carton",
+      "recevoir"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 323,
+    "word": "PAQUET",
+    "forbidden": [
+      "cadeau",
+      "papier",
+      "ouvrir",
+      "boîte",
+      "surprise"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 324,
+    "word": "AFFICHE",
+    "forbidden": [
+      "mur",
+      "film",
+      "publicité",
+      "papier",
+      "grand"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 325,
+    "word": "MARQUEUR",
+    "forbidden": [
+      "écrire",
+      "tableau",
+      "noir",
+      "gros",
+      "feutre"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 326,
+    "word": "CRAIE",
+    "forbidden": [
+      "tableau",
+      "blanc",
+      "école",
+      "écrire",
+      "poudre"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 327,
+    "word": "ARDOISE",
+    "forbidden": [
+      "école",
+      "écrire",
+      "craie",
+      "tableau",
+      "effacer"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 328,
+    "word": "CLASSEUR",
+    "forbidden": [
+      "feuilles",
+      "école",
+      "ranger",
+      "anneaux",
+      "cours"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 329,
+    "word": "AGENDA",
+    "forbidden": [
+      "date",
+      "devoirs",
+      "rendez-vous",
+      "école",
+      "écrire"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 330,
+    "word": "CALENDRIER",
+    "forbidden": [
+      "mois",
+      "année",
+      "jour",
+      "date",
+      "mur"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 331,
+    "word": "DICTIONNAIRE",
+    "forbidden": [
+      "mots",
+      "chercher",
+      "définition",
+      "livre",
+      "alphabet"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 332,
+    "word": "MAGAZINE",
+    "forbidden": [
+      "photos",
+      "pages",
+      "lire",
+      "journal",
+      "articles"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 333,
+    "word": "ROMAN",
+    "forbidden": [
+      "livre",
+      "histoire",
+      "lire",
+      "pages",
+      "auteur"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 334,
+    "word": "LETTRE",
+    "forbidden": [
+      "alphabet",
+      "courrier",
+      "écrire",
+      "enveloppe",
+      "poste"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 335,
+    "word": "MOT",
+    "forbidden": [
+      "phrase",
+      "lettres",
+      "écrire",
+      "dire",
+      "dictionnaire"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 336,
+    "word": "PHRASE",
+    "forbidden": [
+      "mots",
+      "point",
+      "écrire",
+      "lire",
+      "début"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 337,
+    "word": "POINT",
+    "forbidden": [
+      "fin",
+      "phrase",
+      "petit",
+      "rond",
+      "ligne"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 338,
+    "word": "CHIFFRE",
+    "forbidden": [
+      "nombre",
+      "compter",
+      "zéro",
+      "calcul",
+      "écrire"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 339,
+    "word": "ZÉRO",
+    "forbidden": [
+      "rien",
+      "nombre",
+      "rond",
+      "note",
+      "compter"
+    ],
+    "category": "Objets"
+  },
+  {
+    "id": 340,
+    "word": "COUSIN",
+    "forbidden": [
+      "famille",
+      "oncle",
+      "tante",
+      "enfant",
+      "parents"
     ],
     "category": "Général"
   },
   {
-    "id": 572,
-    "word": "BRAS",
+    "id": 341,
+    "word": "TANTE",
     "forbidden": [
-      "main",
-      "épaule",
-      "coude",
-      "corps",
+      "famille",
+      "sœur",
+      "mère",
+      "père",
+      "cousin"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 342,
+    "word": "ONCLE",
+    "forbidden": [
+      "famille",
+      "frère",
+      "père",
+      "mère",
+      "cousin"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 343,
+    "word": "NEVEU",
+    "forbidden": [
+      "fils",
+      "frère",
+      "sœur",
+      "famille",
+      "enfant"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 344,
+    "word": "NIÈCE",
+    "forbidden": [
+      "fille",
+      "frère",
+      "sœur",
+      "famille",
+      "enfant"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 345,
+    "word": "MAMIE",
+    "forbidden": [
+      "grand-mère",
+      "famille",
+      "vieille",
+      "parents",
+      "bisous"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 346,
+    "word": "PAPI",
+    "forbidden": [
+      "grand-père",
+      "famille",
+      "vieux",
+      "parents",
+      "barbe"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 347,
+    "word": "JUMEAUX",
+    "forbidden": [
+      "deux",
+      "même",
+      "naissance",
+      "frères",
+      "ensemble"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 348,
+    "word": "ADO",
+    "forbidden": [
+      "jeune",
+      "école",
+      "parents",
+      "enfant",
+      "âge"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 349,
+    "word": "ADULTE",
+    "forbidden": [
+      "grand",
+      "âge",
+      "enfant",
+      "parents",
+      "travail"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 350,
+    "word": "COUPLE",
+    "forbidden": [
+      "deux",
+      "amour",
+      "ensemble",
+      "mariage",
+      "amoureux"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 351,
+    "word": "CÉLIBATAIRE",
+    "forbidden": [
+      "seul",
+      "couple",
+      "amour",
+      "mariage",
+      "libre"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 352,
+    "word": "MARI",
+    "forbidden": [
+      "homme",
+      "femme",
+      "époux",
+      "alliance",
+      "couple"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 353,
+    "word": "ÉPOUSE",
+    "forbidden": [
+      "mariage",
+      "mari",
+      "femme",
+      "alliance",
+      "couple"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 354,
+    "word": "INVITÉ",
+    "forbidden": [
+      "fête",
+      "anniversaire",
+      "venir",
+      "maison",
+      "repas"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 355,
+    "word": "SURNOM",
+    "forbidden": [
+      "prénom",
+      "appeler",
+      "petit",
+      "ami",
+      "drôle"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 356,
+    "word": "ADRESSE",
+    "forbidden": [
+      "maison",
+      "rue",
+      "numéro",
+      "habiter",
+      "courrier"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 357,
+    "word": "NUMÉRO",
+    "forbidden": [
+      "téléphone",
+      "chiffre",
+      "appeler",
+      "composer",
+      "maison"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 358,
+    "word": "ÂGE",
+    "forbidden": [
+      "années",
+      "anniversaire",
+      "vieux",
+      "jeune",
+      "naissance"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 359,
+    "word": "TAILLE",
+    "forbidden": [
+      "mesurer",
+      "grand",
+      "petit",
+      "hauteur",
+      "centimètres"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 360,
+    "word": "FRONT",
+    "forbidden": [
+      "tête",
+      "yeux",
+      "cheveux",
+      "visage",
+      "haut"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 361,
+    "word": "JOUE",
+    "forbidden": [
+      "visage",
+      "rouge",
+      "bisou",
+      "bouche",
+      "ronde"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 362,
+    "word": "MENTON",
+    "forbidden": [
+      "visage",
+      "barbe",
+      "bouche",
+      "bas",
+      "mâchoire"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 363,
+    "word": "SOURCIL",
+    "forbidden": [
+      "yeux",
+      "poils",
+      "visage",
+      "épiler",
+      "front"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 364,
+    "word": "CIL",
+    "forbidden": [
+      "œil",
+      "mascara",
+      "poil",
+      "paupière",
       "long"
     ],
     "category": "Général"
   },
   {
-    "id": 573,
-    "word": "JAMBE",
+    "id": 365,
+    "word": "PAUPIÈRE",
+    "forbidden": [
+      "œil",
+      "fermer",
+      "dormir",
+      "ouvrir",
+      "visage"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 366,
+    "word": "LÈVRE",
+    "forbidden": [
+      "bouche",
+      "rouge",
+      "bisou",
+      "sourire",
+      "embrasser"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 367,
+    "word": "BARBE",
+    "forbidden": [
+      "poils",
+      "menton",
+      "homme",
+      "raser",
+      "visage"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 368,
+    "word": "MOUSTACHE",
+    "forbidden": [
+      "poils",
+      "nez",
+      "bouche",
+      "homme",
+      "raser"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 369,
+    "word": "COU",
+    "forbidden": [
+      "tête",
+      "écharpe",
+      "gorge",
+      "collier",
+      "corps"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 370,
+    "word": "ÉPAULE",
+    "forbidden": [
+      "bras",
+      "tête",
+      "corps",
+      "sac",
+      "côté"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 371,
+    "word": "COUDE",
+    "forbidden": [
+      "bras",
+      "plier",
+      "table",
+      "articulation",
+      "main"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 372,
+    "word": "POIGNET",
+    "forbidden": [
+      "main",
+      "montre",
+      "bracelet",
+      "bras",
+      "tourner"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 373,
+    "word": "POUCE",
+    "forbidden": [
+      "doigt",
+      "main",
+      "lever",
+      "bébé",
+      "sucer"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 374,
+    "word": "INDEX",
+    "forbidden": [
+      "doigt",
+      "montrer",
+      "main",
+      "deuxième",
+      "pointer"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 375,
+    "word": "ONGLE",
+    "forbidden": [
+      "doigt",
+      "vernis",
+      "main",
+      "couper",
+      "griffer"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 376,
+    "word": "GENOU",
+    "forbidden": [
+      "jambe",
+      "plier",
+      "tomber",
+      "pantalon",
+      "blessure"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 377,
+    "word": "CUISSE",
+    "forbidden": [
+      "jambe",
+      "genou",
+      "haut",
+      "poulet",
+      "muscle"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 378,
+    "word": "CHEVILLE",
     "forbidden": [
       "pied",
-      "marcher",
-      "genou",
-      "courir",
-      "pantalon"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 574,
-    "word": "PIED",
-    "forbidden": [
-      "chaussure",
-      "marcher",
       "jambe",
-      "orteils",
-      "chaussette"
+      "tordre",
+      "marcher",
+      "os"
     ],
     "category": "Général"
   },
   {
-    "id": 575,
-    "word": "VENTRE",
+    "id": 379,
+    "word": "ORTEIL",
     "forbidden": [
-      "manger",
-      "faim",
-      "nombril",
+      "pied",
+      "doigt",
+      "chaussure",
+      "cinq",
+      "ongle"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 380,
+    "word": "DOS",
+    "forbidden": [
+      "derrière",
+      "colonne",
+      "sac",
       "mal",
       "corps"
     ],
     "category": "Général"
   },
   {
-    "id": 576,
-    "word": "CŒUR",
+    "id": 381,
+    "word": "PEAU",
     "forbidden": [
-      "amour",
-      "rouge",
-      "battre",
-      "poitrine",
-      "sang"
+      "corps",
+      "soleil",
+      "toucher",
+      "bronzer",
+      "douce"
     ],
     "category": "Général"
   },
   {
-    "id": 577,
-    "word": "SOURIRE",
+    "id": 382,
+    "word": "MUSCLE",
     "forbidden": [
-      "bouche",
-      "dents",
-      "heureux",
-      "visage",
-      "photo"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 578,
-    "word": "BISOU",
-    "forbidden": [
-      "lèvres",
-      "joue",
-      "amour",
-      "bouche",
-      "embrasser"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 579,
-    "word": "CÂLIN",
-    "forbidden": [
+      "force",
       "bras",
-      "serrer",
-      "amour",
-      "doux",
-      "tendresse"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 580,
-    "word": "RÊVE",
-    "forbidden": [
-      "dormir",
-      "nuit",
-      "sommeil",
-      "imaginer",
-      "lit"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 581,
-    "word": "DORMIR",
-    "forbidden": [
-      "lit",
-      "nuit",
-      "yeux",
-      "repos",
-      "oreiller"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 582,
-    "word": "MANGER",
-    "forbidden": [
-      "faim",
-      "bouche",
-      "repas",
-      "nourriture",
-      "table"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 583,
-    "word": "BOIRE",
-    "forbidden": [
-      "soif",
-      "verre",
-      "eau",
-      "bouche",
-      "bouteille"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 584,
-    "word": "COURIR",
-    "forbidden": [
-      "vite",
-      "jambes",
       "sport",
-      "marcher",
-      "course"
+      "fort",
+      "corps"
     ],
     "category": "Général"
   },
   {
-    "id": 585,
-    "word": "SAUTER",
+    "id": 383,
+    "word": "CERVEAU",
     "forbidden": [
-      "haut",
-      "pieds",
-      "air",
-      "corde",
-      "bondir"
+      "tête",
+      "penser",
+      "réfléchir",
+      "mémoire",
+      "idées"
     ],
     "category": "Général"
   },
   {
-    "id": 586,
-    "word": "NAGER",
+    "id": 384,
+    "word": "OS",
     "forbidden": [
-      "piscine",
+      "squelette",
+      "chien",
+      "casser",
+      "dur",
+      "blanc"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 385,
+    "word": "SANG",
+    "forbidden": [
+      "rouge",
+      "corps",
+      "blessure",
+      "veines",
+      "cœur"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 386,
+    "word": "SUEUR",
+    "forbidden": [
+      "chaud",
+      "sport",
+      "gouttes",
+      "effort",
+      "odeur"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 387,
+    "word": "SALIVE",
+    "forbidden": [
+      "bouche",
+      "langue",
       "eau",
-      "mer",
-      "bras",
-      "maillot"
+      "cracher",
+      "dents"
     ],
     "category": "Général"
   },
   {
-    "id": 587,
-    "word": "CHANTER",
+    "id": 388,
+    "word": "BOSSE",
     "forbidden": [
-      "voix",
-      "musique",
-      "micro",
-      "chanson",
-      "paroles"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 588,
-    "word": "DESSINER",
-    "forbidden": [
-      "crayon",
-      "feuille",
-      "papier",
-      "couleurs",
-      "image"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 589,
-    "word": "ÉCRIRE",
-    "forbidden": [
-      "stylo",
-      "papier",
-      "lettres",
-      "mots",
-      "cahier"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 590,
-    "word": "LIRE",
-    "forbidden": [
-      "livre",
-      "pages",
-      "histoire",
-      "mots",
-      "yeux"
-    ],
-    "category": "Général"
-  },
-  {
-    "id": 591,
-    "word": "PLEURER",
-    "forbidden": [
-      "larmes",
-      "triste",
-      "yeux",
-      "bébé",
+      "tête",
+      "tomber",
+      "coup",
+      "front",
       "mal"
     ],
     "category": "Général"
   },
   {
-    "id": 592,
-    "word": "RIRE",
+    "id": 389,
+    "word": "CICATRICE",
     "forbidden": [
-      "drôle",
-      "blague",
-      "bouche",
-      "humour",
-      "joie"
+      "peau",
+      "blessure",
+      "trace",
+      "coupure",
+      "marque"
     ],
     "category": "Général"
   },
   {
-    "id": 593,
-    "word": "ROUGE",
+    "id": 390,
+    "word": "PLÂTRE",
     "forbidden": [
-      "couleur",
-      "tomate",
-      "sang",
-      "feu",
-      "fraise"
+      "bras",
+      "cassé",
+      "blanc",
+      "jambe",
+      "hôpital"
     ],
     "category": "Général"
   },
   {
-    "id": 594,
-    "word": "BLEU",
+    "id": 391,
+    "word": "BÉQUILLE",
     "forbidden": [
-      "couleur",
-      "ciel",
-      "mer",
+      "marcher",
+      "jambe",
+      "aide",
+      "cassée",
+      "bras"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 392,
+    "word": "BULLE",
+    "forbidden": [
+      "savon",
+      "air",
+      "ronde",
+      "éclater",
+      "souffler"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 393,
+    "word": "FLAQUE",
+    "forbidden": [
+      "pluie",
       "eau",
-      "yeux"
+      "sauter",
+      "sol",
+      "bottes"
     ],
     "category": "Général"
   },
   {
-    "id": 595,
-    "word": "JAUNE",
+    "id": 394,
+    "word": "BOUE",
     "forbidden": [
-      "couleur",
-      "soleil",
-      "citron",
-      "banane",
-      "poussin"
+      "terre",
+      "eau",
+      "sale",
+      "marron",
+      "pluie"
     ],
     "category": "Général"
   },
   {
-    "id": 596,
-    "word": "VERT",
+    "id": 395,
+    "word": "POUSSIÈRE",
     "forbidden": [
-      "couleur",
-      "herbe",
-      "arbre",
-      "feuille",
-      "nature"
+      "ménage",
+      "meuble",
+      "gris",
+      "aspirateur",
+      "sale"
     ],
     "category": "Général"
   },
   {
-    "id": 597,
-    "word": "BLANC",
+    "id": 396,
+    "word": "MIETTE",
     "forbidden": [
-      "couleur",
-      "neige",
-      "lait",
-      "propre",
-      "clair"
+      "pain",
+      "table",
+      "petit",
+      "morceau",
+      "tomber"
     ],
     "category": "Général"
   },
   {
-    "id": 598,
-    "word": "NOIR",
+    "id": 397,
+    "word": "TACHE",
     "forbidden": [
-      "couleur",
-      "nuit",
-      "sombre",
-      "peur",
-      "obscurité"
+      "sale",
+      "vêtement",
+      "laver",
+      "sauce",
+      "blanc"
     ],
     "category": "Général"
   },
   {
-    "id": 599,
-    "word": "ROND",
+    "id": 398,
+    "word": "TROU",
     "forbidden": [
-      "cercle",
-      "forme",
-      "ballon",
-      "roue",
-      "tourner"
+      "creuser",
+      "terre",
+      "vide",
+      "pelle",
+      "profond"
     ],
     "category": "Général"
   },
   {
-    "id": 600,
-    "word": "CARRÉ",
+    "id": 399,
+    "word": "RAYURE",
     "forbidden": [
-      "côtés",
-      "quatre",
-      "forme",
-      "angles",
-      "dessin"
+      "ligne",
+      "zèbre",
+      "vêtement",
+      "noir",
+      "blanc"
+    ],
+    "category": "Général"
+  },
+  {
+    "id": 400,
+    "word": "NŒUD",
+    "forbidden": [
+      "lacets",
+      "corde",
+      "attacher",
+      "cadeau",
+      "ruban"
     ],
     "category": "Général"
   }

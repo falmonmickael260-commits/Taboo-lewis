@@ -17,7 +17,7 @@ Jeu de type Taboo multijoueur en temps réel : 2 équipes, 4 joueurs maximum par
 3. **SQL Editor → New query**.
 4. Copie-colle tout le contenu de `supabase/schema.sql` et exécute-le.
 
-Le SQL crée les 600 cartes, les rooms, les joueurs, les fonctions sécurisées de création/join/start/action/fin de tour et la configuration Realtime.
+Le SQL crée les 400 cartes, les rooms, les joueurs, les fonctions sécurisées de création/join/start/action/fin de tour et la configuration Realtime.
 
 ### 2. Variables d'environnement
 Copie `.env.example` en `.env.local` :
@@ -52,7 +52,7 @@ Importe le repository dans Vercel et ajoute les mêmes deux variables d'environn
 - Mot trouvé : +1 et carte suivante.
 - Buzz : 0 et carte suivante.
 - Passer : 0 et carte suivante.
-- Une carte utilisée ne revient pas dans la même partie jusqu'à épuisement du paquet.
+- Dans le même salon, Rejouer exclut les cartes de la partie précédente. La partie se termine si les cartes disponibles sont épuisées ou après 399 cartes, pour en réserver une à la suivante.
 - Les rôles tournent automatiquement au changement de manche.
 
 ## Test multiplayer
@@ -60,3 +60,5 @@ Ouvre le site dans plusieurs fenêtres/appareils, crée une Room, partage le lie
 
 ## Important avant lancement public
 Le projet protège les mutations critiques par des fonctions RPC `security definer`. Les policies RLS sont volontairement simples pour ce MVP. Avant une grosse ouverture publique, ajouter rate limiting, anti-spam et une politique RLS plus stricte sur les données de joueurs.
+
+Pour la version Revanche Games, appliquer `supabase/taboo_replay.sql` après `supabase/original_taboo_restore.sql` pour activer cet historique. Ne pas exécuter `schema.sql` sur la base partagée.
