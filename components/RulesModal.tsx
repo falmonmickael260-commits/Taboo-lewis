@@ -124,7 +124,7 @@ export default function RulesModal({ open, onClose }: Props) {
         </h3>
         <ul className="space-y-1.5 text-sm font-medium leading-snug text-slate-300">
           <li>
-            • <b className="text-white">{MAX_TURNS} tours</b> de{" "}
+            • L’hôte choisit <b className="text-white">de 2 à {MAX_TURNS} manches</b> de{" "}
             <b className="text-white">{TURN_SECONDS} secondes</b>, les équipes
             jouent chacune leur tour.
           </li>

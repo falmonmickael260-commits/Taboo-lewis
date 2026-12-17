@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   creator: "LewisHalmito",
   publisher: "LewisHalmito",
   description:
-    "Fais deviner un mot à ton équipe sans jamais prononcer les mots interdits. 2 équipes, 12 joueurs, 90 secondes par tour.",
+    "Fais deviner un mot à ton équipe sans jamais prononcer les mots interdits. 2 équipes, 16 joueurs, 90 secondes par tour.",
   applicationName: "Taboo Live",
   openGraph: {
     title: "TABOO LIVE — by LewisHalmito",

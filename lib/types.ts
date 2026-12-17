@@ -16,6 +16,7 @@ export interface Room {
   score_b: number;
   turn_ends_at: string | null;
   turn_number: number;
+  turn_limit?: number;
   guesser_id: string | null;
   referee_id: string | null;
   host_player_id: string | null;
@@ -55,7 +56,8 @@ export interface GameState {
   card: Card | null;
 }
 
-export const MAX_PER_TEAM = 6;
+export const MAX_PER_TEAM = 8;
 export const MAX_PLAYERS = MAX_PER_TEAM * 2;
 export const TURN_SECONDS = 90;
-export const MAX_TURNS = 12;
+export const DEFAULT_TURNS = 12;
+export const MAX_TURNS = 32;

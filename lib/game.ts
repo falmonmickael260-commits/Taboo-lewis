@@ -98,6 +98,7 @@ export async function createRoom(name:string):Promise<ViewerState>{
 }
 export const joinRoom=(code:string,name:string,team:Team)=>rpc("taboo_ui_join_room",{p_code:code.toUpperCase(),p_name:name,p_team:team});
 export const selectPack=(code:string,pack:number)=>rpc("taboo_ui_select_pack",{p_code:code.toUpperCase(),p_pack:pack});
+export const selectTurns=(code:string,turns:number)=>rpc("taboo_ui_select_turns",{p_code:code.toUpperCase(),p_turns:turns});
 export const startGame=(code:string)=>rpc("taboo_ui_start_game",{p_code:code.toUpperCase()});
 export const gameAction=(code:string,action:GameActionName)=>rpc("taboo_ui_game_action",{p_code:code.toUpperCase(),p_action:action});
 export const endTurn=(code:string)=>rpc("taboo_ui_end_turn",{p_code:code.toUpperCase()});

@@ -2,7 +2,7 @@
 
 import PlayerList from "@/components/PlayerList";
 import { teamPlayers } from "@/lib/game";
-import { MAX_PER_TEAM, type Player, type Room, type Team } from "@/lib/types";
+import { DEFAULT_TURNS, MAX_TURNS, MAX_PER_TEAM, type Player, type Room, type Team } from "@/lib/types";
 
 interface Props {
   room: Room;
@@ -10,6 +10,7 @@ interface Props {
   myId: string | null;
   onlineIds: Set<string>;
   busy: boolean;
+  onTurns: (turns: number) => void;
   onPack: (pack: number) => void;
   onStart: () => void;
   onSwitchTeam: (team: Team) => void;
@@ -23,12 +24,14 @@ export default function Lobby({
   myId,
   onlineIds,
   busy,
+  onTurns,
   onPack,
   onStart,
   onSwitchTeam,
   onRules,
   onInvite,
 }: Props) {
+  const turns = room.turn_limit ?? DEFAULT_TURNS;
   const teamA = teamPlayers(players, "A");
   const teamB = teamPlayers(players, "B");
   const isHost = room.host_player_id === myId;
@@ -60,6 +63,22 @@ export default function Lobby({
           ❓ Comment jouer ?
         </button>
       </div>
+
+      <section className="panel flex items-center justify-between gap-3 p-4">
+        <div>
+          <h2 className="font-black text-white">Nombre de manches</h2>
+          <p className="text-sm text-slate-300">{turns / 2} par équipe</p>
+        </div>
+        {isHost && room.turn_limit != null ? (
+          <select aria-label="Nombre de manches" value={turns} disabled={busy}
+            onChange={(event) => onTurns(Number(event.target.value))}
+            className="min-h-12 rounded-xl border border-white/20 bg-ink-800 px-4 font-black text-white">
+            {Array.from({ length: MAX_TURNS / 2 }, (_, i) => (i + 1) * 2).map(n => (
+              <option key={n} value={n}>{n}</option>
+            ))}
+          </select>
+        ) : <strong className="text-white">{turns}</strong>}
+      </section>
 
       <section className="panel p-4" aria-label="Choix du pack">
         <div className="flex items-center justify-between gap-2">

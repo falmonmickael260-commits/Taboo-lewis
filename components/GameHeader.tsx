@@ -1,11 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { MAX_TURNS } from "@/lib/types";
+import { DEFAULT_TURNS } from "@/lib/types";
 
 interface Props {
   code: string;
   turnNumber?: number;
+  turnLimit?: number;
   showTurns?: boolean;
   onLeave?: () => void;
   onRules?: () => void;
@@ -14,6 +15,7 @@ interface Props {
 export default function GameHeader({
   code,
   turnNumber,
+  turnLimit = DEFAULT_TURNS,
   showTurns,
   onLeave,
   onRules,
@@ -54,7 +56,7 @@ export default function GameHeader({
           </span>{" "}
           <span className="text-lg font-black tabular-nums text-white">
             {turnNumber}
-            <span className="text-slate-600">/{MAX_TURNS}</span>
+            <span className="text-slate-600">/{turnLimit}</span>
           </span>
         </div>
       )}
